@@ -43,19 +43,23 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 <section class="mobile-video-hero mobile-only">
   <div class="m-video-wrapper">
     <video id="catVideo" src="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" width="960" height="540" autoplay muted playsinline preload="metadata" aria-label="Our cat mascot rides on a Tour With Anand car past Kochi Airport, holding a Tour With Anand sign"></video>
-    <button type="button" class="m-sound-btn" id="catSoundBtn" aria-label="Play video with sound"><span class="m-sound-ico" aria-hidden="true">🔊</span><span class="m-sound-txt">Tap for sound</span></button>
   </div>
 </section>
 
 {%- comment -%} Phones (owner 2026-11-26): a short, clean line under the video saying what we do.
   Owner asked for no fares and no WhatsApp button here (the sticky bar at the bottom has WhatsApp). {%- endcomment -%}
-<section class="m-quick mobile-only" aria-label="What we do">
-  <p class="m-quick-kicker">24/7 · Kochi (Cochin) Airport</p>
-  <h2 class="m-quick-title"><a href="/taxi/kochi-airport/">Airport Taxi</a> &amp; Kerala Tours</h2>
-  <p class="m-quick-line">Personally welcomed by Anand · Fixed, all-inclusive fares · English-speaking drivers</p>
+<section class="m-quick mobile-only" aria-label="Our service">
+  <div class="m-quick-row">
+    <span class="m-quick-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M17 7l-9 5-5 12 7 3 3-6v22h22V21l3 6 7-3-5-12-9-5c-1.5 3-4 4.5-7 4.5S18.5 10 17 7z" fill="#fff" stroke="#d9dde3" stroke-width="1.2" stroke-linejoin="round"/><path d="M17 7l7 9 7-9" fill="none" stroke="#c9ced6" stroke-width="1.6" stroke-linejoin="round"/><path d="M24 16v27" stroke="#d3d7de" stroke-width="1"/><circle cx="24" cy="22" r="1" fill="#b8bec7"/><circle cx="24" cy="29" r="1" fill="#b8bec7"/><circle cx="24" cy="36" r="1" fill="#b8bec7"/></svg></span>
+    <div class="m-quick-txt">
+      <p class="m-quick-kicker">Our Service · 24/7 · Kochi</p>
+      <h2 class="m-quick-title">Your Private Chauffeur in Kerala</h2>
+      <p class="m-quick-line">Airport welcomes and Kerala &amp; South India journeys, personally looked after by Anand</p>
+    </div>
+  </div>
 </section>
 
-{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" %}
+{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" no_sound="true" %}
 
 <section class="promise-section" id="our-promise">
   <div class="promise-box">
@@ -657,6 +661,12 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .m-quick-title { margin: 3px 0 9px; color: #fff; font: 700 21px/1.2 'Playfair Display', Georgia, serif; }
 .m-quick-title a { color: inherit; text-decoration: none; }
 .m-quick-line { margin: 0; color: #b9bdc5; font-size: 13.5px; line-height: 1.5; }
+/* Under-video strip (owner 2026-11-28): white-shirt chauffeur icon on the left, service caption on the right */
+.m-quick-row { display: flex; align-items: center; gap: 14px; text-align: left; max-width: 520px; margin: 0 auto; }
+.m-quick-ico { flex: 0 0 54px; width: 54px; height: 54px; border-radius: 50%; border: 1.5px solid rgba(255,204,0,.7); background: #15181f; display: flex; align-items: center; justify-content: center; }
+.m-quick-ico svg { width: 32px; height: 32px; }
+.m-quick-row .m-quick-title { margin: 2px 0 4px; font-size: 19px; }
+.m-quick-row .m-quick-line { font-size: 13px; }
 
 /* --- MOBILE VIDEO BANNER & OPTIMIZED MAXX OVERLAY --- */
 .mobile-video-hero { position: relative; width: 100vw; background: #0a0b0e; overflow: hidden; display: none; }
