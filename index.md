@@ -1,5 +1,6 @@
 ---
 last_modified_at: 2026-11-28
+chat_card_delay: 15
 layout: default
 title: "Kochi Airport Taxi & Kerala Private Tours | Tour With Anand"
 description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India tours with English-speaking drivers. Fixed fares, no hidden charges. Book on WhatsApp."
@@ -59,7 +60,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
   </div>
 </section>
 
-{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" no_sound="true" loop="true" %}
+{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" no_sound="true" loop="true" eyebrow="Tour With Anand" intro="From the moment you land at Cochin International Airport, Anand or your driver is waiting for you at the arrivals exit, with your name on a board, ready to start your Kerala journey." %}
 
 <section class="promise-section" id="our-promise">
   <div class="promise-box">
@@ -68,6 +69,66 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
     <h2 class="promise-title">Transparency and trust.<br><span>No blunders. No excuses.</span></h2>
     <p>The price we agree on WhatsApp is the price you pay. Your driver is waiting at arrivals before you land, with your name on a board. English-speaking drivers, clean and well-kept cars, and Anand looking after you personally, from your first message to the final drop.</p>
     <p class="promise-joy">We genuinely enjoy what we do, and our guests feel it from the very first hello.</p>
+  </div>
+</section>
+
+<section class="review-section">
+  <div class="section-container">
+    <h2 class="section-title">What Our Guests Say</h2>
+    <p class="section-subtitle">Read firsthand experiences from international and domestic travelers who explored India with us.</p>
+
+    <div class="review-slider">
+      <div class="review-card">
+        <p>“Our Kerala trip with Anand was absolutely smooth and stress-free. From airport pickup to hotel check-ins, everything was handled perfectly.”</p>
+        <strong>Daniel R</strong>
+        <span>Germany</span>
+      </div>
+      <div class="review-card">
+        <p>“We booked a 7-day Kerala tour with Tour With Anand and it exceeded our expectations. Clean vehicle and excellent guidance.”</p>
+        <strong>Nur Aisyah</strong>
+        <span>Malaysia</span>
+      </div>
+      <div class="review-card">
+        <p>“Anand is not just a driver, he is a true travel guide. He helped us explore hidden viewpoints and local culture.”</p>
+        <strong>Thomas & Eva</strong>
+        <span>France</span>
+      </div>
+      <div class="review-card">
+        <p>“Traveling with elders felt completely safe. Anand was polite, professional, and very supportive throughout.”</p>
+        <strong>Ravi K</strong>
+        <span>Bangalore</span>
+      </div>
+      <div class="review-card">
+        <p>“Everything was exactly as promised. No hidden charges and very honest service.”</p>
+        <strong>Lim Wei Chen</strong>
+        <span>Singapore</span>
+      </div>
+      <div class="review-card">
+        <p>“Even though our flight was delayed, Anand waited patiently at Kochi Airport. Very reliable service.”</p>
+        <strong>Fatima A</strong>
+        <span>Dubai</span>
+      </div>
+      <div class="review-card">
+        <p>“Our honeymoon trip was beautifully planned. Great suggestions and smooth travel.”</p>
+        <strong>Suresh & Anjali</strong>
+        <span>Chennai</span>
+      </div>
+      <div class="review-card">
+        <p>“The Alleppey houseboat arranged by Anand was excellent and well maintained.”</p>
+        <strong>Michael P</strong>
+        <span>United Kingdom</span>
+      </div>
+      <div class="review-card">
+        <p>“Very safe driving even in hill areas. We felt comfortable throughout.”</p>
+        <strong>Ahmed S</strong>
+        <span>Qatar</span>
+      </div>
+      <div class="review-card">
+        <p>“Anand was very friendly with our children and adjusted plans for our comfort.”</p>
+        <strong>Priya N</strong>
+        <span>Hyderabad</span>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -291,7 +352,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 <section class="message-section">
   <div class="message-wrap">
     <div class="message-img">
-      <img src="/images/anand-tour-with-anand.webp" alt="Anand, founder of Tour With Anand, Kochi" width="430" height="580" loading="lazy" />
+      <img src="/images/guest-tour-with-anand-15.webp" alt="Anand with guests from abroad beside their car at the hotel" width="560" height="747" loading="lazy" />
     </div>
     <div class="message-content">
       <h2 class="section-title" style="text-align:left;">A Personal Welcome</h2>
@@ -329,66 +390,6 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
       <div class="gallery-card"><img src="/images/guest-tour-with-anand-14.webp" alt="Group selfie at a hilltop overlooking a reservoir" width="560" height="420" loading="lazy"></div>
       <div class="gallery-card"><img src="/images/guest-tour-with-anand-15.webp" alt="Guests saying goodbye beside their taxi at a hotel porch" width="560" height="747" loading="lazy"></div>
       <div class="gallery-card"><img src="/images/guest-tour-with-anand-16.webp" alt="Guests with their driver beside a white taxi" width="560" height="373" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<section class="review-section">
-  <div class="section-container">
-    <h2 class="section-title">What Our Guests Say</h2>
-    <p class="section-subtitle">Read firsthand experiences from international and domestic travelers who explored India with us.</p>
-
-    <div class="review-slider">
-      <div class="review-card">
-        <p>“Our Kerala trip with Anand was absolutely smooth and stress-free. From airport pickup to hotel check-ins, everything was handled perfectly.”</p>
-        <strong>Daniel R</strong>
-        <span>Germany</span>
-      </div>
-      <div class="review-card">
-        <p>“We booked a 7-day Kerala tour with Tour With Anand and it exceeded our expectations. Clean vehicle and excellent guidance.”</p>
-        <strong>Nur Aisyah</strong>
-        <span>Malaysia</span>
-      </div>
-      <div class="review-card">
-        <p>“Anand is not just a driver, he is a true travel guide. He helped us explore hidden viewpoints and local culture.”</p>
-        <strong>Thomas & Eva</strong>
-        <span>France</span>
-      </div>
-      <div class="review-card">
-        <p>“Traveling with elders felt completely safe. Anand was polite, professional, and very supportive throughout.”</p>
-        <strong>Ravi K</strong>
-        <span>Bangalore</span>
-      </div>
-      <div class="review-card">
-        <p>“Everything was exactly as promised. No hidden charges and very honest service.”</p>
-        <strong>Lim Wei Chen</strong>
-        <span>Singapore</span>
-      </div>
-      <div class="review-card">
-        <p>“Even though our flight was delayed, Anand waited patiently at Kochi Airport. Very reliable service.”</p>
-        <strong>Fatima A</strong>
-        <span>Dubai</span>
-      </div>
-      <div class="review-card">
-        <p>“Our honeymoon trip was beautifully planned. Great suggestions and smooth travel.”</p>
-        <strong>Suresh & Anjali</strong>
-        <span>Chennai</span>
-      </div>
-      <div class="review-card">
-        <p>“The Alleppey houseboat arranged by Anand was excellent and well maintained.”</p>
-        <strong>Michael P</strong>
-        <span>United Kingdom</span>
-      </div>
-      <div class="review-card">
-        <p>“Very safe driving even in hill areas. We felt comfortable throughout.”</p>
-        <strong>Ahmed S</strong>
-        <span>Qatar</span>
-      </div>
-      <div class="review-card">
-        <p>“Anand was very friendly with our children and adjusted plans for our comfort.”</p>
-        <strong>Priya N</strong>
-        <span>Hyderabad</span>
-      </div>
     </div>
   </div>
 </section>

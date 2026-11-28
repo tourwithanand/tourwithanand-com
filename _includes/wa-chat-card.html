@@ -95,7 +95,7 @@ Chat on WhatsApp
     put(CLOSED, '1');
     setTimeout(function () { card.hidden = true; }, 260);
   }
-  setTimeout(show, 2000);
+  setTimeout(show, {{ page.chat_card_delay | default: 2 | times: 1000 }}); /* page.chat_card_delay = seconds (home: 15) */
   card.querySelector('.twa-chat-x').addEventListener('click', hide);
   card.querySelector('.twa-chat-btn').addEventListener('click', function () { setTimeout(hide, 150); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && shown && !card.hidden) { hide(); } });

@@ -3,7 +3,8 @@ Maxx welcome video card with tap-for-sound.
 Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking label), anchor (optional id), cta_href, cta_text,
         tap_to_play (true = no autoplay; video and poster load only when tapped/scrolled near),
         video / poster (optional other video and poster), landscape (true = 16:9 video, wider media column),
-        no_sound (true = silent video, no sound button), loop (true = video keeps playing)
+        no_sound (true = silent video, no sound button), loop (true = video keeps playing),
+        eyebrow / intro (optional text beside the video, instead of the Maxx text)
 {%- endcomment -%}
 {%- assign mv_vid = include.video | default: "/maxx-welcome-kochi-airport.mp4" -%}{%- assign mv_post = include.poster | default: "/images/maxx-welcome-kochi-airport-poster.webp" -%}
 <section class="mv-section {{ include.extra_class }}{% if include.landscape %} mv-landscape{% endif %}"{% if include.anchor %} id="{{ include.anchor }}"{% endif %}{% if include.tap_to_play %} data-tap="1"{% endif %}>
@@ -21,9 +22,9 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
       {%- endif %}
     </div>
     <div class="mv-text">
-      <span class="mv-eyebrow">Hi, I'm Maxx! 🐾</span>
+      <span class="mv-eyebrow">{{ include.eyebrow | default: "Hi, I'm Maxx! 🐾" }}</span>
       <h2>{{ include.heading | default: "A Warm Welcome at Kochi Airport" }}</h2>
-      <p>Maxx, our travel mascot, says hello from the arrivals hall at Cochin International Airport. In real life it is Anand or your driver waiting for you, with your name on a board, the moment you walk out of the terminal.</p>
+      <p>{% if include.intro %}{{ include.intro }}{% else %}Maxx, our travel mascot, says hello from the arrivals hall at Cochin International Airport. In real life it is Anand or your driver waiting for you, with your name on a board, the moment you walk out of the terminal.{% endif %}</p>
       <ul class="mv-ticks">
         <li>Name-board welcome at the arrivals exit</li>
         <li>Flight tracking and no waiting fees for delays</li>
