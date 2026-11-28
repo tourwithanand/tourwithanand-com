@@ -2,7 +2,8 @@
 Maxx welcome video card with tap-for-sound.
 Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking label), anchor (optional id), cta_href, cta_text,
         tap_to_play (true = no autoplay; video and poster load only when tapped/scrolled near),
-        video / poster (optional other video and poster), landscape (true = 16:9 video, wider media column)
+        video / poster (optional other video and poster), landscape (true = 16:9 video, wider media column),
+        no_sound (true = silent video, no sound button)
 {%- endcomment -%}
 {%- assign mv_vid = include.video | default: "/maxx-welcome-kochi-airport.mp4" -%}{%- assign mv_post = include.poster | default: "/images/maxx-welcome-kochi-airport-poster.webp" -%}
 <section class="mv-section {{ include.extra_class }}{% if include.landscape %} mv-landscape{% endif %}"{% if include.anchor %} id="{{ include.anchor }}"{% endif %}{% if include.tap_to_play %} data-tap="1"{% endif %}>
@@ -14,7 +15,9 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
       <button type="button" class="mv-sound-btn mv-play-btn" aria-label="Play video with sound" data-src="{{ include.src | default: 'video' }}"><span class="mv-ico" aria-hidden="true">▶</span><span class="mv-txt">Tap to play</span></button>
       {%- else %}
       <video class="mv-video" src="{{ mv_vid }}" poster="{{ mv_post }}" {% if include.landscape %}width="960" height="540"{% else %}width="720" height="1280"{% endif %} muted playsinline preload="none" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
+      {%- unless include.no_sound %}
       <button type="button" class="mv-sound-btn" aria-label="Play video with sound" data-src="{{ include.src | default: 'video' }}"><span class="mv-ico" aria-hidden="true">🔊</span><span class="mv-txt">Tap for sound</span></button>
+      {%- endunless %}
       {%- endif %}
     </div>
     <div class="mv-text">
@@ -75,7 +78,9 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
     document.querySelectorAll('.mv-section').forEach(function (sec) {
       if (sec.offsetParent === null) return; /* hidden (e.g. desktop-only on a phone): never load the video */
       var v = sec.querySelector('.mv-video'), btn = sec.querySelector('.mv-sound-btn');
-      if (!v || !btn) return;
+      if (!v) return;
+      var tap0 = sec.hasAttribute('data-tap');
+      if (!btn && tap0) return; /* tap-to-play always has a button */
       var setBtn = function (on) {
         btn.classList.toggle('is-on', on);
         btn.querySelector('.mv-ico').textContent = on ? '🔇' : (tap && v.ended ? '▶' : '🔊');
@@ -89,12 +94,13 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
         new IntersectionObserver(function (entries) {
           entries.forEach(function (e) {
             if (e.isIntersecting) {
-              if (v.preload !== 'auto') { v.preload = 'auto'; btn.classList.add('pulse'); }
+              if (v.preload !== 'auto') { v.preload = 'auto'; if (btn) btn.classList.add('pulse'); }
               if (!v.ended) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
             } else if (!v.paused) { v.pause(); }
           });
         }, { threshold: 0.4 }).observe(v);
       }
+      if (!btn) return; /* silent video: nothing more to wire */
       btn.addEventListener('click', function () {
         if (tap && !v.getAttribute('src')) { v.setAttribute('src', v.getAttribute('data-src')); v.preload = 'auto'; }
         if (poster) { poster.style.display = 'none'; }

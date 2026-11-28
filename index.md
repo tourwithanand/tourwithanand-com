@@ -43,7 +43,6 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 <section class="mobile-video-hero mobile-only">
   <div class="m-video-wrapper">
     <video id="catVideo" src="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" width="960" height="540" autoplay muted playsinline preload="metadata" aria-label="Our cat mascot rides on a Tour With Anand car past Kochi Airport, holding a Tour With Anand sign"></video>
-    <button type="button" class="m-sound-btn" id="catSoundBtn" aria-label="Play video with sound"><span class="m-sound-ico" aria-hidden="true">🔊</span><span class="m-sound-txt">Tap for sound</span></button>
   </div>
 </section>
 
@@ -60,7 +59,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
   </div>
 </section>
 
-{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" %}
+{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" no_sound="true" %}
 
 <section class="promise-section" id="our-promise">
   <div class="promise-box">
