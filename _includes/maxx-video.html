@@ -1,17 +1,19 @@
 {%- comment -%}
 Maxx welcome video card with tap-for-sound.
 Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking label), anchor (optional id), cta_href, cta_text,
-        tap_to_play (true = no autoplay; video and poster load only when tapped/scrolled near)
+        tap_to_play (true = no autoplay; video and poster load only when tapped/scrolled near),
+        video / poster (optional other video and poster), landscape (true = 16:9 video, wider media column)
 {%- endcomment -%}
-<section class="mv-section {{ include.extra_class }}"{% if include.anchor %} id="{{ include.anchor }}"{% endif %}{% if include.tap_to_play %} data-tap="1"{% endif %}>
+{%- assign mv_vid = include.video | default: "/maxx-welcome-kochi-airport.mp4" -%}{%- assign mv_post = include.poster | default: "/images/maxx-welcome-kochi-airport-poster.webp" -%}
+<section class="mv-section {{ include.extra_class }}{% if include.landscape %} mv-landscape{% endif %}"{% if include.anchor %} id="{{ include.anchor }}"{% endif %}{% if include.tap_to_play %} data-tap="1"{% endif %}>
   <div class="mv-card">
     <div class="mv-media">
       {%- if include.tap_to_play %}
-      <video class="mv-video" data-src="/maxx-welcome-kochi-airport.mp4" width="720" height="1280" playsinline preload="none" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
-      <img class="mv-poster" src="/images/maxx-welcome-kochi-airport-poster.webp" alt="" width="720" height="1280" loading="lazy" decoding="async">
+      <video class="mv-video" data-src="{{ mv_vid }}" {% if include.landscape %}width="960" height="540"{% else %}width="720" height="1280"{% endif %} playsinline preload="none" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
+      <img class="mv-poster" src="{{ mv_post }}" alt="" {% if include.landscape %}width="960" height="540"{% else %}width="720" height="1280"{% endif %} loading="lazy" decoding="async">
       <button type="button" class="mv-sound-btn mv-play-btn" aria-label="Play video with sound" data-src="{{ include.src | default: 'video' }}"><span class="mv-ico" aria-hidden="true">▶</span><span class="mv-txt">Tap to play</span></button>
       {%- else %}
-      <video class="mv-video" src="/maxx-welcome-kochi-airport.mp4" poster="/images/maxx-welcome-kochi-airport-poster.webp" width="720" height="1280" muted playsinline preload="none" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
+      <video class="mv-video" src="{{ mv_vid }}" poster="{{ mv_post }}" {% if include.landscape %}width="960" height="540"{% else %}width="720" height="1280"{% endif %} muted playsinline preload="none" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
       <button type="button" class="mv-sound-btn" aria-label="Play video with sound" data-src="{{ include.src | default: 'video' }}"><span class="mv-ico" aria-hidden="true">🔊</span><span class="mv-txt">Tap for sound</span></button>
       {%- endif %}
     </div>
@@ -36,6 +38,8 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
 .mv-card { max-width: 1050px; margin: 0 auto; display: grid; grid-template-columns: 320px 1fr; gap: 56px; align-items: center; }
 .mv-media { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,204,0,.35); box-shadow: 0 24px 50px rgba(0,0,0,.55); background: #000; }
 .mv-video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 55%; }
+.mv-landscape .mv-card { grid-template-columns: 1.15fr 1fr; gap: 48px; }
+.mv-landscape .mv-video, .mv-landscape .mv-poster { aspect-ratio: 16 / 9; object-position: center; }
 .mv-sound-btn { position: absolute; top: 12px; right: 12px; z-index: 3; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px 8px 11px; border-radius: 999px; border: 1px solid rgba(255,204,0,.6); background: rgba(10,11,14,.72); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: #fff; font: 600 13px/1 'Inter', sans-serif; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.45); }
 .mv-sound-btn.is-on { border-color: rgba(255,255,255,.35); }
 .mv-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; z-index: 2; }
@@ -57,6 +61,7 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
   .mv-section { padding: 56px 18px; }
   .mv-card { grid-template-columns: 1fr; gap: 28px; }
   .mv-media { width: 100%; max-width: 340px; margin: 0 auto; }
+  .mv-landscape .mv-media { max-width: 640px; }
   .mv-text { text-align: center; }
   .mv-text h2 { font-size: 28px; }
   .mv-text p { font-size: 16px; }
