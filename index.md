@@ -42,7 +42,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 
 <section class="mobile-video-hero mobile-only">
   <div class="m-video-wrapper">
-    <video id="catVideo" src="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" width="960" height="540" autoplay muted playsinline preload="metadata" aria-label="Our cat mascot rides on a Tour With Anand car past Kochi Airport, holding a Tour With Anand sign"></video>
+    <video id="catVideo" src="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Our cat mascot rides on a Tour With Anand car past Kochi Airport, holding a Tour With Anand sign"></video>
   </div>
 </section>
 
@@ -50,7 +50,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
   Owner asked for no fares and no WhatsApp button here (the sticky bar at the bottom has WhatsApp). {%- endcomment -%}
 <section class="m-quick mobile-only" aria-label="Our service">
   <div class="m-quick-row">
-    <span class="m-quick-ico" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M17 7l-9 5-5 12 7 3 3-6v22h22V21l3 6 7-3-5-12-9-5c-1.5 3-4 4.5-7 4.5S18.5 10 17 7z" fill="#fff" stroke="#d9dde3" stroke-width="1.2" stroke-linejoin="round"/><path d="M17 7l7 9 7-9" fill="none" stroke="#c9ced6" stroke-width="1.6" stroke-linejoin="round"/><path d="M24 16v27" stroke="#d3d7de" stroke-width="1"/><circle cx="24" cy="22" r="1" fill="#b8bec7"/><circle cx="24" cy="29" r="1" fill="#b8bec7"/><circle cx="24" cy="36" r="1" fill="#b8bec7"/></svg></span>
+    <img class="m-quick-ico" src="/images/anand-white-shirt-avatar.webp" alt="Anand, founder of Tour With Anand" width="160" height="160" loading="eager" decoding="async">
     <div class="m-quick-txt">
       <p class="m-quick-kicker">Our Service · 24/7 · Kochi</p>
       <h2 class="m-quick-title">Your Private Chauffeur in Kerala</h2>
@@ -59,7 +59,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
   </div>
 </section>
 
-{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" no_sound="true" %}
+{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" no_sound="true" loop="true" %}
 
 <section class="promise-section" id="our-promise">
   <div class="promise-box">
@@ -661,10 +661,9 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .m-quick-title { margin: 3px 0 9px; color: #fff; font: 700 21px/1.2 'Playfair Display', Georgia, serif; }
 .m-quick-title a { color: inherit; text-decoration: none; }
 .m-quick-line { margin: 0; color: #b9bdc5; font-size: 13.5px; line-height: 1.5; }
-/* Under-video strip (owner 2026-11-28): white-shirt chauffeur icon on the left, service caption on the right */
+/* Under-video strip (owner 2026-11-28): Anand in his white shirt on the left, service caption on the right */
 .m-quick-row { display: flex; align-items: center; gap: 14px; text-align: left; max-width: 520px; margin: 0 auto; }
-.m-quick-ico { flex: 0 0 54px; width: 54px; height: 54px; border-radius: 50%; border: 1.5px solid rgba(255,204,0,.7); background: #15181f; display: flex; align-items: center; justify-content: center; }
-.m-quick-ico svg { width: 32px; height: 32px; }
+.m-quick-ico { flex: 0 0 60px; width: 60px; height: 60px; border-radius: 50%; border: 2px solid rgba(255,204,0,.8); object-fit: cover; display: block; }
 .m-quick-row .m-quick-title { margin: 2px 0 4px; font-size: 19px; }
 .m-quick-row .m-quick-line { font-size: 13px; }
 
@@ -673,7 +672,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .m-video-wrapper { position: relative; width: 100%; display: block; background: #000; }
 .m-video-wrapper video { width: 100%; height: auto; display: block; object-fit: contain; }
 /* Landscape cat-on-car video (owner 2026-11-28): full width, 16:9, no text over it */
-#catVideo { aspect-ratio: 16 / 9; height: auto; object-fit: cover; }
+#catVideo { aspect-ratio: 16 / 9; height: auto; object-fit: cover; object-position: center; transform: none; } /* no zoom: keep the car centred */
 .m-sound-btn { position: absolute; top: 12px; right: 12px; z-index: 6; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px 8px 11px; border-radius: 999px; border: 1px solid rgba(255,204,0,.6); background: rgba(10,11,14,.7); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: #fff; font: 600 13px/1 'Inter', sans-serif; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.45); animation: soundPulse 2s ease-in-out 1s 3; }
 .m-sound-btn .m-sound-ico { font-size: 15px; }
 .m-sound-btn.is-on { border-color: rgba(255,255,255,.35); }
