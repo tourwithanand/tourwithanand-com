@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-26
+last_modified_at: 2026-11-28
 layout: default
 title: "Kochi Airport Taxi & Kerala Private Tours | Tour With Anand"
 description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India tours with English-speaking drivers. Fixed fares, no hidden charges. Book on WhatsApp."
@@ -42,15 +42,9 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 
 <section class="mobile-video-hero mobile-only">
   <div class="m-video-wrapper">
-    <video id="catVideo" src="/maxx-welcome-kochi-airport.mp4" poster="/images/maxx-welcome-kochi-airport-poster.webp" width="720" height="1280" autoplay muted playsinline preload="metadata" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
+    <video id="catVideo" src="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" width="960" height="540" autoplay muted playsinline preload="metadata" aria-label="Our cat mascot rides on a Tour With Anand car past Kochi Airport, holding a Tour With Anand sign"></video>
     <button type="button" class="m-sound-btn" id="catSoundBtn" aria-label="Play video with sound"><span class="m-sound-ico" aria-hidden="true">🔊</span><span class="m-sound-txt">Tap for sound</span></button>
-    
-    <div class="maxx-overlay">
-      <h3>Hi, I'm Maxx! 🐾</h3>
-      <p>Connect with my friend Anand for the best trip.</p>
-    </div>
   </div>
-  
 </section>
 
 {%- comment -%} Phones (owner 2026-11-26): a short, clean line under the video saying what we do.
@@ -61,13 +55,15 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
   <p class="m-quick-line">Personally welcomed by Anand · Fixed, all-inclusive fares · English-speaking drivers</p>
 </section>
 
-{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" %}
+{% include maxx-video.html extra_class="desktop-only" src="home_desktop_video" heading="A Warm Welcome at Kochi Airport" video="/twa-cat-car-kochi-airport.mp4" poster="/images/twa-cat-car-kochi-airport-poster.webp" landscape="true" %}
 
 <section class="promise-section" id="our-promise">
   <div class="promise-box">
     <span class="promise-kicker">Our Promise</span>
-    <h2 class="promise-title">No blunders. No excuses.<br><span>Only premium service.</span></h2>
-    <p>We treat every guest in the most premium way, and every step we take is built to earn your trust.</p>
+    <p class="promise-ask">Looking for a travel operator you can truly rely on?</p>
+    <h2 class="promise-title">Transparency and trust.<br><span>No blunders. No excuses.</span></h2>
+    <p>The price we agree on WhatsApp is the price you pay. Your driver is waiting at arrivals before you land, with your name on a board. English-speaking drivers, clean and well-kept cars, and Anand looking after you personally, from your first message to the final drop.</p>
+    <p class="promise-joy">We genuinely enjoy what we do, and our guests feel it from the very first hello.</p>
   </div>
 </section>
 
@@ -550,11 +546,14 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .promise-title { color: #fff; font-size: 44px; line-height: 1.2; margin: 0 0 16px; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
 .promise-title span { color: #ffcc00; }
 .promise-box p { color: #c4c8cf; font-size: 17px; line-height: 1.75; margin: 0 auto; max-width: 640px; }
+.promise-box .promise-ask { color: #e6e8ec; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 21px; margin: 0 auto 10px; }
+.promise-box .promise-joy { margin-top: 16px; color: #ffcc00; font-weight: 600; }
 @media (max-width: 768px) {
   .promise-section { padding: 30px 20px 30px; }
   .promise-box { padding: 28px 4px; }
   .promise-title { font-size: 28px; }
   .promise-box p { font-size: 15px; }
+  .promise-box .promise-ask { font-size: 17px; }
 }
 
 /* --- HOMEPAGE: "Why Travel With Anand" USPs --- */
@@ -663,45 +662,12 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .mobile-video-hero { position: relative; width: 100vw; background: #0a0b0e; overflow: hidden; display: none; }
 .m-video-wrapper { position: relative; width: 100%; display: block; background: #000; }
 .m-video-wrapper video { width: 100%; height: auto; display: block; object-fit: contain; }
-/* Vertical Maxx welcome video: show a 3:4 window so it does not fill the whole phone screen */
-#catVideo { aspect-ratio: 3 / 4; height: auto; max-height: 72vh; object-fit: cover; object-position: center 55%; }
-/* Leave room under the video so the 'what we do' line is on the first screen (owner 2026-11-26) */
-@media (max-width: 768px) { #catVideo { max-height: min(72vh, calc(100vh - 290px)); max-height: min(72svh, calc(100svh - 290px)); min-height: 260px; } }
+/* Landscape cat-on-car video (owner 2026-11-28): full width, 16:9, no text over it */
+#catVideo { aspect-ratio: 16 / 9; height: auto; object-fit: cover; }
 .m-sound-btn { position: absolute; top: 12px; right: 12px; z-index: 6; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px 8px 11px; border-radius: 999px; border: 1px solid rgba(255,204,0,.6); background: rgba(10,11,14,.7); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: #fff; font: 600 13px/1 'Inter', sans-serif; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.45); animation: soundPulse 2s ease-in-out 1s 3; }
 .m-sound-btn .m-sound-ico { font-size: 15px; }
 .m-sound-btn.is-on { border-color: rgba(255,255,255,.35); }
 @keyframes soundPulse { 0%,100% { box-shadow: 0 6px 16px rgba(0,0,0,.45), 0 0 0 0 rgba(255,204,0,.55); } 50% { box-shadow: 0 6px 16px rgba(0,0,0,.45), 0 0 0 9px rgba(255,204,0,0); } }
-
-.maxx-overlay {
-  position: absolute;
-  bottom: 15px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 90%;
-  background: rgba(10, 11, 14, 0.45);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  padding: 12px;
-  border-radius: 10px;
-  border: 1px solid rgba(255, 204, 0, 0.35);
-  text-align: center;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-  z-index: 5;
-  
-  /* 4-Second Delay Fade-In Animation */
-  opacity: 0;
-  visibility: hidden;
-  animation: fadeMaxxIn 0.8s ease forwards;
-  animation-delay: 9s;
-}
-
-@keyframes fadeMaxxIn {
-  0% { opacity: 0; visibility: hidden; transform: translate(-50%, 20px); }
-  100% { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
-}
-
-.maxx-overlay h3 { color: #ffcc00; font-size: 16px; margin: 0 0 2px 0; text-shadow: 0 2px 4px rgba(0,0,0,0.8); font-family: 'Playfair Display', serif; }
-.maxx-overlay p { color: #fff; font-size: 12px; margin: 0; text-shadow: 0 2px 4px rgba(0,0,0,0.8); font-weight: 300; font-family: 'Inter', sans-serif; }
 
 /* Desktop / Mobile Toggle Handling */
 .mobile-only { display: none; }
