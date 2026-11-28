@@ -3,7 +3,7 @@ Maxx welcome video card with tap-for-sound.
 Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking label), anchor (optional id), cta_href, cta_text,
         tap_to_play (true = no autoplay; video and poster load only when tapped/scrolled near),
         video / poster (optional other video and poster), landscape (true = 16:9 video, wider media column),
-        no_sound (true = silent video, no sound button)
+        no_sound (true = silent video, no sound button), loop (true = video keeps playing)
 {%- endcomment -%}
 {%- assign mv_vid = include.video | default: "/maxx-welcome-kochi-airport.mp4" -%}{%- assign mv_post = include.poster | default: "/images/maxx-welcome-kochi-airport-poster.webp" -%}
 <section class="mv-section {{ include.extra_class }}{% if include.landscape %} mv-landscape{% endif %}"{% if include.anchor %} id="{{ include.anchor }}"{% endif %}{% if include.tap_to_play %} data-tap="1"{% endif %}>
@@ -14,7 +14,7 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
       <img class="mv-poster" src="{{ mv_post }}" alt="" {% if include.landscape %}width="960" height="540"{% else %}width="720" height="1280"{% endif %} loading="lazy" decoding="async">
       <button type="button" class="mv-sound-btn mv-play-btn" aria-label="Play video with sound" data-src="{{ include.src | default: 'video' }}"><span class="mv-ico" aria-hidden="true">▶</span><span class="mv-txt">Tap to play</span></button>
       {%- else %}
-      <video class="mv-video" src="{{ mv_vid }}" poster="{{ mv_post }}" {% if include.landscape %}width="960" height="540"{% else %}width="720" height="1280"{% endif %} muted playsinline preload="none" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
+      <video class="mv-video" src="{{ mv_vid }}" poster="{{ mv_post }}" {% if include.landscape %}width="960" height="540"{% else %}width="720" height="1280"{% endif %} muted{% if include.loop %} loop{% endif %} playsinline preload="none" aria-label="Maxx the cat welcomes you to Kochi Airport with a Tour With Anand sign"></video>
       {%- unless include.no_sound %}
       <button type="button" class="mv-sound-btn" aria-label="Play video with sound" data-src="{{ include.src | default: 'video' }}"><span class="mv-ico" aria-hidden="true">🔊</span><span class="mv-txt">Tap for sound</span></button>
       {%- endunless %}
