@@ -288,3 +288,85 @@ uae:
       a: "It is Kerala's monsoon, so expect rain, but the hills are cool and green, it is quieter, and it is the best season for Ayurveda. For dry sightseeing weather, choose November to March."
     - q: "Can you drop us back at Kochi Airport for our return flight?"
       a: "Yes. We provide drops to Cochin International Airport from anywhere in Kerala at a fixed, all-inclusive price."
+
+germany:
+  slug: germany
+  name: Germany
+  short: Germany
+  people: German travellers
+  country_schema: Germany
+  title: "Kerala Tours from Germany | Private Driver"
+  description: "Planning Kerala from Germany? Flights to Kochi, best time to visit, time difference, Ayurveda and private tours with an English-speaking driver from Kochi Airport."
+  h1: Kerala Tours from Germany
+  intro: "Leave the German winter behind for palm-lined backwaters, misty tea hills and authentic Ayurveda. Tour With Anand meets German travellers personally at Kochi Airport and drives you around Kerala in a private car, at your pace, for one fixed, all-inclusive price."
+  flights: "There is no non-stop flight from Germany to Kochi at the moment. Most travellers from Frankfurt, Munich, Berlin or Düsseldorf fly with one stop: through the Gulf (Dubai, Abu Dhabi, Doha or Muscat), or via Delhi, Mumbai or Bengaluru. Door to door, plan on roughly 13 to 17 hours. Many connections land in Kochi in the early morning, which is exactly when a pre-booked driver matters most."
+  season: "November to March is the most popular time: dry, sunny and warm in Kerala while Germany is cold and grey, and ideal for Christmas and New Year away. April and May are hot on the coast but pleasant in Munnar. June to September is the monsoon: green, quiet and the traditional season for Ayurveda treatments."
+  time: "India is 4½ hours ahead of Germany in winter (CET) and 3½ hours ahead in summer (CEST). A WhatsApp message you send in the afternoon in Germany reaches us in the evening in Kerala, so you usually hear back the same day."
+  stay: "Many German guests stay two to three weeks, combining Fort Kochi, Munnar, Thekkady and a night on an Alleppey houseboat with beach days at Marari or Varkala, or with a stay at an Ayurveda resort. With ten days, focus on the hills and the backwaters."
+  points:
+    - "Long journey from Germany? Your driver tracks your flight and waits, with no extra waiting charges if you are delayed."
+    - "One fixed price agreed before you travel, with tolls, parking and driver allowance included, so there are no surprises in rupees."
+    - "Your itinerary and price confirmed in writing on WhatsApp, in clear English, before you fly."
+  packages:
+    - url: /south-india-tours/6-day-ayurveda-wellness/
+      name: "6-Day Kerala Ayurveda & Wellness Retreat"
+      note: "Rest, treatments and quiet backwaters"
+    - url: /south-india-tours/7-day-kerala-culture-heritage/
+      name: "7-Day Complete Kerala Cultural Immersion"
+      note: "Kochi, Thrissur, Kathakali and Kumarakom"
+    - url: /south-india-tours/7-day-kerala-wildlife/
+      name: "7-Day Kerala Nature & Wildlife Expedition"
+      note: "Athirappilly, Munnar and Thekkady"
+    - url: /south-india-tours/4-day-kerala-backwaters-tour/
+      name: "4-Day Kerala Backwaters & Heritage Tour"
+      note: "Fort Kochi and an Alleppey houseboat"
+  faqs:
+    - q: "Is there a direct flight from Germany to Kochi?"
+      a: "Not at the moment. Most travellers from Germany connect once, through a Gulf hub such as Dubai, Abu Dhabi or Doha, or through a major Indian city. Total journey time is usually around 13 to 17 hours."
+    - q: "When is the best time to visit Kerala from Germany?"
+      a: "November to March is the most popular time, with dry, warm weather in Kerala during the German winter. The June to September monsoon is quieter and greener and is the traditional season for Ayurveda."
+    - q: "Do your drivers speak German?"
+      a: "Our drivers speak English. Anand plans every trip with you in English on WhatsApp or a video call, and your itinerary and price are confirmed in writing before you travel."
+    - q: "Can I pay in euros?"
+      a: "We quote in Indian rupees and agree the payment method with you on WhatsApp when you book. The quote is fixed and all-inclusive, so the amount does not change during your trip."
+
+france:
+  slug: france
+  name: France
+  short: France
+  people: French travellers
+  country_schema: France
+  title: "Kerala Tours from France | Private Driver"
+  description: "Planning Kerala from France? Flights to Kochi, best time to visit, time difference and private tours with an English-speaking driver from Kochi Airport."
+  h1: Kerala Tours from France
+  intro: "Swap a Paris winter for tea hills, spice gardens, backwaters and warm sunshine. Tour With Anand meets French travellers personally at Kochi Airport and drives you around Kerala in a private car, at your pace, for one fixed, all-inclusive price."
+  flights: "There is no non-stop flight from France to Kochi at the moment. Most travellers from Paris, Lyon, Nice or Marseille fly with one stop: through the Gulf (Dubai, Abu Dhabi or Doha), or via Delhi, Mumbai, Bengaluru or Chennai. Door to door, plan on roughly 13 to 17 hours. Many connections land in Kochi in the early morning, which is exactly when a pre-booked driver matters most."
+  season: "November to March is the best time for most French visitors: dry and warm in Kerala, perfect for the Christmas holidays or the February school holidays. April and May are hot on the coast but lovely in the hills. June to September is the monsoon, green and peaceful, and the traditional season for Ayurveda."
+  time: "India is 4½ hours ahead of France in winter (CET) and 3½ hours ahead in summer (CEST). A WhatsApp message you send in the afternoon in France reaches us in the evening in Kerala, so you usually hear back the same day."
+  stay: "Most French guests stay two to three weeks, enough for Fort Kochi, Munnar, Thekkady and an Alleppey houseboat, with a few beach days at Marari or Varkala. Many also add Pondicherry or the temples of Tamil Nadu. With ten days, focus on the hills and the backwaters."
+  points:
+    - "Long journey from France? Your driver tracks your flight and waits, with no extra waiting charges if you are delayed."
+    - "One fixed price agreed before you travel, with tolls, parking and driver allowance included, so there are no surprises in rupees."
+    - "Your itinerary and price confirmed in writing on WhatsApp, in clear English, before you fly."
+  packages:
+    - url: /south-india-tours/7-day-kerala-culture-heritage/
+      name: "7-Day Complete Kerala Cultural Immersion"
+      note: "Kochi, Thrissur, Kathakali and Kumarakom"
+    - url: /south-india-tours/7-day-luxury-kerala-honeymoon/
+      name: "7-Day Luxury Kerala Honeymoon"
+      note: "Hills, wildlife, backwaters and beach"
+    - url: /south-india-tours/5-day-coastal-escape/
+      name: "5-Day South Kerala Coastal Escape"
+      note: "Backwaters and the southern beaches"
+    - url: /south-india-tours/6-day-ayurveda-wellness/
+      name: "6-Day Kerala Ayurveda & Wellness Retreat"
+      note: "Rest, treatments and quiet backwaters"
+  faqs:
+    - q: "Is there a direct flight from France to Kochi?"
+      a: "Not at the moment. Most travellers from France connect once, through a Gulf hub such as Dubai, Abu Dhabi or Doha, or through a major Indian city. Total journey time is usually around 13 to 17 hours."
+    - q: "When is the best time to visit Kerala from France?"
+      a: "November to March is the most popular time, with dry, warm weather in Kerala during the French winter. The June to September monsoon is quieter and greener and is the traditional season for Ayurveda."
+    - q: "Do your drivers speak French?"
+      a: "Our drivers speak English. Anand plans every trip with you in English on WhatsApp or a video call, and your itinerary and price are confirmed in writing before you travel."
+    - q: "Can I pay in euros?"
+      a: "We quote in Indian rupees and agree the payment method with you on WhatsApp when you book. The quote is fixed and all-inclusive, so the amount does not change during your trip."
