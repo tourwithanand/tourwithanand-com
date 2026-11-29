@@ -54,7 +54,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
     <img class="m-quick-ico" src="/images/anand-white-shirt-avatar.webp" alt="Anand, founder of Tour With Anand" width="160" height="160" loading="eager" decoding="async">
     <div class="m-quick-txt">
       <p class="m-quick-kicker">Our Service · 24/7 · Kochi</p>
-      <h2 class="m-quick-title">Your Private Chauffeur in Kerala</h2>
+      <h2 class="m-quick-title"><a href="/private-driver-kerala/">Your Private Chauffeur in Kerala</a></h2>
       <p class="m-quick-line">Airport welcomes and Kerala &amp; South India journeys, personally looked after by Anand</p>
     </div>
   </div>
@@ -666,6 +666,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .m-quick-row { display: flex; align-items: center; gap: 14px; text-align: left; max-width: 520px; margin: 0 auto; }
 .m-quick-ico { flex: 0 0 60px; width: 60px; height: 60px; border-radius: 50%; border: 2px solid rgba(255,204,0,.8); object-fit: cover; display: block; }
 .m-quick-row .m-quick-title { margin: 2px 0 4px; font-size: 19px; }
+.m-quick-row .m-quick-title a { color: inherit; text-decoration: none; }
 .m-quick-row .m-quick-line { font-size: 13px; }
 
 /* --- MOBILE VIDEO BANNER & OPTIMIZED MAXX OVERLAY --- */

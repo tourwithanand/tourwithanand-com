@@ -1,0 +1,66 @@
+{%- comment -%} Shared styles for country pages and other ct- info pages (private driver, travel agents). {%- endcomment -%}
+<style>
+.ct-hero, .ct-hero *, .ct-wrap, .ct-wrap * { box-sizing: border-box; }
+.ct-hero { width: 100vw; background: radial-gradient(900px 500px at 85% 40%, rgba(255,204,0,.12), rgba(255,204,0,0) 60%), #0a0b0e; margin-top: 80px; padding: 50px 20px 60px; }
+.ct-hero-inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.ct-crumbs { font-size: 13px; color: #7a7e85; margin-bottom: 16px; }
+.ct-crumbs a { color: #a0a4ab; text-decoration: none; }
+.ct-crumbs span { color: #ffcc00; }
+.ct-eyebrow { display: inline-block; color: #ffcc00; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; margin-bottom: 12px; }
+.ct-hero h1 { color: #fff; font-size: 50px; line-height: 1.1; margin: 0 0 16px; }
+.ct-intro { color: #dcdfe4; font-size: 18px; line-height: 1.7; margin: 0 0 26px; }
+.ct-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+.ct-center { justify-content: center; }
+.ct-ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
+.ct-ticks li { color: #dcdfe4; font-size: 14px; padding-left: 22px; position: relative; }
+.ct-ticks li::before { content: '✓'; position: absolute; left: 0; color: #ffcc00; font-weight: 700; }
+.ct-hero-img img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid rgba(255,204,0,.3); box-shadow: 0 20px 40px rgba(0,0,0,.5); }
+
+.ct-wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px 60px; }
+.ct-section { padding-top: 56px; }
+.ct-section h2, .ct-final h2 { color: #ffcc00; font-size: 32px; line-height: 1.25; margin: 0 0 16px; }
+.ct-section p { color: #b4b8bf; font-size: 16.5px; line-height: 1.85; margin: 0 0 16px; }
+.ct-section a, .ct-small a { color: #ffcc00; }
+.ct-small { font-size: 14.5px !important; color: #8d929a !important; }
+.ct-two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.ct-card { background: #15181e; border: 1px solid rgba(255,255,255,.06); border-radius: 14px; padding: 26px; }
+.ct-card h2 { font-size: 24px; }
+.ct-packages { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 10px 0 18px; }
+.ct-pkg { display: block; text-decoration: none; background: #15181e; border: 1px solid rgba(255,255,255,.07); border-radius: 14px; padding: 20px 22px; transition: border-color .3s, transform .3s; }
+.ct-pkg:hover { border-color: #ffcc00; transform: translateY(-3px); }
+.ct-pkg h3 { color: #fff; font-size: 18px; margin: 0 0 6px; }
+.ct-pkg span { color: #a0a4ab; font-size: 14px; display: block; }
+.ct-pkg em { color: #ffcc00; font-style: normal; font-size: 14px; font-weight: 600; display: inline-block; margin-top: 10px; }
+.ct-why { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.ct-why li { color: #c4c8cf; font-size: 16px; line-height: 1.7; padding: 14px 18px 14px 44px; background: #15181e; border-radius: 12px; position: relative; }
+.ct-why li::before { content: '✓'; position: absolute; left: 18px; top: 14px; color: #ffcc00; font-weight: 700; }
+.ct-why strong { color: #fff; }
+.ct-table-wrap { border: 1px solid rgba(255,255,255,.08); border-radius: 12px; overflow: hidden; margin-bottom: 14px; }
+.ct-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.ct-table th { background: #15181e; color: #ffcc00; text-align: left; padding: 12px 14px; }
+.ct-table td { color: #c4c8cf; padding: 12px 14px; border-top: 1px solid rgba(255,255,255,.06); }
+.ct-table td a { color: #fff; font-weight: 600; text-decoration: none; }
+.ct-table td:nth-child(n+2) { white-space: nowrap; }
+.ct-faq details { background: #15181e; border: 1px solid rgba(255,255,255,.06); border-radius: 12px; padding: 0 20px; margin-bottom: 10px; }
+.ct-faq summary { cursor: pointer; color: #fff; font-size: 17px; font-weight: 600; padding: 16px 0; }
+.ct-faq details p { margin: 0 0 16px; }
+.ct-final { margin-top: 64px; text-align: center; background: linear-gradient(135deg, #1d1a10, #15181e 70%); border: 1px solid rgba(255,204,0,.5); border-radius: 18px; padding: 44px 24px; }
+.ct-final p { color: #c4c8cf; font-size: 16px; line-height: 1.7; max-width: 640px; margin: 0 auto 22px; }
+.ct-others { margin-top: 40px; text-align: center; color: #7a7e85; font-size: 14px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; }
+.ct-others a { color: #ffcc00; text-decoration: none; border: 1px solid rgba(255,204,0,.35); border-radius: 30px; padding: 5px 14px; }
+
+@media (max-width: 900px) {
+  .ct-hero { padding: 30px 20px 40px; }
+  .ct-hero-inner { grid-template-columns: 1fr; gap: 26px; }
+  .ct-hero-img { order: -1; }
+  .ct-hero h1 { font-size: 34px; }
+  .ct-intro { font-size: 16px; }
+  .ct-ctas { flex-direction: column; }
+  .ct-ctas a { width: 100%; text-align: center; }
+  .ct-two, .ct-packages { grid-template-columns: 1fr; }
+  .ct-section { padding-top: 44px; }
+  .ct-section h2, .ct-final h2 { font-size: 25px; }
+  .ct-card h2 { font-size: 22px; }
+  .ct-ticks li { font-size: 13px; }
+}
+</style>
