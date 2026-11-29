@@ -21,3 +21,22 @@ Done: PR #41 (open) https://github.com/tourwithanand/tourwithanand-com/pull/41 -
 Noted: no llms.txt in repo. Trivandrum pages use a 2.3 MB PNG hero (switch to the new WebP on an improve day).
 Open questions: one-way fares from Trivandrum airport; is T1 domestic / T2 international and where does the driver wait; vehicles/24x7 at Trivandrum; approx US$/GBP/EUR fares OK?
 Update: Anand approved; #41 merged and Pages build succeeded 28 Nov 01:34 UTC. Task for next run: confirm indexing request for the guide; distances check not separately confirmed.
+
+## 2026-11-29 (Sun) - improve day
+Data: seo-data export of 28 Nov, 19-25 vs 12-18 Nov. No PRs waiting at start.
+
+| Segment | Impr | Clicks | Best keyword | Pos (last wk) |
+|---|---|---|---|---|
+| Taxi Kochi | 47 / 28 | 0 / 0 | cochin airport to munnar taxi | 3 (-) |
+| Tempo Kochi | 0 / 2 | 0 / 0 | - | - |
+| Taxi Trivandrum | 30 / 35 | 0 / 0 | cabs near trivandrum airport 80; main 85 (78.8) | |
+| Tempo Trivandrum | 24 / 17 | 0 / 0 | 12 seater traveller in trivandrum | 10.3 (-) |
+
+Top queries (impr): amrita distance 18 (9.2); tempo traveller in trivandrum 9 (22.7); trivandrum airport taxi 8 (85); trivandrum tempo traveller 8 (23.9); three Trivandrum/Amrita queries at 7.
+Top pages by clicks: / 6; /taxi/kochi-airport/ 2.
+Quick wins: Amrita queries 8.3-9.7; 12 seater Trivandrum 10.3.
+Enquiries: whatsapp_click 87 vs 59, Event_Whatsapp 0 vs 87 (combined 87 vs 146, but both names ran in the earlier week - may double count, check again next week); calls 21 vs 24; form_start 43 vs 51.
+Experiments: none 21 days old.
+Done: PR #48 (open) https://github.com/tourwithanand/tourwithanand-com/pull/48 - Amrita page. Template checked on 179 routes with python-liquid (gem download blocked).
+Noted: route template claims 'over 15 years' - ask Anand to confirm. Hospital phones left unlinked so they don't count as call leads.
+Open questions: Amrita fares; 15 years; Trivandrum fares/terminal/meeting point; Ertiga 4 or 5 seats; cancellation rule.

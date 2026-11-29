@@ -12,3 +12,5 @@
 - 28 Nov 2026: PR #42 merged ("merge 42" from Anand).
 - 28 Nov 2026: PR #43 opened - Ertiga photo section on /taxi/kochi-airport/.
 - 28 Nov 2026: PR #43 merged ("merge 43" from Anand).
+- 28 Nov 2026: PRs #44-#47 merged (home page video, photo, reviews; not made by the daily SEO run).
+- 29 Nov 2026: PR #48 opened - Amrita Hospital route page upgrade; new _data/route_extras.yml (reuse for other route pages).
