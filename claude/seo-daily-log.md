@@ -40,3 +40,4 @@ Experiments: none 21 days old.
 Done: PR #48 (open) https://github.com/tourwithanand/tourwithanand-com/pull/48 - Amrita page. Template checked on 179 routes with python-liquid (gem download blocked).
 Noted: route template claims 'over 15 years' - ask Anand to confirm. Hospital phones left unlinked so they don't count as call leads.
 Open questions: Amrita fares; 15 years; Trivandrum fares/terminal/meeting point; Ertiga 4 or 5 seats; cancellation rule.
+Update: Anand said "Merge 48"; merged, Pages build succeeded 29 Nov 01:17 UTC. Next: confirm indexing request for the Amrita page.
