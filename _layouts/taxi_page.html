@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{%- assign tp_x = site.data.route_extras[page.to_slug] -%}
 {%- assign tp_fare = nil -%}
 {%- for r in site.data.airport_fares.routes -%}{%- if r.pages contains page.url -%}{%- assign tp_fare = r -%}{%- endif -%}{%- endfor -%}
 {%- capture tp_msg -%}Hi Anand, I need a taxi from {{ page.from_location }} to {{ page.to_location }}.{%- endcapture -%}
@@ -98,7 +99,12 @@ layout: default
           "@type": "Question",
           "name": "How do I book a return taxi to {{ page.from_location }}?",
           "acceptedAnswer": { "@type": "Answer", "text": "You can easily book your return journey from {{ page.to_location }} to {{ page.from_location }} by clicking our WhatsApp booking button or visiting our dedicated return route page." }
-        }
+        }{% for f in tp_x.faqs %},
+        {
+          "@type": "Question",
+          "name": {{ f.q | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} }
+        }{% endfor %}
       ]
     }
   ]
@@ -587,6 +593,9 @@ layout: default
 <style>
 .tp-hero-content .fs { margin: 18px 0 20px; }
 .tp-fares { padding-top: 30px !important; }
+.tp-extra { padding-top: 0 !important; }
+.tp-extra-list { margin: 0 0 20px; padding-left: 20px; color: var(--tp-text-muted, #a0a4ab); font-size: 16px; line-height: 1.8; }
+.tp-extra a:not(.tp-btn) { color: #ffcc00; }
 .tp-fares-h { font-family: 'Playfair Display', serif; font-size: 32px; color: #fff; margin: 0 0 6px; }
 .tp-fares-more { color: var(--tp-text-muted, #a0a4ab); font-size: 15px; margin: 18px 0 0; }
 .tp-fares-more a { color: #ffcc00; }
@@ -646,6 +655,49 @@ layout: default
       </div>
     </div>
   </div>
+
+  {%- if tp_x %}
+  <!-- Extra route content (data: _data/route_extras.yml) -->
+  <section class="tp-section tp-extra">
+    <div class="tp-container-inner">
+      <div class="tp-content-block tp-glass-card">
+        <h2>{{ tp_x.quick_heading }}</h2>
+        <p style="color: var(--tp-text-light);">{{ tp_x.quick_answer }}</p>
+        {%- assign tp_x_wa = tp_x.wa_text | uri_escape | prepend: "https://wa.me/919400620615?text=" %}
+        <a href="{{ tp_x_wa }}" class="tp-btn tp-btn-primary" target="_blank" rel="noopener" data-loc="quick_answer" data-route="{{ page.to_location }}">{{ tp_x.cta }}</a>
+      </div>
+      {%- for sec in tp_x.sections %}
+      <div class="tp-content-block">
+        <h2>{{ sec.heading }}</h2>
+        {%- for para in sec.paragraphs %}
+        <p>{{ para }}</p>
+        {%- endfor %}
+        {%- if sec.points %}
+        <ul class="tp-extra-list">
+          {%- for point in sec.points %}
+          <li>{{ point }}</li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+        {%- if sec.after %}
+        <p>{{ sec.after }}</p>
+        {%- endif %}
+      </div>
+      {%- endfor %}
+      <div class="tp-content-block" style="margin-bottom:0;">
+        <h2>Useful links</h2>
+        <ul class="tp-extra-list">
+          {%- for l in tp_x.links %}
+          <li><a href="{{ l.url }}">{{ l.text }}</a></li>
+          {%- endfor %}
+        </ul>
+        {%- if tp_x.stay_note %}
+        <p>Early flight or late landing? Our sister business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is an AC dorm hostel near Cochin Airport.</p>
+        {%- endif %}
+      </div>
+    </div>
+  </section>
+  {%- endif %}
 
   {%- if tp_fare %}
   <!-- Fares for this route (data: _data/airport_fares.yml) -->
@@ -844,6 +896,12 @@ layout: default
       <h2 style="font-family: 'Playfair Display', serif; font-size: 36px; color: #fff; text-align: center; margin-top: 0; margin-bottom: 40px;">Frequently Asked Questions</h2>
       
       <div style="max-width: 800px; margin: 0 auto;">
+        {%- for f in tp_x.faqs %}
+        <details class="tp-faq-item">
+          <summary>{{ f.q | escape }}</summary>
+          <p>{{ f.a | escape }}</p>
+        </details>
+        {%- endfor %}
         
         <details class="tp-faq-item">
           <summary>What is the driving distance from {{ page.from_location }} to {{ page.to_location }}?</summary>

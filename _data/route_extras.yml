@@ -1,0 +1,55 @@
+# Extra, hand-written content for single taxi route pages (used by _layouts/taxi_page.html).
+# The top key is the page's to_slug. Add only checked facts. Never put fares here (fares live in airport_fares.yml).
+# faqs are added to the page's FAQ list AND its FAQPage schema: plain text only.
+
+amrita-hospital:
+  quick_heading: "Kochi Airport to Amrita Hospital: distance and travel time"
+  quick_answer: "Amrita Hospital (AIMS), Edappally, is about 25 km by road from Kochi (Cochin) International Airport. The drive usually takes 35 to 60 minutes depending on traffic; plan on about 45 minutes. The distance from Amrita Hospital back to the airport is about the same."
+  wa_text: "Hi Anand, I need a taxi between Kochi Airport and Amrita Hospital. Flight/time: "
+  cta: "Get the Amrita Hospital fare on WhatsApp"
+  sections:
+    - heading: "Ways to get from Cochin Airport to Amrita Hospital"
+      paragraphs:
+        - "With luggage or a patient, a taxi is the simplest choice: it goes door to door, with no changes on the way."
+      points:
+        - "Pre-booked private taxi: send us your flight number and arrival time on WhatsApp, and the fare is confirmed before you book."
+        - "Prepaid taxi or app cab at the airport: arranged after you land."
+        - "Public transport: a bus links the airport with Aluva Metro station, followed by the metro and a short local ride. Check current timings before you travel. It means several changes with bags."
+    - heading: "Amrita Hospital address and phone numbers"
+      paragraphs:
+        - "Amrita Hospital, Ponekkara, AIMS P.O., Edappally, Kochi 682 041, Kerala, India."
+        - "As listed on the hospital's website (checked 29 November 2026): appointments 0484 668 2100 or 0484 285 2100; emergency 0484 668 1234 or 0484 285 1234; international patients (International Healthcare Service, also WhatsApp) +91 79949 99523."
+        - "Coming from abroad? Ask the hospital's international team about appointments, the invitation letter for your visa and interpreters before you travel. Tour With Anand is a taxi service and is not part of the hospital."
+    - heading: "Flying in for treatment: what to send us"
+      paragraphs:
+        - "A short WhatsApp message with these details helps us send the right car:"
+      points:
+        - "Flight number and arrival date (flight-delay waiting is included in our standard airport transfers)."
+        - "Number of people and bags."
+        - "Whether anyone uses a wheelchair or needs help getting in and out of the car."
+        - "Where to stop: hospital entrance or your accommodation nearby."
+      after: "A taxi is not an ambulance. If the patient needs medical care or must lie down during the journey, ask the hospital to arrange an ambulance."
+    - heading: "Going back: Amrita Hospital to Kochi Airport"
+      paragraphs:
+        - "For your flight home, allow up to an hour for the drive, then add the time your airline asks you to be at the airport (often about three hours before an international flight). Book the pickup a day ahead if you can, and tell us if the discharge time changes."
+  links:
+    - text: "All Kochi Airport taxi fares"
+      url: "/taxi/kochi-airport/#fares"
+    - text: "Kochi Airport to Aster Medcity taxi"
+      url: "/taxi/kochi-airport-to-aster-medcity/"
+    - text: "Kochi Airport to Lakeshore Hospital taxi"
+      url: "/taxi/kochi-airport-to-lakeshore-hospital/"
+    - text: "Kochi Airport to Rajagiri Hospital taxi"
+      url: "/taxi/kochi-airport-to-rajagiri-hospital/"
+    - text: "Tempo traveller from Kochi Airport (large families)"
+      url: "/tempo-traveller-kochi-airport/"
+  stay_note: true
+  faqs:
+    - q: "How far is Amrita Hospital from Cochin International Airport?"
+      a: "About 25 km by road. The same distance applies from Amrita Hospital back to Kochi Airport, although the exact figure depends on the route the driver takes."
+    - q: "How long does it take from Kochi Airport to Amrita Hospital?"
+      a: "Usually 35 to 60 minutes by road. Allow the longer time at busy hours or in heavy rain."
+    - q: "How much is a taxi from Kochi Airport to Amrita Hospital?"
+      a: "Send us your arrival time, number of people and bags on WhatsApp (+91 94006 20615). We confirm the exact fare before you book, and you do not need to pay anything to get a quote."
+    - q: "Can I book a taxi for a late night arrival?"
+      a: "Yes, our service is available 24 hours a day. Book ahead and send your flight number so the driver knows when you land."
