@@ -12,3 +12,4 @@
   Work on all four every week.
 - 28 Nov: Anand says Tour With Anand has Facebook and Instagram pages. No links to them found in the website repo. Links received 28 Nov: https://www.facebook.com/share/1MMfQBWTyZ/ and https://www.instagram.com/tour_with_anand/ and YouTube https://www.youtube.com/@tour_with_anand (all added in PR 42). Open: Ertiga seats 4 or 5; cancellation rule.
 - 28 Nov: Anand sent 19 real Ertiga photos (2 cars; hills, tea estates, waterfall, hotel, interiors, one beside Adiyogi statue). 8 used in PR 43; unused ones can serve route pages later (ask him to resend if needed).
+- 30 Nov: Anand says most people press X on the WhatsApp popup; he chose "small bubble, later" (replaces the 26 Nov request to show it after 2 seconds).
