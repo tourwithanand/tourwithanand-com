@@ -121,6 +121,21 @@ chat_card_text: "Group arriving at Kochi Airport? Tell me how many people and yo
     </div>
   </section>
 
+  <!-- REAL PHOTOS -->
+  <section class="tt-section" id="photos">
+    <div class="section-container">
+      <h2 class="section-title">Our Tempo Traveller: real photos</h2>
+      <p class="tt-photos-lead">No stock pictures. This is our own Force Tempo Traveller that picks up groups at Kochi Airport.</p>
+      <div class="tt-photos">
+        <img src="/images/fleet/tempo-traveller-side.webp" width="1200" height="546" loading="lazy" decoding="async" alt="Tour With Anand's white Force Tempo Traveller parked in Kochi, side view with curtains">
+        <img src="/images/fleet/tempo-traveller-interior-seats.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Inside our Tempo Traveller: clean white seat covers, window curtains and roof AC vents">
+        <img src="/images/fleet/tempo-traveller-interior-ambient-light.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Tempo Traveller interior with warm ambient lighting for evening airport pickups">
+        <img src="/images/fleet/tempo-traveller-front.webp" width="546" height="1200" loading="lazy" decoding="async" alt="Front view of the Tour With Anand Force Tempo Traveller in Kochi">
+      </div>
+      <p class="tt-photos-cta"><a class="tt-book" href="https://wa.me/919400620615?text=Hi%2C%20I%20saw%20your%20Tempo%20Traveller%20photos.%20I%20want%20a%20quote%20from%20Kochi%20Airport." data-loc="tempo_photos">Get a quote for this Tempo Traveller</a></p>
+    </div>
+  </section>
+
   <!-- ROUTES -->
   <section class="tt-section tt-alt" id="routes">
     <div class="section-container">
@@ -557,6 +572,15 @@ chat_card_text: "Group arriving at Kochi Airport? Tell me how many people and yo
   .tt-rate h3 { font-size: 17px; }
   .tt-rate .tt-book { padding: 13px; }
   .tt-steps, .tt-notes, .tt-form { grid-template-columns: 1fr; }
+}
+.tt-photos-lead { text-align: center; color: #b4b8bf; max-width: 640px; margin: -10px auto 26px; line-height: 1.7; }
+.tt-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 1000px; margin: 0 auto; }
+.tt-photos img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; border: 1px solid rgba(255,204,0,.25); display: block; }
+.tt-photos img:first-child { grid-column: 1 / -1; aspect-ratio: 1200 / 546; }
+.tt-photos-cta { text-align: center; margin-top: 22px; }
+@media (max-width: 768px) {
+  .tt-photos { grid-template-columns: 1fr 1fr; }
+  .tt-photos img:last-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; object-position: 50% 65%; }
 }
 </style>
 
