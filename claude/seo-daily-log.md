@@ -60,3 +60,4 @@ Audit: tour_page layout linked to missing /kochi-airport-tempo-traveller/ (10 pa
 Done: PR #53 https://github.com/tourwithanand/tourwithanand-com/pull/53 (open).
 Next: Tue 1 Dec Tempo Kochi guide (tempo vs taxi; avoid per-km rates unless Anand gives them). After #52/#53 merge, upgrade tempo page Sun 6 Dec.
 Open questions: tempo luggage space (12/17 seat), per-km or fixed quote, what the quote includes; Amrita fares; 15 years claim; Trivandrum fares/meeting point; Ertiga seats; cancellation rule.
+Update: Anand said "Merge 53"; merged, Pages build succeeded 30 Nov 00:28 UTC. Next: ask for indexing of /tempo-traveller-kochi-airport/. #52 still open.

@@ -13,7 +13,7 @@ Review 27 Dec, then write the next plan from learnings.md.
 - [ ] Tempo Trivandrum: upgrade page for "12 seater traveller in trivandrum" (position 10)
 - [ ] Tempo Kochi: improve /tempo-traveller-kochi-airport/ (brings enquiries; "discovered, not indexed" on 27 Nov)
 - [x] Add llms.txt (PR #50, merged 29 Nov)
-- [x] Mon 30 Nov audit fix: broken tempo link on 10 tour pages + 2 missing blog pictures (PR #53, waiting)
+- [x] Mon 30 Nov audit fix: broken tempo link on 10 tour pages + 2 missing blog pictures (PR #53, merged 30 Nov)
 - [ ] Owner: confirm T1/T3 meeting points at Kochi
 
 ## Week 2 (4 - 10 Dec)
