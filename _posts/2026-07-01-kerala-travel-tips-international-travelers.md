@@ -2,7 +2,7 @@
 layout: default
 title: "What Every International Traveler Should Know Before Visiting Kerala"
 date: 2026-07-01 10:00:00 +0530
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-30
 description: "Planning a trip to God's Own Country? Read these essential Kerala travel tips for international travelers covering safety, culture, and transit."
 permalink: /blog/kerala-travel-tips-international-travelers/
 image: "/images/places-to-visit-kerala-mobile.png"
@@ -20,7 +20,7 @@ keywords: "kerala travel tips for international travelers, visiting kerala for t
   },
   "headline": "{{ page.title }}",
   "description": "{{ page.description }}",
-  "image": "https://tourwithanand.com/What%20Every%20International%20Traveler%20Should%20Know%20Before%20Visiting%20Kerala.jpg",  
+  "image": "https://tourwithanand.com/images/what-every-international-traveler-kerala-1200.webp",  
   "author": {
     "@type": "Organization",
     "name": "Tour With Anand",
@@ -181,7 +181,7 @@ keywords: "kerala travel tips for international travelers, visiting kerala for t
     <h1 class="blog-title">What Every International Traveler Should Know Before Visiting Kerala</h1>
   </header>
 
-  <img src="/What%20Every%20International%20Traveler%20Should%20Know%20Before%20Visiting%20Kerala.jpg" alt="Tour With Anand guide showcasing a Toyota Innova Crysta for international travelers in Kerala" class="blog-hero-image">
+  <img src="/images/what-every-international-traveler-kerala-1200.webp" width="1200" height="670" alt="Tour With Anand guide showcasing a Toyota Innova Crysta for international travelers in Kerala" class="blog-hero-image">
 
   <div class="blog-content">
     <p>Planning a trip to Kerala is incredibly exciting. With its emerald-green backwaters, mist-covered tea plantations in Munnar, and rich cultural heritage, it is easy to see why this tropical paradise is ranked as one of the top destinations in Asia.</p>
