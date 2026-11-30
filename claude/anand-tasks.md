@@ -15,6 +15,11 @@
 2. Answer: Amrita Hospital fares (Sedan/Ertiga/Innova); is 'over 15 years' on route pages correct?
 3. Ask 3 recent customers for a Tripadvisor review (message sent in report)
 
+## Given 30 Nov (waiting for confirmation)
+1. Request indexing: /private-driver-kerala/, /kerala-tours-from-germany/, /kerala-tours-from-france/ (merged 29 Nov)
+2. Answer 3 tempo traveller questions (luggage, per km/fixed, inclusions) for the 1 Dec guide
+3. Bing Places listing (draft description sent)
+
 ## To do
 - [ ] Bing Places: list Tour With Anand (import from Bing Webmaster) – same name/phone/website
 - [ ] Apple Business Connect (businessconnect.apple.com) listing

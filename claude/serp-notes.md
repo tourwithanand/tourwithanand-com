@@ -15,3 +15,12 @@ Kochi baseline of 26 Nov is in the Project plan doc.
 Seen: rome2rio (~23.7 km, 24 min estimate; FAQs: cheapest way, without a car, places to stay), inboundtrip (26 km, 45 min, lists fares), bluebirdtravels, taxiautofare, kmvts.kerala.gov.in (23-25 km, 35-40 min), amrita.edu (25 km, ~60 min).
 Official hospital contacts: amritahospitals.org/kochi/contact-us and /international-patients (hospital says its international team coordinates airport transfers).
 Not verified: nearest metro station to the hospital; feeder bus fare (sources conflict) - do not state.
+## 30 Nov (Mon weekly check; WebSearch is US-only, order is not Google India rank; first 5 links)
+- kochi airport taxi: uber.com, wingie (irrelevant), makemytrip, atobtransfer, welcomepickups. Also cabbazar, hurryupcabs, sixt, kiwitaxi. Own site not seen.
+- tempo traveller kochi airport rental: traveltoindia, transrentals (12 and 17 seater pages), kayak, hurryupcabs; bluebirdtravels lists 9-26 seater. Own site not seen. Seat-size pages are common.
+- trivandrum airport taxi: uber, adanione (airport operator), rome2rio, sixt, adaniairports. Unchanged from 28 Nov.
+- tempo traveller trivandrum airport 12 seater: transrentals, savaari, makemytrip, indiamart, clearcarrental (has a 12-seater Trivandrum airport page). Own site not seen.
+- Sabarimala: many 2026-27 season guides (chikucab, kochimunnartaxi, cochinairportcab, keralaholidaytaxi). Topics: Nilakkal parking, virtual queue, season dates. Claims not verified.
+- "is Uber available at Cochin airport": uber.com COK pages dominate; airporttransferportal guide.
+- "tempo traveller rent per km Kerala": rate cards (trivenicabs, transrentals) - needs Anand's rates for us to answer.
+- WebSearch does not show People-also-ask boxes.

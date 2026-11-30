@@ -41,3 +41,22 @@ Done: PR #48 (open) https://github.com/tourwithanand/tourwithanand-com/pull/48 -
 Noted: route template claims 'over 15 years' - ask Anand to confirm. Hospital phones left unlinked so they don't count as call leads.
 Open questions: Amrita fares; 15 years; Trivandrum fares/terminal/meeting point; Ertiga 4 or 5 seats; cancellation rule.
 Update: Anand said "Merge 48"; merged, Pages build succeeded 29 Nov 01:17 UTC. Next: confirm indexing request for the Amrita page.
+## 2026-11-30 (Mon) - audit day
+Data: seo-data export of 29 Nov, 20-26 vs 13-19 Nov. Waiting at start: #52 (not from this run).
+
+| Segment | Impr | Clicks (query) | Best keyword | Pos (last wk) |
+|---|---|---|---|---|
+| Taxi Kochi | 56 / 26 | 0 / 0 | cochin airport to munnar taxi | 3 (-) ; main 'kochi airport taxi' 71.5 |
+| Tempo Kochi | 0 / 2 | 0 / 0 | - | - |
+| Taxi Trivandrum | 32 / 33 | 0 / 0 | ~80 (prepaid rates 79.5); main 85 (80.4) | |
+| Tempo Trivandrum | 24 / 17 | 0 / 0 | 12 seater traveller in trivandrum | 10.3 (-); main 20 (19) |
+
+Top queries (impr): amrita distance 20 (9.3); trivandrum airport taxi 9 (85); tempo traveller in trivandrum 8 (22.8); trivandrum tempo traveller 8 (22.9); two at 7.
+Top pages by clicks: / 6; /taxi/kochi-airport/ 2; tempo rentals 1.
+Quick wins: Amrita queries 8.3-9.7; 12 seater 10.3; cochin airport to sabarimala distance 11 (blog).
+Enquiries: whatsapp_click 90 vs 72 (+ Event_Whatsapp 0 vs 66; rename, not cleanly comparable); calls 20 vs 23; form_start 40 vs 50. Organic sessions 43.
+Experiments: none due (first 17 Dec).
+Audit: tour_page layout linked to missing /kochi-airport-tempo-traveller/ (10 pages); 2 blog hero images missing - fixed in PR #53. Known minor, not fixed: 3 tempo routes lack description; 2 duplicate route description pairs; unused _tours/ folder duplicates _tour_packages/ (not built; do not delete). JSON-LD, include params, H1, alt, sitemap canonical, robots: OK.
+Done: PR #53 https://github.com/tourwithanand/tourwithanand-com/pull/53 (open).
+Next: Tue 1 Dec Tempo Kochi guide (tempo vs taxi; avoid per-km rates unless Anand gives them). After #52/#53 merge, upgrade tempo page Sun 6 Dec.
+Open questions: tempo luggage space (12/17 seat), per-km or fixed quote, what the quote includes; Amrita fares; 15 years claim; Trivandrum fares/meeting point; Ertiga seats; cancellation rule.

@@ -12,7 +12,8 @@ Review 27 Dec, then write the next plan from learnings.md.
 - [x] Kochi taxi: upgrade the Amrita Hospital route page (PR #48, live 29 Nov)
 - [ ] Tempo Trivandrum: upgrade page for "12 seater traveller in trivandrum" (position 10)
 - [ ] Tempo Kochi: improve /tempo-traveller-kochi-airport/ (brings enquiries; "discovered, not indexed" on 27 Nov)
-- [ ] Add llms.txt (none found on 28 Nov) - Monday
+- [x] Add llms.txt (PR #50, merged 29 Nov)
+- [x] Mon 30 Nov audit fix: broken tempo link on 10 tour pages + 2 missing blog pictures (PR #53, waiting)
 - [ ] Owner: confirm T1/T3 meeting points at Kochi
 
 ## Week 2 (4 - 10 Dec)
@@ -37,6 +38,7 @@ Review 27 Dec, then write the next plan from learnings.md.
 ### Taxi - Kochi airport (/taxi/kochi-airport/, _taxi_routes/)
 kochi airport taxi, cochin airport taxi, kochi airport taxi service, cochin airport taxi service, kochi airport taxi fare, taxi from kochi airport, cochin airport cab, CIAL taxi, kochi airport pickup/drop; routes to Munnar, Alleppey, Thekkady, Kumarakom, Fort Kochi, Varkala, Kovalam, Guruvayur, Sabarimala (Pamba), Thrissur, Kozhikode, Amrita Hospital and returns; late night, child seat, Innova, NRI pickup, hospital visitors, pilgrims, tour packages
 From Search Console: kochi/cochin airport to amrita hospital distance, amrita hospital to (kochi) airport distance, cochin airport to sabarimala distance/taxi, kochi to sabarimala (taxi/distance), kochi airport to pamba (distance by road), pamba to kochi/cochin airport distance, nearest airport to sabarimala, kochi airport to munnar taxi fare/cab, kochi to athirapally, best sabarimala packages in kochi/cochin
+From Search Console (30 Nov): cabs in kochi airport, kochi airport cab, pamba to kochi airport distance, kochi airport to pamba distance, sabarimala nearest airport, anand taxi service (brand)
 ### Tempo traveller - Kochi airport
 tempo traveller kochi (airport) / cochin airport, rental kochi, ernakulam / aluva, 12/17/26 seater kochi, Force Urbania kochi, luxury, to Munnar/Alleppey/Thekkady/Sabarimala, group/family/wedding/pilgrimage; rent per km in Kerala; seats in a 12 seater
 From Search Console: tempo traveller rent in ernakulam
