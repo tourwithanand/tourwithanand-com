@@ -2,7 +2,7 @@
 layout: default
 title: "The Ultimate First-Timer's Guide to Kerala: Luxury Travel & Itinerary Tips"
 date: 2026-06-29 10:00:00 +0530
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-30
 description: "Planning your first trip to Kerala? Discover essential travel tips, the best destinations, and why booking a private English-speaking chauffeur from Kochi Airport is a must."
 permalink: /blog/ultimate-kerala-guide-first-timers/
 image: "/images/places-to-visit-unesco-hertiage-places-in-south-india.png"
@@ -20,7 +20,7 @@ keywords: "kerala travel guide for foreigners, private driver kochi airport, lux
   },
   "headline": "{{ page.title }}",
   "description": "{{ page.description }}",
-  "image": "https://tourwithanand.com/Mobile%20Munnar%20Scenery%20Hero%20Section.jpg",  
+  "image": "https://tourwithanand.com/images/kochi-airport-to-munnar-taxi-scenic-1200.webp",  
   "author": {
     "@type": "Organization",
     "name": "Tour With Anand",
@@ -181,7 +181,7 @@ keywords: "kerala travel guide for foreigners, private driver kochi airport, lux
     <h1 class="blog-title">The Ultimate First-Timer's Guide to Kerala: Luxury Travel & Itinerary Tips</h1>
   </header>
 
-  <img src="/Mobile%20Munnar%20Scenery%20Hero%20Section.jpg" alt="Tour With Anand guide showcasing Munnar scenery with a luxury Innova Crysta taxi" class="blog-hero-image">
+  <img src="/images/kochi-airport-to-munnar-taxi-scenic-1200.webp" width="1200" height="800" alt="Tour With Anand guide showcasing Munnar scenery with a luxury Innova Crysta taxi" class="blog-hero-image">
 
   <div class="blog-content">
     <p>Kerala, affectionately known as "God's Own Country," is a destination that captivates international travelers with its serene backwaters, lush hill stations, golden beaches, and rich cultural heritage. If you are flying into <strong>Cochin International Airport (COK)</strong> for the first time, you are about to experience one of the most welcoming, pristine, and beautiful regions in South Asia.</p>
