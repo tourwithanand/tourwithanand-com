@@ -1,31 +1,33 @@
 landing_page,channel,sessions,engaged_sessions
-/taxi/kochi-airport,Paid Search,97,72
-/sabarimala-taxi-kochi-airport,Paid Search,73,48
-/,Direct,53,14
-/tempo-traveller-kochi-airport,Paid Search,49,35
-/,Organic Search,19,17
-/taxi/kochi-airport,Direct,11,5
-/taxi/kochi-airport,Organic Search,10,10
-/tempo-traveller-rentals-kochi-kerala,Direct,10,6
+/taxi/kochi-airport,Paid Search,96,73
+/sabarimala-taxi-kochi-airport,Paid Search,79,54
+/,Direct,59,9
+/tempo-traveller-kochi-airport,Paid Search,47,32
+/,Organic Search,20,17
+/taxi/kochi-airport,Direct,12,4
+/taxi/kochi-airport,Organic Search,12,11
 /sabarimala-taxi-kochi-airport,Direct,8,1
 /sabarimala-taxi-kochi-airport,Organic Search,5,1
+(not set),Paid Search,4,2
 /,Paid Search,4,1
 /blog/kerala-travel-tips-international-travelers,Direct,4,0
 /customer-reviews,Direct,4,0
-/taxi/kochi-airport-to-sabarimala-pamba,Paid Search,4,3
 /tempo-traveller-rentals-kochi-kerala,Paid Search,4,2
-(not set),Paid Search,3,2
 /blog,Direct,3,0
-/blog/kochi-airport-to-sabarimala-pilgrimage-taxi,Paid Search,3,3
 /south-india-tours,Direct,3,0
+/taxi/kochi-airport-to-sabarimala-pamba,Direct,3,0
+/taxi/kochi-airport-to-sabarimala-pamba,Paid Search,3,2
+(not set),Direct,2,2
 /about-us,Direct,2,0
-/blog/kochi-airport-to-sabarimala-pilgrimage-taxi,Direct,2,2
+/blog/kochi-airport-to-sabarimala-pilgrimage-taxi,Paid Search,2,2
 /blog/ultimate-kerala-guide-first-timers,Direct,2,0
 /sabarimala-taxi-kochi-airport,Cross-network,2,1
+/taxi/kochi-airport-to-munnar,Paid Search,2,0
 /taxi/kochi-airport-to-sabarimala-pamba,Organic Search,2,1
 /taxi/kochi-airport-to-thattekad-bird-sanctuary,Organic Search,2,1
-/tempo-traveller-ernakulam,Paid Search,2,2
-(not set),Direct,1,1
+/tempo-traveller-ernakulam,Paid Search,2,1
+/tempo-traveller-rentals-kochi-kerala,Direct,2,0
+(not set),Organic Search,1,0
 (not set),Referral,1,0
 /,Referral,1,0
 /kerala-tours-from-uk,Direct,1,1
@@ -33,8 +35,6 @@ landing_page,channel,sessions,engaged_sessions
 /south-india-tours/aarupadai-veedu-tour-packages-from-bangalore-airport,Organic Search,1,1
 /south-india-tours/aarupadai-veedu-tour-packages-from-chennai-airport,Organic Search,1,1
 /taxi/kochi-airport,Cross-network,1,1
-/taxi/kochi-airport-to-munnar,Paid Search,1,0
-/taxi/kochi-airport-to-silent-valley-national-park,Organic Search,1,1
 /taxi/kochi-airport-to-taj-malabar,Direct,1,1
 /taxi/kochi-airport-to-zuri-kumarakom,Direct,1,0
 /tempo-traveller-aluva,Paid Search,1,1
