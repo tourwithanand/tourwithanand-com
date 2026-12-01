@@ -3,7 +3,7 @@ layout: tempo_page
 destination_slug: "sabarimala-pamba"
 destination_name: "Pamba (Sabarimala)"
 distance_km: "180"
-travel_time: "4.5 Hours"
+travel_time: "4 to 5 Hours"
 route_terrain: "highways followed by dense forest roads and steep ghat sections"
 pickup_locations: "Kochi Airport (COK), Ernakulam Railway Station, Aluva, and Cochin City"
 primary_vehicles: "12 to 17-Seater Tempo Travellers & VIP Force Urbania Coaches"
