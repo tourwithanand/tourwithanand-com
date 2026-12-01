@@ -16,3 +16,4 @@
 | 30 Nov | #54 | WhatsApp card (2 s) -> small bubble (20 s / half page) | whatsapp_click, button_location chat_popup, all pages | All whatsapp_click 90 in 20-26 Nov (popup share not in export) | 21 Dec | - |
 | 1 Dec | #55 | New guide /blog/tempo-traveller-vs-taxi-kerala-group-trip/ + 3 internal links | "tempo traveller kochi (airport)", "how many people fit in a 12 seater" -> guide, /tempo-traveller-kochi-airport/, rentals page | 21-27 Nov: Tempo Kochi 0 query impr; kochi-airport tempo page no GSC row; rentals page 4 impr / 1 click / pos 24 (7d). 28d leads: airport page 30 WA + 9 calls; rentals 17 WA + 11 calls | 22 Dec | - |
 | 1 Dec | #56 | Correct Pamba/Nilakkal distances | "cochin airport to sabarimala distance" -> Sabarimala blog and related pages | 21-27 Nov: query 11.0 / 2 impr / 0 clicks | 22 Dec | - |
+| 1 Dec | #57 | Sabarimala drive time 4 to 5 hours, Pamba-Nilakkal 17 km | Sabarimala pages and blog | same as #56 (cannot separate) | 22 Dec | - |
