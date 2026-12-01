@@ -2,7 +2,7 @@
 layout: tempo_page
 destination_slug: "sabarimala-pamba"
 destination_name: "Pamba (Sabarimala)"
-distance_km: "155"
+distance_km: "180"
 travel_time: "4.5 Hours"
 route_terrain: "highways followed by dense forest roads and steep ghat sections"
 pickup_locations: "Kochi Airport (COK), Ernakulam Railway Station, Aluva, and Cochin City"
@@ -24,5 +24,5 @@ sabarimala_fares: true
 track_route: "sabarimala_tempo"
 wa_text: "Hi Anand, I need a Sabarimala tempo traveller."
 sticky_wa_label: "WhatsApp fare"
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 ---
