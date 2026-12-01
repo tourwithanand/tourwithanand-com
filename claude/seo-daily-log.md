@@ -82,3 +82,4 @@ Found: Sabarimala distance conflicts - tempo airport page 170 km to Nilakkal, re
 Open questions: Trivandrum tempo sizes / 24x7 / pickup point; km to Nilakkal and Pamba; tempo luggage space; tempo airport fares or per-km; Amrita fares; 15 years claim; Ertiga 4 or 5 seats (new guide uses 5 from fare data); cancellation rule.
 Update: Anand said "Merge 55"; merged, Pages deployment succeeded 1 Dec 01:48 UTC. Next: confirm indexing request for the guide.
 Later 1 Dec: Anand answered (see facts.md). Opened PR #56 (distances Pamba 180 / Nilakkal 154) https://github.com/tourwithanand/tourwithanand-com/pull/56. Open: 12 vs 10/13 seats; drive times to Pamba/Nilakkal; Pamba-Nilakkal 21 km vs 26.
+Update: Anand said "Merge 56"; merged, Pages deployment succeeded 1 Dec. Next: confirm indexing request for the Sabarimala blog guide.
