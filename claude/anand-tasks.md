@@ -23,7 +23,7 @@
 
 ## Given 1 Dec (waiting for confirmation)
 1. (#55 merged 1 Dec) Request indexing: /tempo-traveller-kochi-airport/ and the new guide
-2. Answer Trivandrum tempo questions (sizes, 24x7/number, pickup point) + Sabarimala distance - needed Wed 2 Dec
+2. DONE 1 Dec - Answered Trivandrum tempo questions (sizes, 24x7/number, pickup point) + Sabarimala distance - needed Wed 2 Dec
 3. Facebook post about the group guide (caption sent)
 
 ## To do
@@ -35,7 +35,7 @@
 - [ ] Send 3 real photos at Trivandrum airport pickup for the Trivandrum pages
 - [ ] Send 3 real photos on the Sabarimala/Pamba route
 - [ ] Answer: exact vehicles available at Trivandrum (taxi types, tempo traveller seats)
-- [ ] Answer: is Trivandrum service 24×7, and same WhatsApp number?
+- [x] Trivandrum service is 24x7, same number (1 Dec)
 - [ ] Ask 5 recent customers for a Tripadvisor review (message ready in facts.md link)
 - [ ] Record one 20-second Reel: airport pickup / welcome board
 - [ ] Viator/GetYourGuide supplier sign-up (draft steps will be provided)

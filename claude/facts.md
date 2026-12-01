@@ -13,3 +13,8 @@
 - 28 Nov: Anand says Tour With Anand has Facebook and Instagram pages. No links to them found in the website repo. Links received 28 Nov: https://www.facebook.com/share/1MMfQBWTyZ/ and https://www.instagram.com/tour_with_anand/ and YouTube https://www.youtube.com/@tour_with_anand (all added in PR 42). Open: Ertiga seats 4 or 5; cancellation rule.
 - 28 Nov: Anand sent 19 real Ertiga photos (2 cars; hills, tea estates, waterfall, hotel, interiors, one beside Adiyogi statue). 8 used in PR 43; unused ones can serve route pages later (ask him to resend if needed).
 - 30 Nov: Anand says most people press X on the WhatsApp popup; he chose "small bubble, later" (replaces the 26 Nov request to show it after 2 seconds).
+- 1 Dec (Anand, verbatim "Tempo sizes 10,13,17,26 / Same number 24/7 / Yes as per request / To pamba 180 / To nilkal 154"), replying to questions about Trivandrum tempo and distances:
+  - Trivandrum Airport tempo traveller sizes: 10, 13, 17, 26 seats. Same number, 24/7.
+  - "Yes as per request": read as pickup at the airport as the guest requests (exact meeting point not given - do not state a specific spot).
+  - Kochi Airport to Pamba 180 km; to Nilakkal 154 km.
+  - OPEN: site (and Sabarimala fares) say 12 seater. Is there still a 12 seater, and do 10/13 also apply at Kochi? Do not remove 12 seater or change fares until he answers.
