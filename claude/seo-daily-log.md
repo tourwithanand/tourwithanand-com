@@ -85,3 +85,4 @@ Later 1 Dec: Anand answered (see facts.md). Opened PR #56 (distances Pamba 180 /
 Update: Anand said "Merge 56"; merged, Pages deployment succeeded 1 Dec. Next: confirm indexing request for the Sabarimala blog guide.
 Later 1 Dec: Anand answered times/12 seater/17 km. Opened PR #57 https://github.com/tourwithanand/tourwithanand-com/pull/57. Open: Trivandrum 10/13 sizes vs 12 seater.
 Update: Anand said "merge 57"; merged, Pages deployment succeeded 1 Dec. All PRs closed.
+Anand posted the group guide on Facebook (and Instagram, per "already posted"). Guide link in a FB comment: suggested, not confirmed. Indexing requests: not confirmed.
