@@ -18,3 +18,6 @@
   - "Yes as per request": read as pickup at the airport as the guest requests (exact meeting point not given - do not state a specific spot).
   - Kochi Airport to Pamba 180 km; to Nilakkal 154 km.
   - OPEN: site (and Sabarimala fares) say 12 seater. Is there still a 12 seater, and do 10/13 also apply at Kochi? Do not remove 12 seater or change fares until he answers.
+- 1 Dec (Anand, verbatim "yes its 12 seater / drive time 4 to 5 hrs / pamaba nilakkal 17km"):
+  - He has a 12 seater (keep 12 seater on the site). For the Trivandrum list "10,13,17,26": the 13 is read as possibly the same 12 seater - NOT confirmed; whether Kochi has a 10 seater is also open. Say "12 seater" and do not add 13 until confirmed.
+  - Kochi Airport to Pamba / Nilakkal drive time: 4 to 5 hours. Pamba to Nilakkal: 17 km. (154 + 17 differs from 180; use his figures.)

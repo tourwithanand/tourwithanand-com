@@ -83,3 +83,4 @@ Open questions: Trivandrum tempo sizes / 24x7 / pickup point; km to Nilakkal and
 Update: Anand said "Merge 55"; merged, Pages deployment succeeded 1 Dec 01:48 UTC. Next: confirm indexing request for the guide.
 Later 1 Dec: Anand answered (see facts.md). Opened PR #56 (distances Pamba 180 / Nilakkal 154) https://github.com/tourwithanand/tourwithanand-com/pull/56. Open: 12 vs 10/13 seats; drive times to Pamba/Nilakkal; Pamba-Nilakkal 21 km vs 26.
 Update: Anand said "Merge 56"; merged, Pages deployment succeeded 1 Dec. Next: confirm indexing request for the Sabarimala blog guide.
+Later 1 Dec: Anand answered times/12 seater/17 km. Opened PR #57 https://github.com/tourwithanand/tourwithanand-com/pull/57. Open: Trivandrum 10/13 sizes vs 12 seater.
