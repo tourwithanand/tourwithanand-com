@@ -24,7 +24,7 @@
 ## Given 1 Dec (waiting for confirmation)
 1. (#55 merged 1 Dec) Request indexing: /tempo-traveller-kochi-airport/ and the new guide
 2. DONE 1 Dec - Answered Trivandrum tempo questions (sizes, 24x7/number, pickup point) + Sabarimala distance - needed Wed 2 Dec
-3. Group guide post: Facebook DONE 1 Dec (10:03, WhatsApp button). Instagram NOT yet posted - waiting for confirmation.
+3. DONE 1 Dec - group guide posted to Facebook and Instagram via Meta Business Suite (earlier FB post deleted and redone; Anand said "done"). Do not repeat.
 
 ## To do
 - [ ] Bing Places: list Tour With Anand (import from Bing Webmaster) – same name/phone/website
