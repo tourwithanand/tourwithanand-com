@@ -20,3 +20,5 @@
 - 30 Nov 2026: PR #53 merged ("Merge 53" from Anand), Pages build succeeded.
 - 30 Nov 2026: PR #54 opened - WhatsApp popup becomes a small bubble after 20 s or half-page scroll.
 - 30 Nov 2026: PR #54 merged ("Merge 54" from Anand), Pages build succeeded.
+- 29-30 Nov: #52 (real tempo traveller photos) merged 30 Nov (not made by the daily SEO run).
+- 1 Dec 2026: PR #55 opened - guide "Tempo Traveller or taxi for a group trip in Kerala".

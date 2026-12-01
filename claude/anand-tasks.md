@@ -4,6 +4,7 @@
 - [x] Bing Webmaster Tools + sitemap (27 Nov)
 - [x] Search Console 404 "Validate fix" (27 Nov)
 - [x] Tripadvisor review link shared with drivers (27 Nov)
+- [x] Real tempo traveller photos (added in PR #52, 30 Nov)
 
 ## Given 28 Nov (waiting for confirmation)
 1. Merge #41 + Request indexing (guide URL; also /tempo-traveller-kochi-airport/)
@@ -20,13 +21,17 @@
 2. Answer 3 tempo traveller questions (luggage, per km/fixed, inclusions) for the 1 Dec guide
 3. Bing Places listing (draft description sent)
 
+## Given 1 Dec (waiting for confirmation)
+1. Merge #55 + Request indexing: /tempo-traveller-kochi-airport/ and the new guide
+2. Answer Trivandrum tempo questions (sizes, 24x7/number, pickup point) + Sabarimala distance - needed Wed 2 Dec
+3. Facebook post about the group guide (caption sent)
+
 ## To do
 - [ ] Bing Places: list Tour With Anand (import from Bing Webmaster) – same name/phone/website
 - [ ] Apple Business Connect (businessconnect.apple.com) listing
 - [ ] Justdial listing (taxi + tempo traveller, Kochi and Trivandrum)
 - [ ] Sulekha listing
 - [ ] Facebook page: check name/phone/website match the site; add Tripadvisor link
-- [ ] Send 5 real photos of tempo travellers (inside + outside) for the tempo traveller pages
 - [ ] Send 3 real photos at Trivandrum airport pickup for the Trivandrum pages
 - [ ] Send 3 real photos on the Sabarimala/Pamba route
 - [ ] Answer: exact vehicles available at Trivandrum (taxi types, tempo traveller seats)

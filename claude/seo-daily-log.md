@@ -61,3 +61,22 @@ Done: PR #53 https://github.com/tourwithanand/tourwithanand-com/pull/53 (open).
 Next: Tue 1 Dec Tempo Kochi guide (tempo vs taxi; avoid per-km rates unless Anand gives them). After #52/#53 merge, upgrade tempo page Sun 6 Dec.
 Open questions: tempo luggage space (12/17 seat), per-km or fixed quote, what the quote includes; Amrita fares; 15 years claim; Trivandrum fares/meeting point; Ertiga seats; cancellation rule.
 Update: Anand said "Merge 53"; merged, Pages build succeeded 30 Nov 00:28 UTC. Next: ask for indexing of /tempo-traveller-kochi-airport/. #52 still open.
+
+## 2026-12-01 (Tue) - new content day (Tempo Kochi)
+Data: seo-data export of 30 Nov, 21-27 vs 14-20 Nov. No PRs waiting at start.
+
+| Segment | Impr | Clicks (query) | Best keyword | Pos (last wk) |
+|---|---|---|---|---|
+| Taxi Kochi | 75 / 33 | 0 / 0 | cochin airport to munnar taxi | 3 (-); main 77 (-) |
+| Tempo Kochi | 0 / 2 | 0 / 0 | - | - |
+| Taxi Trivandrum | 29 / 28 | 0 / 0 | airport taxi trivandrum | 81.5 (79); main 84.5 (81.1) |
+| Tempo Trivandrum | 20 / 21 | 0 / 0 | 12 seater traveller in trivandrum | 11 (9) |
+
+Top queries (impr): amrita distance 16 (9.1); trivandrum airport taxi 8 (84.5); trivandrum tempo traveller 8 (22.9); tempo traveller in trivandrum 7 (24); trivandrum airport taxi service 7 (87.4).
+Top pages by clicks: / 6; tempo rentals 1; /taxi/kochi-airport/ 1; Aarupadai Chennai 1.
+Quick wins: Amrita queries 8.5-10.5; cochin airport to sabarimala distance 11; 12 seater Trivandrum 11.
+Enquiries: whatsapp_click 97 vs 75 (+Event_Whatsapp 0 vs 43; renamed ~20 Nov, compare with care); calls 17 vs 25; form_start 37 vs 51; organic sessions 46.
+Experiments: none due (first 17 Dec).
+Done: PR #55 (open) https://github.com/tourwithanand/tourwithanand-com/pull/55 - guide, fares from _data via Liquid. Rendered with python-liquid + 390px screenshot.
+Found: Sabarimala distance conflicts - tempo airport page 170 km to Nilakkal, rentals page 150 km and tempo route page 155 km to Pamba (Pamba is beyond Nilakkal). Fix after Anand confirms. Rentals page table says Alleppey 2.5 h, airport tempo page 2 h 15.
+Open questions: Trivandrum tempo sizes / 24x7 / pickup point; km to Nilakkal and Pamba; tempo luggage space; tempo airport fares or per-km; Amrita fares; 15 years claim; Ertiga 4 or 5 seats (new guide uses 5 from fare data); cancellation rule.
