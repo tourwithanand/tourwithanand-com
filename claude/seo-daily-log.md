@@ -80,3 +80,4 @@ Experiments: none due (first 17 Dec).
 Done: PR #55 (open) https://github.com/tourwithanand/tourwithanand-com/pull/55 - guide, fares from _data via Liquid. Rendered with python-liquid + 390px screenshot.
 Found: Sabarimala distance conflicts - tempo airport page 170 km to Nilakkal, rentals page 150 km and tempo route page 155 km to Pamba (Pamba is beyond Nilakkal). Fix after Anand confirms. Rentals page table says Alleppey 2.5 h, airport tempo page 2 h 15.
 Open questions: Trivandrum tempo sizes / 24x7 / pickup point; km to Nilakkal and Pamba; tempo luggage space; tempo airport fares or per-km; Amrita fares; 15 years claim; Ertiga 4 or 5 seats (new guide uses 5 from fare data); cancellation rule.
+Update: Anand said "Merge 55"; merged, Pages deployment succeeded 1 Dec 01:48 UTC. Next: confirm indexing request for the guide.

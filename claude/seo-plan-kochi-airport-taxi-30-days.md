@@ -17,7 +17,7 @@ Review 27 Dec, then write the next plan from learnings.md.
 - [ ] Owner: confirm T1/T3 meeting points at Kochi
 
 ## Week 2 (4 - 10 Dec)
-- [x] Guide: tempo traveller vs taxi for a group trip in Kerala (both tempo segments) - PR #55, 1 Dec, waiting
+- [x] Guide: tempo traveller vs taxi for a group trip in Kerala (both tempo segments) - PR #55, merged 1 Dec
 - [ ] Guide: Kochi Airport prepaid taxi vs pre-booked taxi
 - [ ] Guide: Uber, Ola and taxis at Kochi Airport
 - [ ] Improve top 20 airport route pages (by impressions); fix duplicate route pages; WebP banners

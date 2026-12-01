@@ -22,7 +22,7 @@
 3. Bing Places listing (draft description sent)
 
 ## Given 1 Dec (waiting for confirmation)
-1. Merge #55 + Request indexing: /tempo-traveller-kochi-airport/ and the new guide
+1. (#55 merged 1 Dec) Request indexing: /tempo-traveller-kochi-airport/ and the new guide
 2. Answer Trivandrum tempo questions (sizes, 24x7/number, pickup point) + Sabarimala distance - needed Wed 2 Dec
 3. Facebook post about the group guide (caption sent)
 
