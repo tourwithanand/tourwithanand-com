@@ -88,3 +88,19 @@ Update: Anand said "merge 57"; merged, Pages deployment succeeded 1 Dec. All PRs
 Anand posted the group guide on Facebook (and Instagram, per "already posted"). Guide link in a FB comment: suggested, not confirmed. Indexing requests: not confirmed.
 Correction: only Facebook is posted; Instagram steps sent, awaiting confirmation.
 Anand said "done": group guide posted on Facebook + Instagram. Followers seen in his screenshot 1 Dec: Facebook 2.9K, Instagram 227. Indexing requests still not confirmed.
+
+## 2026-12-02 (Wed) - improve day (Tempo Trivandrum)
+Data: seo-data export of 1 Dec (latest/summary.md still covers 22-28 Nov, so numbers repeat 1 Dec). No PRs waiting at start.
+
+| Segment | Impr | Clicks (query) | Best keyword | Pos (last wk) |
+|---|---|---|---|---|
+| Taxi Kochi | 85 / 38 | 0 / 0 | kochi airport to munnar taxi 63.5; main 75-77 | |
+| Tempo Kochi | 0 / 1 | 0 / 0 | - | - |
+| Taxi Trivandrum | 30 / 31 | 0 / 0 | airport taxi trivandrum 81 | 80.3 |
+| Tempo Trivandrum | 16 / 22 | 0 / 0 | 12 seater traveller in trivandrum 12 | 9.5 |
+
+Quick wins: Amrita distance queries 8.4-10.7 (15 impr).
+Enquiries: whatsapp_click 95 vs 86; calls 18 vs 26; form_start 33 vs 54; organic sessions 50. Best 28d pages: /taxi/kochi-airport/, /sabarimala-taxi-kochi-airport/, tempo rentals.
+Experiments: none due (first 17 Dec).
+Done: PR #58 https://github.com/tourwithanand/tourwithanand-com/pull/58 - Trivandrum tempo page: title, quick answer, size guide, 4 FAQs, links.
+Open questions: Trivandrum 10/13 vs 12 seater; Amrita fares; 15 years claim; Trivandrum taxi fares; cancellation rule; are tolls/parking/driver allowance truly included in tempo fares (page says so).

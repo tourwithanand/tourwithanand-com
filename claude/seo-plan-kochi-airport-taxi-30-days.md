@@ -10,7 +10,7 @@ Review 27 Dec, then write the next plan from learnings.md.
 - [x] Redirect old 404 addresses (PR #39)
 - [x] Trivandrum taxi: arrival guide (PR #41, live 28 Nov)
 - [x] Kochi taxi: upgrade the Amrita Hospital route page (PR #48, live 29 Nov)
-- [ ] Tempo Trivandrum: upgrade page for "12 seater traveller in trivandrum" (position 10)
+- [x] Tempo Trivandrum: upgrade page (PR #58, 2 Dec)
 - [ ] Tempo Kochi: improve /tempo-traveller-kochi-airport/ (brings enquiries; "discovered, not indexed" on 27 Nov)
 - [x] Add llms.txt (PR #50, merged 29 Nov)
 - [x] Mon 30 Nov audit fix: broken tempo link on 10 tour pages + 2 missing blog pictures (PR #53, merged 30 Nov)
