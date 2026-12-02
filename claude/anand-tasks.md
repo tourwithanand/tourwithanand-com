@@ -41,6 +41,6 @@
 - [ ] Viator/GetYourGuide supplier sign-up (draft steps will be provided)
 
 ## Given 2 Dec (waiting for confirmation)
-1. Request indexing: /tempo-traveller-kochi-airport/, the tempo-vs-taxi guide, /taxi/kochi-airport-to-amrita-hospital/
+1. DONE 2 Dec - Request indexing: /tempo-traveller-kochi-airport/, the tempo-vs-taxi guide, /taxi/kochi-airport-to-amrita-hospital/ (+ Trivandrum tempo page after merge of #58). Do not repeat.
 2. Answer: do Trivandrum 10/13 seaters exist besides the 12 seater? Are tolls/parking/driver allowance included in tempo fares?
 3. Send 3 real photos at Trivandrum airport pickup

@@ -106,3 +106,5 @@ Done: PR #58 https://github.com/tourwithanand/tourwithanand-com/pull/58 - Trivan
 Open questions: Trivandrum 10/13 vs 12 seater; Amrita fares; 15 years claim; Trivandrum taxi fares; cancellation rule; are tolls/parking/driver allowance truly included in tempo fares (page says so).
 
 Update: Anand said "Merge 58"; merged 2 Dec. Next: confirm indexing request for /tempo-traveller-trivandrum-airport/. Thu 3 Dec: Taxi Kochi guide.
+
+2 Dec later: Anand confirmed indexing requests done (task 1). He asked for visitors by country/state/city and pages for 1-2 Dec; answered from GA4 via Windsor (1 Dec: 74 sessions, India 53 incl. Telangana 17, Kerala 7; 2 Dec partial: 12). GA4 shows visitors, not search words.
