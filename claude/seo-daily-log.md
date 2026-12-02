@@ -104,3 +104,5 @@ Enquiries: whatsapp_click 95 vs 86; calls 18 vs 26; form_start 33 vs 54; organic
 Experiments: none due (first 17 Dec).
 Done: PR #58 https://github.com/tourwithanand/tourwithanand-com/pull/58 - Trivandrum tempo page: title, quick answer, size guide, 4 FAQs, links.
 Open questions: Trivandrum 10/13 vs 12 seater; Amrita fares; 15 years claim; Trivandrum taxi fares; cancellation rule; are tolls/parking/driver allowance truly included in tempo fares (page says so).
+
+Update: Anand said "Merge 58"; merged 2 Dec. Next: confirm indexing request for /tempo-traveller-trivandrum-airport/. Thu 3 Dec: Taxi Kochi guide.
