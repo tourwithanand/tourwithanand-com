@@ -199,6 +199,7 @@ margin-top: 25px;
 <ul>
 <li>Book in advance, especially in peak season (December to February and April to May school holidays) when vehicles get scarce.</li>
 <li>Share your flight number when booking so the driver can track delays and adjust pickup automatically.</li>
+<li>Not sure whether to use the prepaid counter, an app cab or a pre-booked taxi? Read our guide to <a href="/blog/uber-ola-taxi-kochi-airport/">Uber, Ola and taxis at Kochi Airport</a>.</li>
 <li>If you want to stop at waterfalls or viewpoints en route, say so when booking. Most drivers are happy to build in stops, but it helps to set expectations upfront.</li>
 </ul>
 
