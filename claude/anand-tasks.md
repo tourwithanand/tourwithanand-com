@@ -44,3 +44,8 @@
 1. DONE 2 Dec - Request indexing: /tempo-traveller-kochi-airport/, the tempo-vs-taxi guide, /taxi/kochi-airport-to-amrita-hospital/ (+ Trivandrum tempo page after merge of #58). Do not repeat.
 2. Answer: do Trivandrum 10/13 seaters exist besides the 12 seater? Are tolls/parking/driver allowance included in tempo fares?
 3. Send 3 real photos at Trivandrum airport pickup
+
+## Given 3 Dec (waiting for confirmation)
+1. Merge #59 (reply 'merge 59'), then Request indexing for /blog/uber-ola-taxi-kochi-airport/
+2. Answer: is the Kochi taxi really available 24 hours for late-night pickups? Do 10/13 seaters exist at Trivandrum besides the 12 seater?
+3. Send 3 real photos at Trivandrum airport pickup (still open)

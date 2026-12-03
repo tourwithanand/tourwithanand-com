@@ -19,7 +19,7 @@ Review 27 Dec, then write the next plan from learnings.md.
 ## Week 2 (4 - 10 Dec)
 - [x] Guide: tempo traveller vs taxi for a group trip in Kerala (both tempo segments) - PR #55, merged 1 Dec
 - [ ] Guide: Kochi Airport prepaid taxi vs pre-booked taxi
-- [ ] Guide: Uber, Ola and taxis at Kochi Airport
+- [x] Guide: Uber, Ola and taxis at Kochi Airport (PR #59, 3 Dec)
 - [ ] Improve top 20 airport route pages (by impressions); fix duplicate route pages; WebP banners
 - [ ] Sabarimala blog: queries at positions 11-24 ("cochin airport to sabarimala taxi/distance"); link to /sabarimala-taxi-kochi-airport/
 - [ ] Trivandrum taxi page: unique content (needs one-way fares from Anand)

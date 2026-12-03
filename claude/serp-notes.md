@@ -24,3 +24,6 @@ Not verified: nearest metro station to the hospital; feeder bus fare (sources co
 - "is Uber available at Cochin airport": uber.com COK pages dominate; airporttransferportal guide.
 - "tempo traveller rent per km Kerala": rate cards (trivenicabs, transrentals) - needs Anand's rates for us to answer.
 - WebSearch does not show People-also-ask boxes.
+
+## 3 Dec - sources for Kochi airport transport guide
+CIAL prepaid taxi page (counters both terminals, 24h, tariff 5 May 2022, card payment on m.cial.aero); Uber COK page (Uber taxis not offered at COK; in-app pickup). Ola not on any official page found.

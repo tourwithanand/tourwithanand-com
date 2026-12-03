@@ -108,3 +108,20 @@ Open questions: Trivandrum 10/13 vs 12 seater; Amrita fares; 15 years claim; Tri
 Update: Anand said "Merge 58"; merged 2 Dec. Next: confirm indexing request for /tempo-traveller-trivandrum-airport/. Thu 3 Dec: Taxi Kochi guide.
 
 2 Dec later: Anand confirmed indexing requests done (task 1). He asked for visitors by country/state/city and pages for 1-2 Dec; answered from GA4 via Windsor (1 Dec: 74 sessions, India 53 incl. Telangana 17, Kerala 7; 2 Dec partial: 12). GA4 shows visitors, not search words.
+
+## 2026-12-03 (Thu) - new content day (Taxi Kochi)
+Data: seo-data export of 2 Dec (summary covers 23-29 Nov vs 16-22 Nov). No PRs waiting at start.
+
+| Segment | Impr | Clicks | Best keyword | Pos |
+|---|---|---|---|---|
+| Taxi Kochi | 98 / 37 | 0 / 0 | amrita distance 9.1; main terms 75-77 | |
+| Tempo Kochi | 0 / 1 | 0 / 0 | - | - |
+| Taxi Trivandrum | 31 / 25 | 0 / 0 | airport taxi trivandrum 81 | 83.5 |
+| Tempo Trivandrum | 14 / 20 | 0 / 0 | 12 seater traveller 12 | 9.5 |
+
+Quick wins: Amrita distance queries 8.4-10.7. Enquiries: whatsapp_click 99 vs 96; calls 16 vs 28; form_start 33 vs 47; organic sessions 50.
+Experiments: none due (first 17 Dec).
+Done: PR #59 https://github.com/tourwithanand/tourwithanand-com/pull/59 - guide Uber/Ola/taxis at Kochi Airport (CIAL prepaid facts, Uber page, fixed fares from data) + 3 internal links. Rendered with python-liquid, JSON-LD valid.
+Facts found: CIAL prepaid counters at Domestic + International terminals, 24h, cards accepted (m.cial.aero), tariff dated 5 May 2022. Uber COK page: Uber taxis not offered for airport rides. Ola: unverified. KMRL airport-Aluva feeder bus (2020, Rs 50, every 40 min) may be outdated - not used.
+Open questions: is Kochi taxi truly 24h for late-night pickups; Trivandrum 10/13 vs 12 seater; Amrita fares; 15 years claim; Trivandrum fares; cancellation rule.
+Note: no Monday audit today. Subagent used only to read public pages.
