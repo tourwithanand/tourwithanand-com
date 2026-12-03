@@ -259,6 +259,8 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 <a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20our%20group%20is%20arriving%20at%20Trivandrum%20Airport.%20Number%20of%20people%2C%20bags%2C%20date%20and%20drop%20place%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_group">Ask for a Group Quote</a>
 </div>
 
+<p>Flying into Kochi instead? See how the prepaid counter, app cabs and pre-booked taxis compare in our <a href="/blog/uber-ola-taxi-kochi-airport/">Kochi Airport taxi guide</a>.</p>
+
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="blog-faq">
 <details><summary>How do I get from Trivandrum Airport to my hotel?</summary><p>You can use the prepaid taxi counter in the arrivals area, book an app cab such as Ola or Uber on your phone, take a metered auto-rickshaw or the KSRTC Air-Rail electric bus, or pre-book a private taxi that you confirm before you fly.</p></details>
