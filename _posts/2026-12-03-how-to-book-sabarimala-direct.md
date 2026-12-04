@@ -215,7 +215,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <h2 id="travel">Getting to Nilakkal and Pamba from Kochi</h2>
 <p>Most pilgrims who fly in land at Kochi (Cochin) Airport, then drive to Nilakkal or Pamba. Plan around <strong>4 to 5 hours</strong> by road, more in the season when traffic is heavy. Where a vehicle can drop and pick up depends on its size, and the rules can change on the day. Our <a href="/sabarimala-taxi-kochi-airport/">Kochi Airport to Pamba (Sabarimala) taxi page</a> shows the current fares and drop rules.</p>
 <ul>
-<li><strong>Cars (Sedan, Ertiga, Innova):</strong> <a href="/sabarimala-taxi-kochi-airport/#rates">round trip from ₹7,000</a>, with the driver waiting during your darshan.</li>
+<li><strong>Cars (Sedan, Ertiga, Innova):</strong> <a href="/sabarimala-taxi-kochi-airport/#rates">round trip from ₹7,500</a>, with the driver waiting during your darshan.</li>
 <li><strong>Groups:</strong> a 12, 17 or 26 seater <a href="/tempo-traveller/kochi-to-sabarimala-pamba/">Tempo Traveller to Sabarimala</a> keeps everyone together.</li>
 <li><strong>Coming back:</strong> see <a href="/pamba-to-kochi-airport-taxi/">Pamba to Kochi Airport taxi</a> and book your return pickup in advance.</li>
 </ul>

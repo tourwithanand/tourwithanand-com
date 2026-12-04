@@ -1,6 +1,6 @@
 # Sabarimala (Pamba) fares. ONE source for /sabarimala-taxi-kochi-airport/ and
 # /tempo-traveller/kochi-to-sabarimala-pamba/ (fare table, tempo rules, schema offers).
-# Prices are whole rupees. Round-trip prices MUST match the Google Ads (Sedan 7,000 · Ertiga 8,500 · Innova 10,000).
+# Prices are whole rupees. Round-trip prices MUST match the Google Ads (Sedan 7,500 · Ertiga 8,500 · Innova 10,000).
 
 currency: INR
 
@@ -19,7 +19,7 @@ vehicles:
     name: Sedan
     seats: "Up to 4 pilgrims"
     capacity: 4
-    round_trip: 7000
+    round_trip: 7500
     one_way: 5500
   - key: ertiga
     route_note: "Round trip to Pamba"
