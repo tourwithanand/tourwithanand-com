@@ -34,7 +34,7 @@
 - [ ] Facebook page: check name/phone/website match the site; add Tripadvisor link
 - [ ] Send 3 real photos at Trivandrum airport pickup for the Trivandrum pages
 - [ ] Send 3 real photos on the Sabarimala/Pamba route
-- [ ] Answer: exact vehicles available at Trivandrum (taxi types, tempo traveller seats)
+- [x] Trivandrum vehicles: all types incl. Urbania, same tempo sizes as Kochi (4 Dec)
 - [x] Trivandrum service is 24x7, same number (1 Dec)
 - [ ] Ask 5 recent customers for a Tripadvisor review (message ready in facts.md link)
 - [ ] Record one 20-second Reel: airport pickup / welcome board
