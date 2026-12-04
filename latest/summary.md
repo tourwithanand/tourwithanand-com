@@ -1,27 +1,27 @@
 # Search Console summary (https://tourwithanand.com/)
 
-This week: 2026-11-24 to 2026-11-30 · last week: 2026-11-17 to 2026-11-23
+This week: 2026-11-25 to 2026-12-01 · last week: 2026-11-18 to 2026-11-24
 
 ## Segment totals (all queries, this week / last week)
 
 | Segment | Impressions | Clicks |
 |---|---|---|
-| Taxi – Kochi airport | 109 / 39 | 0 / 0 |
-| Tempo traveller – Kochi airport | 0 / 1 | 0 / 0 |
-| Taxi – Trivandrum airport | 27 / 28 | 0 / 0 |
-| Tempo traveller – Trivandrum airport | 8 / 24 | 0 / 0 |
+| Taxi – Kochi airport | 127 / 41 | 0 / 0 |
+| Tempo traveller – Kochi airport | 2 / 1 | 0 / 0 |
+| Taxi – Trivandrum airport | 29 / 27 | 0 / 0 |
+| Tempo traveller – Trivandrum airport | 7 / 23 | 0 / 0 |
 
 ## Taxi – Kochi airport
 
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
-| kochi airport taxi | 77 / - | 4 / - | 0 / - |
-| cochin airport taxi | 77.5 / - | 10 / - | 0 / - |
+| kochi airport taxi | 76.7 / - | 9 / - | 0 / - |
+| cochin airport taxi | 75.6 / - | 14 / - | 0 / - |
 | kochi airport taxi service | 105 / - | 1 / - | 0 / - |
 | cochin airport taxi service | 76.6 / - | 8 / - | 0 / - |
 | kochi airport taxi fare | - / - | - / - | - / - |
 | taxi from kochi airport | - / - | - / - | - / - |
-| kochi airport cab | 80 / - | 8 / - | 0 / - |
+| kochi airport cab | 78.4 / - | 10 / - | 0 / - |
 | kochi airport to munnar taxi | 65.8 / 11 | 4 / 1 | 0 / 0 |
 | cochin airport to munnar taxi | 63 / 3 | 1 / 2 | 0 / 0 |
 | sabarimala taxi from kochi airport | - / - | - / - | - / - |
@@ -43,12 +43,12 @@ This week: 2026-11-24 to 2026-11-30 · last week: 2026-11-17 to 2026-11-23
 
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
-| trivandrum airport taxi | 82.4 / 88.4 | 8 / 7 | 0 / 0 |
-| trivandrum airport taxi service | 86.6 / 87.8 | 7 / 5 | 0 / 0 |
+| trivandrum airport taxi | 81.8 / 88 | 8 / 7 | 0 / 0 |
+| trivandrum airport taxi service | 78.1 / 87.6 | 8 / 5 | 0 / 0 |
 | trivandrum airport cab | - / - | - / - | - / - |
-| airport taxi trivandrum | 81 / 82.7 | 2 / 3 | 0 / 0 |
+| airport taxi trivandrum | 81.7 / 82.7 | 3 / 3 | 0 / 0 |
 | thiruvananthapuram airport taxi | - / - | - / - | - / - |
-| trivandrum airport cab services | 71.8 / 85.6 | 6 / 7 | 0 / 0 |
+| trivandrum airport cab services | 71.7 / 85.4 | 6 / 7 | 0 / 0 |
 | taxi from trivandrum airport | - / - | - / - | - / - |
 | trivandrum airport to kovalam taxi | - / - | - / - | - / - |
 | trivandrum airport to varkala taxi | - / - | - / - | - / - |
@@ -58,20 +58,19 @@ This week: 2026-11-24 to 2026-11-30 · last week: 2026-11-17 to 2026-11-23
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
 | tempo traveller trivandrum | 21 / 20 | 1 / 2 | 0 / 0 |
-| tempo traveller in trivandrum | 20.7 / 22.3 | 3 / 9 | 0 / 0 |
-| trivandrum tempo traveller | 24.7 / 23 | 3 / 8 | 0 / 0 |
+| tempo traveller in trivandrum | 20.7 / 22.6 | 3 / 8 | 0 / 0 |
+| trivandrum tempo traveller | 21 / 24 | 2 / 8 | 0 / 0 |
 | 12 seater traveller in trivandrum | - / 10.3 | - / 3 | - / 0 |
 | tempo traveller trivandrum airport | - / - | - / - | - / - |
 | traveller trivandrum | 23 / 23 | 1 / 2 | 0 / 0 |
 
 ## Quick wins (position 8–20, last 7 days)
 
-- kochi airport to amrita hospital distance: position 9.7, 12 impressions
-- amrita hospital to airport distance: position 8.3, 6 impressions
-- cochin airport to amrita hospital distance: position 9.2, 6 impressions
-- amrita hospital to kochi airport distance: position 10.8, 4 impressions
+- kochi airport to amrita hospital distance: position 8.7, 11 impressions
+- cochin airport to amrita hospital distance: position 9, 7 impressions
+- amrita hospital to kochi airport distance: position 10.6, 5 impressions
 
-Totals last 7 days: 0 clicks, 192 impressions.
+Totals last 7 days: 0 clicks, 220 impressions.
 
 ## Website enquiries (Google Analytics, same weeks)
 
