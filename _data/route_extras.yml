@@ -53,3 +53,55 @@ amrita-hospital:
       a: "Send us your arrival time, number of people and bags on WhatsApp (+91 94006 20615). We confirm the exact fare before you book, and you do not need to pay anything to get a quote."
     - q: "Can I book a taxi for a late night arrival?"
       a: "Yes, our service is available 24 hours a day. Book ahead and send your flight number so the driver knows when you land."
+
+thekkady:
+  quick_heading: "Kochi Airport to Thekkady: distance and travel time"
+  quick_answer: "Thekkady (Kumily, near Periyar National Park) is about 150 km by road from Kochi (Cochin) International Airport. Plan for roughly 4 to 4.5 hours in a taxi, because the last part is a winding hill road. Map apps can show about 3 hours with no traffic, but stops, slow trucks and ghat bends add time."
+  wa_text: "Hi Anand, I need a taxi from Kochi Airport to Thekkady. Flight/time: "
+  cta: "Get the Thekkady fare on WhatsApp"
+  sections:
+    - heading: "Ways to get from Cochin Airport to Thekkady"
+      paragraphs:
+        - "Thekkady has no airport or railway station of its own, so you will finish the journey by road. The choices are:"
+      points:
+        - "Private taxi from the airport: one car from the terminal to your hotel in Kumily or Thekkady, with no changes. This is the easiest option with luggage, children or after a long flight."
+        - "Bus: you first need to reach a bus stand in Ernakulam or Kottayam, then take a long-distance bus to Kumily. It can take much longer and is hard with heavy bags."
+        - "Tour package: if you also want Munnar, Alleppey or other places, ask us for a combined car-with-driver trip so you do not have to book each leg."
+    - heading: "What the drive is like"
+      paragraphs:
+        - "The first half is on main roads out of the airport area. After the plains, the road climbs into the Western Ghats with many bends, tea and cardamom hills and small towns. Our route page lists the misty Kuttikkanam hills and Pine Forest viewpoints as the usual photo stops. Tell your driver if you want a tea or toilet break."
+        - "If you get car sick on bends, sit in front and ask the driver to drive slowly on the hill section. We suggest an Innova Crysta for more legroom on this road; a sedan or Ertiga works for smaller groups."
+    - heading: "Best time to leave the airport"
+      paragraphs:
+        - "Flights that land in the morning can reach Thekkady by afternoon. If you land late at night, you can still be picked up (our airport taxi is available 24 hours), but many guests prefer to rest near the airport and start early the next day, as the hill road is easier in daylight. Our sister business Cowboy Dorms is an AC dorm hostel near Cochin Airport if you need a bed before an early start."
+        - "Boat rides on Periyar Lake and park activities run at fixed times of day and the schedule can change. Check the current timings and tickets with the Periyar Tiger Reserve or Kerala Tourism before you plan your first day, and let us know your plan so we can suggest when to leave."
+    - heading: "Planning your Thekkady trip"
+      paragraphs:
+        - "Most visitors stay two nights: one day for the lake and the forest, one for spice plantations and a village or cooking experience. Many travellers combine Thekkady with Munnar (hills and tea) and Alleppey or Kumarakom (backwaters) before flying out of Kochi. The same car and driver can stay with you for the whole trip, and we can also arrange a return drop to the airport."
+  links:
+    - text: "Kochi Airport to Munnar taxi"
+      url: "/taxi/kochi-airport-to-munnar/"
+    - text: "Kochi Airport to Alleppey taxi"
+      url: "/taxi/kochi-airport-to-alleppey/"
+    - text: "Kochi Airport to Vagamon taxi"
+      url: "/taxi/kochi-airport-to-vagamon/"
+    - text: "Kochi Airport taxi fares and booking"
+      url: "/taxi/kochi-airport/#fares"
+    - text: "Private driver in Kerala (multi-day trips)"
+      url: "/private-driver-kerala/"
+    - text: "Tempo traveller from Kochi to Thekkady (groups)"
+      url: "/tempo-traveller/kochi-to-thekkady/"
+  stay_note: true
+  faqs:
+    - q: "How far is Thekkady from Kochi Airport?"
+      a: "About 150 km by road to Kumily and Thekkady. The exact distance depends on where your hotel is."
+    - q: "How long does it take from Cochin Airport to Thekkady by taxi?"
+      a: "Plan for about 4 to 4.5 hours. Online maps may show closer to 3 hours without traffic, but the hill road, small towns and any stops make it longer."
+    - q: "How much is a taxi from Kochi Airport to Thekkady?"
+      a: "Send us your arrival time, number of people and bags on WhatsApp (+91 94006 20615). We confirm the fare before you book, and getting a quote is free."
+    - q: "Is there an airport or train station in Thekkady?"
+      a: "No. Most visitors fly into Kochi (Cochin) International Airport and drive to Thekkady, usually by taxi."
+    - q: "Can I combine Thekkady with Munnar or Alleppey in one trip?"
+      a: "Yes. We can plan one car with a driver for the whole route, for example Kochi Airport, Munnar, Thekkady, Alleppey and back to the airport. Message us your dates and we will suggest a plan."
+    - q: "Can I be picked up late at night for Thekkady?"
+      a: "Yes, our airport taxi is available 24 hours. Many guests still choose to sleep near the airport and start early, because the hill road is easier in daylight."
