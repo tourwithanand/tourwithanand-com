@@ -31,3 +31,4 @@
 - 3 Dec 2026: PR #59 merged ("Merge 59" from Anand).
 - 3 Dec 2026: PR #60 merged (Sabarimala direct booking blog; not made by the daily SEO run).
 - 4 Dec 2026: PR #61 opened - Thekkady route page upgrade.
+- 4 Dec 2026: PR #61 merged ("Merge 61" from Anand). Next: request indexing for /taxi/kochi-airport-to-thekkady/.
