@@ -22,3 +22,4 @@
   - He has a 12 seater (keep 12 seater on the site). For the Trivandrum list "10,13,17,26": the 13 is read as possibly the same 12 seater - NOT confirmed; whether Kochi has a 10 seater is also open. Say "12 seater" and do not add 13 until confirmed.
   - Kochi Airport to Pamba / Nilakkal drive time: 4 to 5 hours. Pamba to Nilakkal: 17 km. (154 + 17 differs from 180; use his figures.)
 - 3 Dec (Anand, verbatim "24 hrs available"): Kochi airport taxi is available 24 hours for pickups, incl. late night. Guide #59 wording is correct.
+- 4 Dec (Anand, verbatim '5 hrs Max to thekkady / 152km'): Kochi Airport to Thekkady is 152 km, up to 5 hours at most. Used in PR #61.
