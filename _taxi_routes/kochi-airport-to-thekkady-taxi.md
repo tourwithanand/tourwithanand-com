@@ -4,8 +4,8 @@ from_slug: "kochi-airport"
 from_location: "Kochi Airport"
 to_slug: "thekkady"
 to_location: "Thekkady"
-distance_km: "150"
-travel_time: "4 hr 30 min"
+distance_km: "152"
+travel_time: "4 to 5 hr"
 route_terrain: "dense forest roads, elevation changes, and spice plantation routes"
 suggested_car: "Toyota Innova Crysta for spacious legroom on longer journeys"
 waypoints: "Kuttikkanam misty hills and Pine Forest viewpoints"
@@ -17,7 +17,8 @@ top_attractions: "The primary attraction is the Periyar Lake boat safari. Additi
 internal_link_text: "scenic Kochi Airport to Munnar hill station taxi"
 internal_link_url: "/taxi/kochi-airport-to-munnar/"
 seo_keywords: "kochi airport to thekkady cab, periyar national park taxi, kochi to kumily drop, innova for thekkady trip, kochi airport to thekkady taxi, kerala wildlife tour cab"
-title: "Kochi Airport to Thekkady Taxi Service | Tour With Anand"
-description: "Embark on a beautiful journey into the heart of Kerala's wildlife sanctuary. Relax in air-conditioned comfort while navigating the lush Western Ghats."
+title: "Kochi Airport to Thekkady: 152 km Distance & Taxi | Tour With Anand"
+description: "Cochin Airport to Thekkady (Periyar): about 152 km, 4 to 5 hours by road. 24-hour pickup, English-speaking drivers. Get the fare on WhatsApp before you book."
+last_modified_at: 2026-12-04
 permalink: /taxi/kochi-airport-to-thekkady/
 ---
