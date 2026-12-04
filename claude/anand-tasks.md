@@ -50,3 +50,8 @@
 2. Answer: is the Kochi taxi really available 24 hours for late-night pickups? Do 10/13 seaters exist at Trivandrum besides the 12 seater?
 3. Send 3 real photos at Trivandrum airport pickup (still open)
 3 Dec update: Anand said 'Merge 59' and answered task 2 part 1 (Kochi taxi is 24 hrs). Still open: request indexing for /blog/uber-ola-taxi-kochi-airport/; Trivandrum 10/13 seaters; Trivandrum airport photos.
+
+## Given 4 Dec (waiting for confirmation)
+1. Request indexing: /blog/uber-ola-taxi-kochi-airport/ (still open) and, after merging #61, /taxi/kochi-airport-to-thekkady/
+2. Answer: how long does Kochi Airport to Thekkady really take for your drivers? Trivandrum 10/13 seaters?
+3. Send 3 real photos at Trivandrum airport pickup (still open)

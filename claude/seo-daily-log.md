@@ -125,3 +125,19 @@ Done: PR #59 https://github.com/tourwithanand/tourwithanand-com/pull/59 - guide 
 Facts found: CIAL prepaid counters at Domestic + International terminals, 24h, cards accepted (m.cial.aero), tariff dated 5 May 2022. Uber COK page: Uber taxis not offered for airport rides. Ola: unverified. KMRL airport-Aluva feeder bus (2020, Rs 50, every 40 min) may be outdated - not used.
 Open questions: is Kochi taxi truly 24h for late-night pickups; Trivandrum 10/13 vs 12 seater; Amrita fares; 15 years claim; Trivandrum fares; cancellation rule.
 Note: no Monday audit today. Subagent used only to read public pages.
+
+## 2026-12-04 (Fri) - improve day (Taxi Kochi: Thekkady)
+Data: seo-data export of 3 Dec (summary covers 24-30 Nov vs 17-23 Nov). No PRs waiting at start.
+
+| Segment | Impr | Clicks | Best keyword | Pos |
+|---|---|---|---|---|
+| Taxi Kochi | 109 / 39 | 0 / 0 | amrita distance 9.7; main terms 77 | |
+| Tempo Kochi | 0 / 1 | 0 / 0 | - | - |
+| Taxi Trivandrum | 27 / 28 | 0 / 0 | trivandrum airport cab services 71.8 | 85.6 before |
+| Tempo Trivandrum | 8 / 24 | 0 / 0 | tempo traveller in trivandrum 20.7 | |
+
+Enquiries: whatsapp_click 99 vs 92; calls 13 vs 21; form_start 26 vs 40; organic sessions 48.
+Experiments: none due (first 17 Dec).
+Done: PR #61 https://github.com/tourwithanand/tourwithanand-com/pull/61 - Thekkady page (route_extras.yml key thekkady).
+Note: Thekkady has zero GSC impressions - low-evidence pick; best-impression route pages are Amrita (done) and abad-plaza (7.4 pos, 10 impr).
+Open questions: real Kochi-Thekkady drive time; Trivandrum 10/13 vs 12 seater; Trivandrum fares; Amrita fares; 15 years claim; cancellation rule.

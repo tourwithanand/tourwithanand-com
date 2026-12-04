@@ -29,3 +29,5 @@
 - 1 Dec 2026: PR #57 merged ("merge 57" from Anand), Pages build succeeded.
 - 3 Dec 2026: PR #59 opened - guide Uber, Ola and taxis at Kochi Airport.
 - 3 Dec 2026: PR #59 merged ("Merge 59" from Anand).
+- 3 Dec 2026: PR #60 merged (Sabarimala direct booking blog; not made by the daily SEO run).
+- 4 Dec 2026: PR #61 opened - Thekkady route page upgrade.
