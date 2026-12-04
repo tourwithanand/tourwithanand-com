@@ -56,7 +56,7 @@ amrita-hospital:
 
 thekkady:
   quick_heading: "Kochi Airport to Thekkady: distance and travel time"
-  quick_answer: "Thekkady (Kumily, near Periyar National Park) is about 150 km by road from Kochi (Cochin) International Airport. Plan for roughly 4 to 4.5 hours in a taxi, because the last part is a winding hill road. Map apps can show about 3 hours with no traffic, but stops, slow trucks and ghat bends add time."
+  quick_answer: "Thekkady (Kumily, near Periyar National Park) is about 152 km by road from Kochi (Cochin) International Airport. Plan for 4 to 5 hours in a taxi (up to 5 hours at most), because the last part is a winding hill road with bends, small towns and slow trucks."
   wa_text: "Hi Anand, I need a taxi from Kochi Airport to Thekkady. Flight/time: "
   cta: "Get the Thekkady fare on WhatsApp"
   sections:
@@ -94,9 +94,9 @@ thekkady:
   stay_note: true
   faqs:
     - q: "How far is Thekkady from Kochi Airport?"
-      a: "About 150 km by road to Kumily and Thekkady. The exact distance depends on where your hotel is."
+      a: "About 152 km by road to Thekkady. The exact distance depends on where your hotel is."
     - q: "How long does it take from Cochin Airport to Thekkady by taxi?"
-      a: "Plan for about 4 to 4.5 hours. Online maps may show closer to 3 hours without traffic, but the hill road, small towns and any stops make it longer."
+      a: "Plan for 4 to 5 hours, and up to 5 hours at most. The hill road, small towns, traffic and any stops decide how long it takes."
     - q: "How much is a taxi from Kochi Airport to Thekkady?"
       a: "Send us your arrival time, number of people and bags on WhatsApp (+91 94006 20615). We confirm the fare before you book, and getting a quote is free."
     - q: "Is there an airport or train station in Thekkady?"
