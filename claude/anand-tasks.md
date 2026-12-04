@@ -55,3 +55,5 @@
 1. Request indexing: /blog/uber-ola-taxi-kochi-airport/ (still open) and, after merging #61, /taxi/kochi-airport-to-thekkady/
 2. Answer: how long does Kochi Airport to Thekkady really take for your drivers? Trivandrum 10/13 seaters?
 3. Send 3 real photos at Trivandrum airport pickup (still open)
+
+3 Dec (Anand, 4 Dec): DONE - Request indexing for /blog/uber-ola-taxi-kochi-airport/ was already done on 3 Dec. Do NOT ask again. Still open: indexing for /taxi/kochi-airport-to-thekkady/ (merged 4 Dec); Trivandrum 10/13 seaters; Trivandrum airport photos.
