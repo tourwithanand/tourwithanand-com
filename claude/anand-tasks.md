@@ -59,3 +59,4 @@
 3 Dec (Anand, 4 Dec): DONE - Request indexing for /blog/uber-ola-taxi-kochi-airport/ was already done on 3 Dec. Do NOT ask again. Still open: indexing for /taxi/kochi-airport-to-thekkady/ (merged 4 Dec); Trivandrum 10/13 seaters; Trivandrum airport photos.
 
 4 Dec (Anand): DONE - Request indexing for /taxi/kochi-airport-to-thekkady/. DONE - answered tempo sizes (see facts.md). Trivandrum airport photos: he will collect and send soon (still open - do not nag; ask again after 7 Dec).
+- [ ] (Anand, later) GetYourGuide supplier sign-up under Cowboy Dorms registration (same owner). Claude drafts listing text for 2-3 tours first; need Anand to pick the tours and confirm what the registration paper says.
