@@ -9,6 +9,8 @@ Writes to <out>/latest/:
   ga4_events_7d.csv          event, count this week, count last week
   ga4_leads_by_page_28d.csv  page, lead event, count (last 28 days)
   ga4_landing_7d.csv         landing page, channel, sessions, engaged sessions (last 7 days)
+  ga4_leads_by_channel_7d.csv    channel, lead event, count this week, count last week
+  ga4_leads_by_page_channel_28d.csv  page, channel, lead event, count (last 28 days)
 and appends a "Website enquiries" section to summary.md.
 
 Lead events are the site's twaTrack events (whatsapp_click, call clicks, forms).
@@ -79,11 +81,41 @@ def main(out_dir):
         w.writerow(["landing_page", "channel", "sessions", "engaged_sessions"])
         w.writerows(landing)
 
+    # Enquiries split by channel, so "Organic Search" leads can be tracked on their own.
+    # Optional: if this query fails, the files above and the summary are still written.
+    org_this = org_last = None
+    try:
+        by_ch = {}
+        for tag, rng in (("this", {"startDate": "9daysAgo", "endDate": "3daysAgo"}),
+                         ("last", {"startDate": "16daysAgo", "endDate": "10daysAgo"})):
+            for ch, name, n in run(["sessionDefaultChannelGroup", "eventName"], ["eventCount"], [rng]):
+                if LEAD_RE.search(name):
+                    by_ch.setdefault((ch, name), {"this": 0, "last": 0})[tag] = int(n)
+        with open(os.path.join(latest, "ga4_leads_by_channel_7d.csv"), "w", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(["channel", "event", "this_week", "last_week"])
+            for (ch, name), v in sorted(by_ch.items(), key=lambda kv: -kv[1]["this"]):
+                w.writerow([ch, name, v["this"], v["last"]])
+        org_this = sum(v["this"] for (ch, _), v in by_ch.items() if ch == "Organic Search")
+        org_last = sum(v["last"] for (ch, _), v in by_ch.items() if ch == "Organic Search")
+
+        page_ch = [r for r in run(["pagePath", "sessionDefaultChannelGroup", "eventName"],
+                                  ["eventCount"], month) if LEAD_RE.search(r[2])]
+        page_ch.sort(key=lambda r: -int(r[3]))
+        with open(os.path.join(latest, "ga4_leads_by_page_channel_28d.csv"), "w", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(["page", "channel", "event", "count"])
+            w.writerows(page_ch)
+    except Exception as e:
+        print(f"::warning::GA4 leads-by-channel export failed: {e}")
+
     lead_ev = {k: v for k, v in counts.items() if LEAD_RE.search(k)}
     organic = sum(int(r[2]) for r in landing if r[1] == "Organic Search")
     lines = ["", "## Website enquiries (Google Analytics, same weeks)", ""]
     lines += [f"- {k}: {v['this']} this week / {v['last']} last week"
               for k, v in sorted(lead_ev.items(), key=lambda kv: -kv[1]["this"])] or ["- no lead events found"]
+    if org_this is not None:
+        lines += [f"- Organic Search enquiries (all lead events): {org_this} this week / {org_last} last week"]
     lines += [f"- Organic Search sessions this week: {organic}", "",
               "Top pages by enquiries (28 days):", ""]
     lines += [f"- {r[0]} – {r[1]}: {r[2]}" for r in leads[:10]] or ["- none yet"]
