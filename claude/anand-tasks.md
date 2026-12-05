@@ -60,3 +60,8 @@
 
 4 Dec (Anand): DONE - Request indexing for /taxi/kochi-airport-to-thekkady/. DONE - answered tempo sizes (see facts.md). Trivandrum airport photos: he will collect and send soon (still open - do not nag; ask again after 7 Dec).
 - [ ] (Anand, later) GetYourGuide supplier sign-up under Cowboy Dorms registration (same owner). Claude drafts listing text for 2-3 tours first; need Anand to pick the tours and confirm what the registration paper says.
+
+## Given 5 Dec (waiting for confirmation)
+1. Merge #63 ('merge 63'), then Request indexing for /blog/trivandrum-airport-to-kanyakumari-tempo-traveller/
+2. Send 3 real photos at Trivandrum airport pickup (ask again after 7 Dec; do not nag today) - instead: Post one Reel/photo of a tempo traveller at a Kerala viewpoint (caption sent in report)
+3. Bing Places listing (still open) - 15 min

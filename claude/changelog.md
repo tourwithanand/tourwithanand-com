@@ -32,3 +32,5 @@
 - 3 Dec 2026: PR #60 merged (Sabarimala direct booking blog; not made by the daily SEO run).
 - 4 Dec 2026: PR #61 opened - Thekkady route page upgrade.
 - 4 Dec 2026: PR #61 merged ("Merge 61" from Anand). Next: request indexing for /taxi/kochi-airport-to-thekkady/.
+- 5 Dec 2026: PR #62 merged (Pamba Sedan round-trip fare 7,500; not made by the daily SEO run).
+- 5 Dec 2026: PR #63 opened - guide Trivandrum Airport to Kanyakumari by Tempo Traveller.

@@ -32,7 +32,7 @@ Review 27 Dec, then write the next plan from learnings.md.
 - [ ] Score experiments; rewrite low-CTR titles; write next 30-day plan
 
 ## Content rotation (Tue/Thu/Sat; each segment at least every 2 weeks)
-- 28 Nov Taxi Trivandrum (arrival guide) | 1 Dec Tempo Kochi | 3 Dec Taxi Kochi | 5 Dec Tempo Trivandrum
+- 28 Nov Taxi Trivandrum (arrival guide) | 1 Dec Tempo Kochi | 3 Dec Taxi Kochi | 5 Dec Tempo Trivandrum (Kanyakumari guide, PR #63) | next: 8 Dec Taxi Trivandrum / 10 Dec Tempo Kochi
 
 ## Keywords
 ### Taxi - Kochi airport (/taxi/kochi-airport/, _taxi_routes/)

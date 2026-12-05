@@ -141,3 +141,19 @@ Experiments: none due (first 17 Dec).
 Done: PR #61 https://github.com/tourwithanand/tourwithanand-com/pull/61 - Thekkady page (route_extras.yml key thekkady).
 Note: Thekkady has zero GSC impressions - low-evidence pick; best-impression route pages are Amrita (done) and abad-plaza (7.4 pos, 10 impr).
 Open questions: real Kochi-Thekkady drive time; Trivandrum 10/13 vs 12 seater; Trivandrum fares; Amrita fares; 15 years claim; cancellation rule.
+
+## 2026-12-05 (Sat) - new content day (Tempo Trivandrum)
+Data: seo-data export of 4 Dec (summary covers 25 Nov-1 Dec vs 18-24 Nov). No PRs waiting at start.
+
+| Segment | Impr | Clicks | Best keyword | Pos |
+|---|---|---|---|---|
+| Taxi Kochi | 127 / 41 | 0 / 0 | amrita distance 8.7; main terms 76 | |
+| Tempo Kochi | 2 / 1 | 0 / 0 | - | - |
+| Taxi Trivandrum | 29 / 27 | 0 / 0 | cab services 71.7 | |
+| Tempo Trivandrum | 7 / 23 | 0 / 0 | tempo traveller in trivandrum 20.7 | |
+
+Enquiries: whatsapp_click 99 vs 92; calls 13 vs 21; form_start 26 vs 40; organic sessions 48.
+Experiments: none due (first 17 Dec). Learnings: none yet.
+Done: PR #63 https://github.com/tourwithanand/tourwithanand-com/pull/63 - Kanyakumari tempo guide + 3 links. Facts checked: Rock Memorial 8-4 (district site), Padmanabhapuram Palace closed Mondays (palace site), 90-100 km.
+Open questions: Trivandrum fares; Amrita fares; 15 years claim; cancellation rule; does a 13 seater exist.
+Note: no Monday audit today. Tempo Kochi still ~0 impressions: tempo airport page improve day Sun 6 Dec.
