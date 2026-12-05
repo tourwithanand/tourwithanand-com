@@ -7,4 +7,4 @@
 - Facts used: about 110 km (site), fixed fare from Rs 3,500 sedan (airport_fares.yml), 24-hour pickup.
 - Not used: scenic-1200 Munnar image (AI cartoon, not a real photo); fleet guests-Munnar photo (guest faces, no consent).
 - Connectors: Windsor has only cowboy_dorms Instagram; no instagram_public / facebook_organic, so past posts not checked. social-posts.md was missing, created now.
-- Status: draft sent to Anand, not published.
+- Status: Facebook text post PUBLISHED 5 Dec (post id 1562241970716306_1696943732444104, text only, no photo). Instagram NOT posted: no public JPEG in 4:5-1.91:1 for Munnar; waiting for Anand to send a cropped JPEG.
