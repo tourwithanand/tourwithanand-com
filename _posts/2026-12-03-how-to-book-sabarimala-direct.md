@@ -209,7 +209,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 
 <div class="blog-inline-cta">
 <p><strong>Not sure which route or date to choose?</strong> Send Anand your date and number of pilgrims.</p>
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20am%20planning%20Sabarimala.%20Date%2C%20number%20of%20pilgrims%20and%20pickup%20place%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Ask Anand on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Sabarimala%20taxi." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Ask Anand on WhatsApp</a>
 </div>
 
 <h2 id="travel">Getting to Nilakkal and Pamba from Kochi</h2>
@@ -250,7 +250,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <h3>Plan Your Sabarimala Yatra With Anand</h3>
 <p>Send your date, number of pilgrims and pickup place. We reply with the fare and guide you on the booking. See the <a href="/sabarimala-taxi-kochi-airport/" style="color:#ffcc00;">Sabarimala taxi fares</a>.</p>
 <div class="blog-cta-buttons">
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20am%20planning%20Sabarimala.%20Date%2C%20number%20of%20pilgrims%20and%20pickup%20place%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Sabarimala%20taxi." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
 <a href="tel:+919400620615" class="luxury-btn-outline" data-loc="blog_cta">Call +91 94006 20615</a>
 </div>
 </div>

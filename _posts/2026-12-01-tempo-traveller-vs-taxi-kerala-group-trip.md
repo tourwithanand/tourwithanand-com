@@ -217,7 +217,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 
 <div class="blog-inline-cta">
 <p><strong>Want both prices side by side?</strong> Send your group size, bags, date and places. We will suggest the vehicle and confirm the fare.</p>
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20please%20compare%20a%20Tempo%20Traveller%20and%20cars%20for%20our%20group.%20People%2C%20bags%2C%20date%20and%20places%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Compare on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20please%20compare%20a%20Tempo%20Traveller%20and%20cars%20for%20our%20group." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Compare on WhatsApp</a>
 </div>
 
 <h2 id="fares">Real Fare Comparisons</h2>
@@ -292,7 +292,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 <h3>Get a Group Quote</h3>
 <p>Tell us your group size, bags and plan. See vehicle sizes and photos on our <a href="/tempo-traveller-kochi-airport/" style="color:#ffcc00;">Kochi Airport Tempo Traveller page</a>.</p>
 <div class="blog-cta-buttons">
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20need%20a%20group%20vehicle%20in%20Kerala.%20People%2C%20bags%2C%20date%20and%20places%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20group%20vehicle%20in%20Kerala." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
 <a href="tel:+919400620615" class="luxury-btn-outline" data-loc="blog_cta">Call +91 94006 20615</a>
 </div>
 </div>

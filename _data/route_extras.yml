@@ -5,7 +5,7 @@
 amrita-hospital:
   quick_heading: "Kochi Airport to Amrita Hospital: distance and travel time"
   quick_answer: "Amrita Hospital (AIMS), Edappally, is about 25 km by road from Kochi (Cochin) International Airport. The drive usually takes 35 to 60 minutes depending on traffic; plan on about 45 minutes. The distance from Amrita Hospital back to the airport is about the same."
-  wa_text: "Hi Anand, I need a taxi between Kochi Airport and Amrita Hospital. Flight/time: "
+  wa_text: "Hi Anand, I need a taxi between Kochi Airport and Amrita Hospital."
   cta: "Get the Amrita Hospital fare on WhatsApp"
   sections:
     - heading: "Ways to get from Cochin Airport to Amrita Hospital"
@@ -57,7 +57,7 @@ amrita-hospital:
 thekkady:
   quick_heading: "Kochi Airport to Thekkady: distance and travel time"
   quick_answer: "Thekkady (Kumily, near Periyar National Park) is about 152 km by road from Kochi (Cochin) International Airport. Plan for 4 to 5 hours in a taxi (up to 5 hours at most), because the last part is a winding hill road with bends, small towns and slow trucks."
-  wa_text: "Hi Anand, I need a taxi from Kochi Airport to Thekkady. Flight/time: "
+  wa_text: "Hi Anand, I need a taxi from Kochi Airport to Thekkady."
   cta: "Get the Thekkady fare on WhatsApp"
   sections:
     - heading: "Ways to get from Cochin Airport to Thekkady"

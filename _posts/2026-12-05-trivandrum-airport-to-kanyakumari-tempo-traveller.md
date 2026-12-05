@@ -154,7 +154,7 @@ chat_card_text: "Planning Kanyakumari with a group from Trivandrum Airport? Send
 
 <div class="blog-inline-cta">
 <p><strong>Landing at Trivandrum soon?</strong> Send your group size, bags and date. We will suggest the right vehicle and confirm the fare.</p>
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20need%20a%20Tempo%20Traveller%20from%20Trivandrum%20Airport%20to%20Kanyakumari.%20People%2C%20bags%2C%20date%20and%20return%20or%20stay%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Get a Quote on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Tempo%20Traveller%20from%20Trivandrum%20Airport%20to%20Kanyakumari." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Get a Quote on WhatsApp</a>
 </div>
 
 <h2 id="stops">Stops on the Way</h2>
@@ -220,7 +220,7 @@ chat_card_text: "Planning Kanyakumari with a group from Trivandrum Airport? Send
 <h3>Get a Group Quote from Trivandrum</h3>
 <p>Tell us your group size, bags and plan. See sizes and photos on our <a href="/tempo-traveller-trivandrum-airport/" style="color:#ffcc00;">Trivandrum Airport Tempo Traveller page</a>.</p>
 <div class="blog-cta-buttons">
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20need%20a%20Tempo%20Traveller%20from%20Trivandrum%20Airport%20to%20Kanyakumari.%20People%2C%20bags%2C%20date%20and%20return%20or%20stay%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Tempo%20Traveller%20from%20Trivandrum%20Airport%20to%20Kanyakumari." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
 <a href="tel:+919400620615" class="luxury-btn-outline" data-loc="blog_cta">Call +91 94006 20615</a>
 </div>
 </div>
