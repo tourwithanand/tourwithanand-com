@@ -45,3 +45,6 @@
   - Tours are CUSTOM / tailor-made: itinerary planned together with the customer. No fixed packages, no fixed inclusions or day counts - say "custom itinerary, planned with you", "number of days depends on your plan". Example itineraries may be shown only as clearly labelled ideas ("sample route"), never as fixed packages with prices.
   - Guides: Tour With Anand can PROVIDE a guide. Mostly English (for foreign travellers); for Indian travellers also Tamil, Hindi and Malayalam. Do not claim licensed/government-approved guides or other languages (no German/French etc.) unless confirmed.
   - Still unknown: guide charges; whether the guide travels the whole trip or local guides at sites; tour prices (always "quote on WhatsApp").
+- 5 Dec (Anand, verbatim "Yes we can arrange everything for customers when the request / Yes guide charge seperate"):
+  - Guide: can be arranged as the customer requests (whole-trip guide or local guides at sites - "we arrange everything on request"). Do not specify which unless the customer page context needs it; say "guide on request".
+  - Guide charge is SEPARATE from the vehicle/taxi fare. Say "guide available on request at an extra charge" - never include the guide in "no hidden charges" fares, and never state a guide price.
