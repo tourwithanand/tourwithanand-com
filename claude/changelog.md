@@ -36,3 +36,4 @@
 - 5 Dec 2026: PR #63 opened - guide Trivandrum Airport to Kanyakumari by Tempo Traveller.
 - 5 Dec 2026: PR #63 merged ("Merge 63" from Anand). Next: request indexing for /blog/trivandrum-airport-to-kanyakumari-tempo-traveller/.
 - 5 Dec 2026: PR #64 opened and merged ("Merge 64" from Anand) - real Munnar group photo added to the Kanyakumari guide (Anand approved using the group photo).
+- 5 Dec 2026: PR #65 opened - GA4 export splits enquiries by channel (organic leads measurement; one-time task in the SEO task prompt). Daily SEO scheduled task prompt widened to 8 sectors + organic-lead focus (5 Dec, Anand asked).
