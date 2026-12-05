@@ -157,3 +157,8 @@ Experiments: none due (first 17 Dec). Learnings: none yet.
 Done: PR #63 https://github.com/tourwithanand/tourwithanand-com/pull/63 - Kanyakumari tempo guide + 3 links. Facts checked: Rock Memorial 8-4 (district site), Padmanabhapuram Palace closed Mondays (palace site), 90-100 km.
 Open questions: Trivandrum fares; Amrita fares; 15 years claim; cancellation rule; does a 13 seater exist.
 Note: no Monday audit today. Tempo Kochi still ~0 impressions: tempo airport page improve day Sun 6 Dec.
+
+## 2026-12-05 (Sat) - EVENING run - Taxi Trivandrum airport (improve)
+Earlier today: morning = Tempo Trivandrum (#63/#64), midday = organic tracking #65 + Cowboy links #66 (Kochi). All merged; 0 PRs waiting at start.
+Done: PR #67 https://github.com/tourwithanand/tourwithanand-com/pull/67 - /trivandrum-airport-taxi/: quick answer + USP, "what to send" section, richer WhatsApp prefill + data-loc, related links, Tripadvisor link, 2 FAQs (+JSON-LD). No fares added (none in _data for Trivandrum).
+Open: Trivandrum taxi fares still unknown - "from" price would help CTR.

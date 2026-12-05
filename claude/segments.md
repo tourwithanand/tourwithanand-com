@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | Taxi - Kochi airport | /taxi/kochi-airport/ + _taxi_routes/ | 75 / 33 | cochin airport to munnar taxi (3) | PR #59 Uber/Ola guide (3 Dec, open) / PR #61 Thekkady page (merged 4 Dec) |
 | Tempo - Kochi airport | /tempo-traveller-kochi-airport/, /tempo-traveller-rentals-kochi-kerala/ | 0 / 2 | - | #55 guide (live 1 Dec) / tempo airport page Sun 6 Dec |
-| Taxi - Trivandrum airport | /trivandrum-airport-taxi/ | 29 / 28 | airport taxi trivandrum (81.5); main 84.5 | #41 guide (live 28 Nov) / page upgrade Fri 11 Dec |
+| Taxi - Trivandrum airport | /trivandrum-airport-taxi/ | 29 / 28 | airport taxi trivandrum (81.5); main 84.5 | #41 guide (live 28 Nov) / PR #67 page upgrade (5 Dec evening, open) |
 | Tempo - Trivandrum airport | /tempo-traveller-trivandrum-airport/ | 16 / 22 | 12 seater (12) | PR 58 (2 Dec) / PR #63 Kanyakumari guide (5 Dec, open) |
 | South India tours (new 5 Dec) | /south-india-tours/, _tour_packages/, _tours/ | - | - | not started; need tour list from Anand |
 | Guided tours: Kerala / UNESCO / pilgrim (new 5 Dec) | to decide | - | - | not started; need guide facts |
