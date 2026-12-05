@@ -243,6 +243,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 <h2 id="where">Planning Your First Day</h2>
 <h3>Beach holiday: Kovalam, Poovar or Varkala</h3>
 <p>Kovalam is the closest of the three, so it is the easiest first stop after a long flight. Poovar is a little further south. Varkala is to the north and takes more than an hour. Send the exact resort name, because some beach properties are down narrow lanes or reached by boat, and your driver needs to know where the road drop is.</p>
+<p>Going further south with a group? Read our guide to <a href="/blog/trivandrum-airport-to-kanyakumari-tempo-traveller/">Trivandrum Airport to Kanyakumari by Tempo Traveller</a>, with stops, timings and group sizes.</p>
 <h3>Temple visit or city stay</h3>
 <p>The city centre, East Fort and Sree Padmanabhaswamy Temple are a short drive from the airport. Temples have their own dress code and darshan timings, so check these before you set out, and allow time to leave your luggage at the hotel first.</p>
 <h3>Heading further: Kanyakumari, Alleppey, Kochi or Munnar</h3>
