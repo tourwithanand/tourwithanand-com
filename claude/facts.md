@@ -34,3 +34,8 @@
   - USP confirmed: direct provider, no middleman, no commission, no hidden charges (may be used on pages).
   - OPEN: which South India airports exactly (besides Kochi, Trivandrum)? Which tours / itineraries (South India, UNESCO, pilgrim) with what inclusions? Licensed guide on staff or arranged? Languages guides speak? Do not claim these until answered.
   - Goal: organic (non-paid) leads. Work a different sector each day.
+- 5 Dec (Anand, voice message): Airport pickups possible at Kochi, Trivandrum, Chennai, Bangalore, Trichy, Madurai and "Calcutta" (read as CALICUT / Kozhikode, since all others are South India - CONFIRM before writing Kolkata or Calicut on any page).
+  - MAIN focus stays: Kochi airport taxi + tempo traveller, Trivandrum airport taxi + tempo traveller.
+  - Other airports are for FOREIGN tour leads: foreigners land at Chennai or Bangalore for South India tours - Hampi, UNESCO heritage sites, pilgrim places / temples in Tamil Nadu.
+  - Target countries for foreign leads: UK, US, Canada, Germany, France, Italy, Malaysia, Singapore (and similar).
+  - Scheduled tasks run on Sonnet (Anand: correct, keep it). Prompt was written with Opus on 5 Dec.
