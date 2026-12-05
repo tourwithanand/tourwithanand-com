@@ -204,7 +204,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 
 <div class="blog-inline-cta">
 <p><strong>Know your flight time already?</strong> Send it with your drop place and we will reply with the fare.</p>
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20am%20arriving%20at%20Trivandrum%20Airport.%20My%20flight%2C%20time%20and%20drop%20place%20are%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Get a Quote on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Trivandrum%20Airport%20taxi." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Get a Quote on WhatsApp</a>
 </div>
 
 <h2 id="times">Distances and Drive Times from Trivandrum Airport</h2>
@@ -257,7 +257,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 
 <div class="blog-inline-cta">
 <p><strong>Travelling as a group?</strong> Tell us how many people and bags, your date and your drop place.</p>
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20our%20group%20is%20arriving%20at%20Trivandrum%20Airport.%20Number%20of%20people%2C%20bags%2C%20date%20and%20drop%20place%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_group">Ask for a Group Quote</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20group%20vehicle%20from%20Trivandrum%20Airport." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_group">Ask for a Group Quote</a>
 </div>
 
 <p>Flying into Kochi instead? See how the prepaid counter, app cabs and pre-booked taxis compare in our <a href="/blog/uber-ola-taxi-kochi-airport/">Kochi Airport taxi guide</a>.</p>
@@ -278,7 +278,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 <h3>Book Your Trivandrum Airport Pickup</h3>
 <p>Send your flight number, arrival time, terminal and drop place. See all the details on our <a href="/trivandrum-airport-taxi/" style="color:#ffcc00;">Trivandrum Airport taxi page</a>.</p>
 <div class="blog-cta-buttons">
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20am%20arriving%20at%20Trivandrum%20Airport.%20My%20flight%2C%20time%20and%20drop%20place%20are%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Trivandrum%20Airport%20taxi." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
 <a href="tel:+919400620615" class="luxury-btn-outline" data-loc="blog_cta">Call +91 94006 20615</a>
 </div>
 </div>

@@ -194,7 +194,7 @@ chat_card_text: "Want a fixed-fare taxi waiting when you land at Kochi? Send me 
 
 <div class="blog-inline-cta">
 <p><strong>Want a driver waiting when you land?</strong> Send your flight number, date, number of people and bags.</p>
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20please%20book%20a%20Kochi%20Airport%20taxi.%20Flight%20number%2C%20date%2C%20people%20and%20drop-off%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Book on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Kochi%20Airport%20taxi." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_inline">Book on WhatsApp</a>
 </div>
 
 <h2 id="compare">Side-by-Side</h2>
@@ -233,7 +233,7 @@ chat_card_text: "Want a fixed-fare taxi waiting when you land at Kochi? Send me 
 <h3>Book Your Kochi Airport Taxi</h3>
 <p>Fixed fare, flight tracking and a driver at arrivals. See cars and fares on our <a href="/taxi/kochi-airport/" style="color:#ffcc00;">Kochi Airport taxi page</a>.</p>
 <div class="blog-cta-buttons">
-<a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20please%20book%20a%20Kochi%20Airport%20taxi.%20Flight%20number%2C%20date%2C%20people%20and%20drop-off%3A%20" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Kochi%20Airport%20taxi." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_cta">Book on WhatsApp</a>
 <a href="tel:+919400620615" class="luxury-btn-outline" data-loc="blog_cta">Call +91 94006 20615</a>
 </div>
 </div>
