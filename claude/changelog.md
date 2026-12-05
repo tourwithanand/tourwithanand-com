@@ -39,3 +39,4 @@
 - 5 Dec 2026: PR #65 opened - GA4 export splits enquiries by channel (organic leads measurement; one-time task in the SEO task prompt). Daily SEO scheduled task prompt widened to 8 sectors + organic-lead focus (5 Dec, Anand asked).
 - 5 Dec 2026: Daily SEO task now runs 3x a day (05:53 full run, 12:53 and 17:53 IST extra work runs; PR limit 4 open). Asked by Anand.
 - 5 Dec 2026: PR #65 merged ("Merge 65" from Anand) - GA4 export now writes leads by channel; first data with the next seo-data export (~04:40 IST).
+- 5 Dec 2026: 7 growth tasks agreed with Anand and added to the plan. Google Ads search-term analysis saved to serp-notes.md. PR #66 opened - Cowboy Dorms links on /taxi/kochi-airport/ and /tempo-traveller-kochi-airport/.

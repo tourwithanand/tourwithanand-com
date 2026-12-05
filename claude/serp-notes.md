@@ -27,3 +27,12 @@ Not verified: nearest metro station to the hospital; feeder bus fare (sources co
 
 ## 3 Dec - sources for Kochi airport transport guide
 CIAL prepaid taxi page (counters both terminals, 24h, tariff 5 May 2022, card payment on m.cial.aero); Uber COK page (Uber taxis not offered at COK; in-app pickup). Ola not on any official page found.
+
+## 5 Dec - Google Ads search terms (Windsor google_ads, last 30 days, terms with clicks) -> organic page ideas
+Converting clusters (conversions from Ads, approx):
+- SABARIMALA / PAMBA (strongest): kochi/ernakulam to pamba taxi fare, ernakulam to pamba car booking / cabs / taxi, kochi airport to pamba cab, cochin airport to pamba taxi fare, kochi to sabarimala taxi/cab (~25+ conv). Many start from ERNAKULAM city, not the airport. Organic: /sabarimala-taxi-kochi-airport/ ranks ~84; /ernakulam-to-pamba-taxi redirects there. ACTION: make the Sabarimala page clearly serve "Ernakulam / Kochi city to Pamba" too (pickup anywhere in Kochi), title/H2/FAQ; upgrade /taxi/kochi-airport-to-sabarimala-pamba/ (pos 24.9).
+- KOCHI AIRPORT TAXI generic: cochin airport taxi service (4 conv), kochi airport taxi service (2), cochin airport drop taxi (2), taxi at/in kochi airport, book taxi from kochi airport. Main page /taxi/kochi-airport/ ~pos 76 - authority problem; keep links/listings work.
+- OUTSTATION: taxi/cab service in kochi for outstation (5 conv total). NO organic page. ACTION: candidate new page "Kochi outstation taxi" (one-way/round trip from Kochi to anywhere in Kerala/South India) - use fares from _data only.
+- TEMPO KOCHI: kochi tempo traveller rental (4), 12 seater tempo traveller in kochi (3), tempo traveller rent in kochi (2), cochin to munnar tempo traveller (2), tempo traveller in kerala (2), tempo traveller price/rate in kerala (2). ACTION: rentals page + 12 seater section; Kochi->Munnar tempo route page.
+- Others converting: kochi airport to guruvayur temple taxi fare (2), cochin airport to palakkad, kochi to kollam, varkala to kochi airport, taxi kochi to alleppey, thrissur.
+- Clicks but no conversions: urbania kochi / rental (10+ clicks), kochi airport to pamba (generic), cochin airport prepaid taxi rates, kochi airport to munnar fare.
