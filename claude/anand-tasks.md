@@ -66,3 +66,12 @@
 2. Send 3 real photos at Trivandrum airport pickup (ask again after 7 Dec; do not nag today) - instead: Post one Reel/photo of a tempo traveller at a Kerala viewpoint (caption sent in report)
 3. Bing Places listing (still open) - 15 min
 5 Dec (Anand): "Merge 63" - merged. Task 2 photos: received 7 vehicle photos (not repo-added yet). Still open: indexing for the Kanyakumari guide, Bing Places.
+
+## Growth task 1 drafts (5 Dec) - listings and links
+Same details everywhere (NAP): Name: Tour With Anand | Phone/WhatsApp: +91 94006 20615 | Website: https://tourwithanand.com | Area: Nedumbassery, Kochi (near Cochin International Airport), Kerala | Hours: 24 hours
+Short description (use on Bing Places, Apple Business Connect, Justdial, Sulekha):
+"Tour With Anand is a direct taxi and Tempo Traveller provider at Kochi (Cochin) and Trivandrum airports - no middleman, no commission, no hidden charges. Airport pickups and drops 24 hours, Sedan, Ertiga, Innova Crysta, 12/17/26 seater Tempo Travellers and Force Urbania. Custom Kerala and South India tours with an English-speaking guide on request (extra charge). Pickups also from Chennai, Bangalore, Madurai, Trichy and Calicut airports for tours. WhatsApp +91 94006 20615."
+Categories: Taxi service; Airport shuttle service; Tour operator; Bus and coach rental.
+Partner link request (WhatsApp to hotels/homestays you drop guests at):
+"Hi, this is Anand from Tour With Anand (Kochi airport taxi). We bring guests to your property regularly. Could you add our website https://tourwithanand.com on your 'How to reach us' or 'Airport transfer' page? We can mention your property to our guests too. Thank you!"
+- [ ] Bing Places  - [ ] Apple Business Connect  - [ ] Justdial  - [ ] Sulekha  - [ ] 3 partner hotels asked
