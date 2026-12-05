@@ -40,3 +40,4 @@
   - Target countries for foreign leads: UK, US, Canada, Germany, France, Italy, Malaysia, Singapore (and similar).
   - Scheduled tasks run on Sonnet (Anand: correct, keep it). Prompt was written with Opus on 5 Dec.
 - 5 Dec (Anand, "yes correct"): CONFIRMED - "Calcutta Airport" means CALICUT (Kozhikode) airport. Pickup airports: Kochi, Trivandrum, Chennai, Bangalore, Trichy, Madurai, Calicut. Calicut may now be named on pages.
+- 5 Dec (Anand): Arrival airport by tour type - HAMPI tours: foreigners mostly land at BANGALORE airport. TAMIL NADU TEMPLE / pilgrim tours: they land at CHENNAI airport. Use this pairing on pages (Bangalore -> Hampi; Chennai -> Tamil Nadu temples); do not write "Chennai to Hampi" as the main angle.
