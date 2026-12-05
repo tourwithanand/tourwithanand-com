@@ -65,3 +65,4 @@
 1. Merge #63 ('merge 63'), then Request indexing for /blog/trivandrum-airport-to-kanyakumari-tempo-traveller/
 2. Send 3 real photos at Trivandrum airport pickup (ask again after 7 Dec; do not nag today) - instead: Post one Reel/photo of a tempo traveller at a Kerala viewpoint (caption sent in report)
 3. Bing Places listing (still open) - 15 min
+5 Dec (Anand): "Merge 63" - merged. Task 2 photos: received 7 vehicle photos (not repo-added yet). Still open: indexing for the Kanyakumari guide, Bing Places.
