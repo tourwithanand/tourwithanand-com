@@ -2,7 +2,7 @@
 layout: default
 title: "Trivandrum Airport to Kanyakumari by Tempo Traveller: Group Day Trip Guide"
 date: 2026-12-05 05:30:00 +0530
-last_modified_at: 2026-12-05 05:30:00 +0530
+last_modified_at: 2026-12-05 12:00:00 +0530
 description: "Plan a group trip from Trivandrum Airport to Kanyakumari by Tempo Traveller: distance, drive time, stops, sunrise and sunset, and what to send for a quote."
 permalink: /blog/trivandrum-airport-to-kanyakumari-tempo-traveller/
 image: "/images/fleet/tempo-traveller-side.webp"
@@ -187,6 +187,11 @@ chat_card_text: "Planning Kanyakumari with a group from Trivandrum Airport? Send
 </table>
 </div>
 <p>We also run a Force Urbania for groups that want a luxury ride. If every seat is full and you carry large suitcases, ask for the next size up. Our full comparison is in <a href="/blog/tempo-traveller-vs-taxi-kerala-group-trip/">Tempo Traveller or taxi for a group trip in Kerala</a>. For smaller families, see the <a href="/trivandrum-airport-taxi/">Trivandrum Airport taxi service</a>.</p>
+
+<figure style="margin:0 0 30px;">
+<img src="/images/fleet/tempo-traveller-guests-munnar.webp" width="1200" height="675" alt="A group of guests standing beside a white Force Tempo Traveller outside a hill homestay in Munnar, Kerala" class="blog-hero-image" style="margin-bottom:10px;" loading="lazy">
+<figcaption style="color:#888;font-size:14px;text-align:center;">One of our Tempo Travellers with a group of guests in Munnar.</figcaption>
+</figure>
 
 <h2 id="quote">What to Send for a Quote</h2>
 <ol>
