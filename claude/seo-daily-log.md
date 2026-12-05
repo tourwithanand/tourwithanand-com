@@ -162,3 +162,5 @@ Note: no Monday audit today. Tempo Kochi still ~0 impressions: tempo airport pag
 Earlier today: morning = Tempo Trivandrum (#63/#64), midday = organic tracking #65 + Cowboy links #66 (Kochi). All merged; 0 PRs waiting at start.
 Done: PR #67 https://github.com/tourwithanand/tourwithanand-com/pull/67 - /trivandrum-airport-taxi/: quick answer + USP, "what to send" section, richer WhatsApp prefill + data-loc, related links, Tripadvisor link, 2 FAQs (+JSON-LD). No fares added (none in _data for Trivandrum).
 Open: Trivandrum taxi fares still unknown - "from" price would help CTR.
+
+Update: Anand said 'Merge 67'; merged (squash) 5 Dec evening. Next: Request indexing for https://tourwithanand.com/trivandrum-airport-taxi/.
