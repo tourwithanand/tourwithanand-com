@@ -200,3 +200,5 @@ Update 6 Dec: Anand sent 4 Gemini maps (TN, Kerala, UNESCO, Karnataka); PR #72 n
 Update: Anand said 'Merge 72'; merged (squash) 6 Dec. New maps live on homepage, south-india-tours, blog index, Hampi guide, 4 posts. Open: fix UNESCO map duplicate pin 9 (offered to Anand).
 
 Update 6 Dec: Anand sent 3 banners (Pamba, Kochi airport taxi, Tempo Kochi). Used in PR (seo-page-banners): strips on /taxi/kochi-airport/ and /sabarimala-taxi-kochi-airport/, replaced top banner on /tempo-traveller-rentals-kochi-kerala/. Waiting for merge.
+
+Update: Anand said 'Merge 73'; merged (squash) 6 Dec. Banners live on /taxi/kochi-airport/, /sabarimala-taxi-kochi-airport/, /tempo-traveller-rentals-kochi-kerala/. Next: Request indexing for those 3 URLs.
