@@ -1,0 +1,63 @@
+{%- comment -%}
+Mobile-only (max-width: 767px) helpers for /taxi/kochi-airport/ and /sabarimala-taxi-kochi-airport/.
+Nothing here changes desktop or tablet: every rule sits inside the media query, and the mobile-only
+blocks are display:none above 767px. Hide a block on phones with class "twa-m-hide"; show only on phones with "twa-m-only".
+{%- endcomment -%}
+<style>
+.twa-m-only { display: none; }
+@media (max-width: 767px) {
+  .twa-m-hide { display: none !important; }
+  .twa-m-only { display: block; }
+
+  /* Sticky bottom bar: Call (blue) + WhatsApp (green), half width each */
+  body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important; }
+  html { scroll-padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
+  .floating-widgets .float-btn { width: 50%; height: 58px; font-size: 16px; font-weight: 700; color: #fff; }
+  .floating-widgets .float-call { background: #1a6fe0; color: #fff; border-top: 0; border-right: 1px solid rgba(255,255,255,.28); }
+  .floating-widgets .float-call svg { fill: #fff; }
+  .floating-widgets .float-wa { background: #1da851; }
+
+  /* First screen: proof line + two big buttons */
+  .twa-m-proof { margin: 0 0 14px; color: #fff; font: 600 14.5px/1.4 'Inter', sans-serif; text-align: center; }
+  .twa-m-proof a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .twa-m-only.twa-m-ctas { display: flex; flex-direction: column; gap: 12px; margin: 16px 0 0; }
+  .twa-m-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; border-radius: 12px; box-sizing: border-box; color: #fff !important; font: 700 18px/1 'Inter', sans-serif; text-decoration: none; }
+  .twa-m-btn-call { background: #1a6fe0; }
+  .twa-m-btn-wa { background: #1da851; }
+
+  /* Short form: Name, Phone, Travel date */
+  .twa-m-form { background: #15181e; border: 1px solid rgba(255,204,0,.25); border-radius: 14px; padding: 16px; box-sizing: border-box; }
+  .twa-m-form label { display: block; margin: 0 0 6px; color: #dcdfe4; font: 600 14px/1.3 'Inter', sans-serif; }
+  .twa-m-form input { display: block; width: 100%; min-height: 50px; box-sizing: border-box; margin: 0 0 14px; padding: 0 14px; border: 1px solid rgba(255,255,255,.2); border-radius: 10px; background: #0e1015; color: #fff; font: 400 16px 'Inter', sans-serif; }
+  .twa-m-submit { display: block; width: 100%; min-height: 56px; border: 0; border-radius: 12px; background: #1da851; color: #fff; font: 700 17px/1.2 'Inter', sans-serif; cursor: pointer; }
+  .twa-m-note { margin: 10px 0 0; text-align: center; color: #a0a4ab; font: 400 13px/1.4 'Inter', sans-serif; }
+
+  /* Footer on phones: logo, phone, WhatsApp, address only */
+  .luxury-footer .links-col, .luxury-footer .brand-col p, .luxury-footer .footer-email-item, .luxury-footer .footer-social { display: none !important; }
+  .luxury-footer .footer-wa-item { display: flex !important; }
+  .luxury-footer .footer-grid { gap: 8px; padding-top: 28px; }
+}
+</style>
+<script>
+/* Save the lead (if an endpoint is set in _data/lead_form.yml), then open WhatsApp with the details prefilled. */
+function twaLead(page, f, waText, route) {
+  var ep = {{ site.data.lead_form.endpoint | default: "" | jsonify }};
+  if (ep) {
+    try {
+      var body = { page: location.href, source: page, name: f.name, phone: f.phone, travel_date: f.date, submitted_at: new Date().toISOString(), subject: {{ site.data.lead_form.subject | default: "New lead" | jsonify }} };
+      var key = {{ site.data.lead_form.access_key | default: "" | jsonify }};
+      if (key) { body.access_key = key; }
+      fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body), keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+  if (typeof twaTrack === 'function') {
+    twaTrack('whatsapp_click', 'form', 'Mobile quick form', { key: page + '_mobile_form', button_location: 'form', route: route });
+  }
+  window.open('https://wa.me/919400620615?text=' + encodeURIComponent(waText), '_blank');
+}
+(function () {
+  var t = new Date().toISOString().split('T')[0];
+  var d = document.querySelectorAll('.twa-m-form input[type="date"]');
+  for (var i = 0; i < d.length; i++) { d[i].min = t; }
+})();
+</script>

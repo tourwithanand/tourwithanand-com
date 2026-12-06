@@ -299,20 +299,35 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
 .ap-hero .ap-hero-banner { aspect-ratio: 1776 / 886; height: auto !important; min-height: 0 !important; max-height: none !important; object-fit: contain; object-position: center; }
 </style>
 
+{% include m-lead.html %}
+<style>
+@media (max-width: 767px) {
+  .ap-photos img:nth-child(n+4), .ap-photos-wide { display: none; } /* phones: 3 car photos only */
+}
+</style>
 <!-- HERO: banner, heading, fare strip, main buttons -->
 <section class="ap-hero">
-  <img class="ap-hero-img ap-hero-banner"
-       src="/images/kochi-airport-taxi-banner-anand-innova.webp"
-       srcset="/images/kochi-airport-taxi-banner-anand-innova-1000.webp 1000w, /images/kochi-airport-taxi-banner-anand-innova.webp 1776w"
-       sizes="100vw" width="1776" height="886" fetchpriority="high"
-       alt="Kochi Airport Taxi Service: Anand, the owner, with our white Toyota Innova Crysta. Direct from the owner, no middleman, no commission, no hidden charges">
+  <picture>
+    <source media="(max-width: 767px)" srcset="/images/kochi-airport-taxi-banner-anand-innova-800.webp" width="800" height="399">
+    <img class="ap-hero-img ap-hero-banner"
+         src="/images/kochi-airport-taxi-banner-anand-innova.webp"
+         srcset="/images/kochi-airport-taxi-banner-anand-innova-1000.webp 1000w, /images/kochi-airport-taxi-banner-anand-innova.webp 1776w"
+         sizes="100vw" width="1776" height="886" fetchpriority="high"
+         alt="Kochi Airport Taxi Service: Anand, the owner, with our white Toyota Innova Crysta. Direct from the owner, no middleman, no commission, no hidden charges">
+  </picture>
   <div class="ap-hero-shade"></div>
   <div class="ap-hero-content">
-    <span class="ap-eyebrow">Cochin International Airport (COK) &middot; 24/7</span>
+    <span class="ap-eyebrow twa-m-hide">Cochin International Airport (COK) &middot; 24/7</span>
     <h1>Kochi Airport Taxi Service</h1>
-    <p class="ap-hero-sub">Private 24/7 pickup and drop at Cochin Airport. Personally welcomed by Anand, fixed all-inclusive fares, and a clean Innova Crysta waiting for you.</p>
+    <!-- Mobile proof line. When the Google rating and review count are confirmed, change to: ⭐ 4.9 on Google · NNN reviews · 15+ years -->
+    <p class="twa-m-only twa-m-proof">⭐ <a href="/customer-reviews/">Guest reviews</a> · 15+ years in Kerala</p>
+    <p class="ap-hero-sub twa-m-hide">Private 24/7 pickup and drop at Cochin Airport. Personally welcomed by Anand, fixed all-inclusive fares, and a clean Innova Crysta waiting for you.</p>
     {% include fare-strip.html %}
-    <div class="ap-hero-ctas">
+    <div class="twa-m-only twa-m-ctas">
+      <a href="tel:+919400620615" class="twa-m-btn twa-m-btn-call" data-loc="hero">📞 Call Anand</a>
+      <a href="{{ ap_wa_link }}" class="twa-m-btn twa-m-btn-wa" target="_blank" rel="noopener" data-loc="hero">💬 WhatsApp Fare</a>
+    </div>
+    <div class="ap-hero-ctas twa-m-hide">
       <a href="{{ ap_wa_link }}" class="ap-btn ap-btn-wa" target="_blank" rel="noopener" data-loc="hero">Get Exact Fare on WhatsApp</a>
       <a href="tel:+919400620615" class="luxury-btn-outline ap-btn" data-loc="hero">Call +91 94006 20615</a>
     </div>
@@ -344,7 +359,7 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
   <section id="booking-form" class="ap-section ap-quote">
     <h2>Get Your Exact Kochi Airport Taxi Fare</h2>
     <p class="ap-lead">Fares depend on your destination, vehicle and time. Send your details and Anand replies on WhatsApp with one exact, all-inclusive fare.</p>
-    <form class="ap-form" onsubmit="sendWhatsAppQuote(event)">
+    <form class="ap-form twa-m-hide" onsubmit="sendWhatsAppQuote(event)">
       <div class="ap-form-grid">
         <div class="ap-field">
           <label for="pickup">Pickup Point</label>
@@ -383,6 +398,16 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
       <button type="submit" class="luxury-btn ap-submit">Get Exact Fare on WhatsApp &rarr;</button>
       <p class="ap-form-note">Anand replies on WhatsApp. No payment needed to get a quote.</p>
     </form>
+    <form class="twa-m-only twa-m-form" onsubmit="mQuote(event)">
+      <label for="m-name">Name</label>
+      <input type="text" id="m-name" autocomplete="name" required>
+      <label for="m-phone">Phone number</label>
+      <input type="tel" id="m-phone" autocomplete="tel" inputmode="tel" minlength="7" required>
+      <label for="m-date">Travel date</label>
+      <input type="date" id="m-date" required>
+      <button type="submit" class="twa-m-submit">Get Exact Fare on WhatsApp &rarr;</button>
+      <p class="twa-m-note">We reply within 5 minutes</p>
+    </form>
   </section>
 
   <!-- FARES -->
@@ -409,7 +434,7 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
   <p class="ap-promise-sub">Every Kochi Airport pickup is planned, confirmed and delivered exactly as promised.</p>
 </section>
 
-{% include maxx-video.html src="airport_page_video" heading="Your Welcome at Kochi Airport Arrivals" tap_to_play=true cta_href=ap_wa_link %}
+{% include maxx-video.html src="airport_page_video" heading="Your Welcome at Kochi Airport Arrivals" tap_to_play=true cta_href=ap_wa_link extra_class="twa-m-hide" %}
 
 <div class="ap-wrap">
 
@@ -473,7 +498,7 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
       </div>
     </div>
     <p class="ap-lead" style="margin-top:18px;">Not sure which terminal? Your ticket shows it, or send us your flight number on WhatsApp and we will check it for you. We track your flight, so if it lands early or late the driver is still there, with no extra waiting charge for flight delays. Terminal 2 is the business jet terminal for private and charter flights.</p>
-    <p class="ap-lead">Landing late at night or flying out very early? Our sister business <a href="https://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near Cochin Airport, so you can rest close to the terminal and we drive you on when you are ready.</p>
+    <p class="ap-lead twa-m-hide">Landing late at night or flying out very early? Our sister business <a href="https://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near Cochin Airport, so you can rest close to the terminal and we drive you on when you are ready.</p>
     <div class="ap-center">
       <a href="{{ ap_wa_link }}" class="luxury-btn ap-btn" target="_blank" rel="noopener" data-loc="terminal_guide">Send My Flight Number</a>
     </div>
@@ -515,7 +540,7 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
         <h3>Toyota Innova Crysta</h3>
         <p>The gold standard for Kerala travel. Smooth suspension and captain seats make it perfect for long, scenic drives to Munnar or Thekkady.</p>
       </div>
-      <div class="ap-card ap-fleet-card">
+      <div class="ap-card ap-fleet-card twa-m-hide">
         <img src="/images/vehicles-kochi-airport-tempo-traveller.webp" alt="Force Urbania and Tempo Traveller for groups from Kochi Airport" width="634" height="394" loading="lazy">
         <h3>Force Urbania &amp; Tempo</h3>
         <p>Comfortable group transport with wide aisles, large windows and push-back seats for groups of 8 to 17 passengers.</p>
@@ -573,10 +598,10 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
       </a>
     </div>
 
-    <h3 class="ap-subhead">Distance, Taxi Time &amp; Fares from Kochi Airport</h3>
-    <p class="ap-lead ap-lead-sm">Approximate road distance and drive time from Cochin International Airport (COK), under normal traffic. Prices are standard one-way starting fares.</p>
+    <h3 class="ap-subhead twa-m-hide">Distance, Taxi Time &amp; Fares from Kochi Airport</h3>
+    <p class="ap-lead ap-lead-sm twa-m-hide">Approximate road distance and drive time from Cochin International Airport (COK), under normal traffic. Prices are standard one-way starting fares.</p>
     <input type="checkbox" id="ap-more-routes" class="ap-more-cb" aria-hidden="true" tabindex="-1">
-    <div class="ap-table-wrap ap-table-open ap-table-fares">
+    <div class="ap-table-wrap ap-table-open ap-table-fares twa-m-hide">
       <table class="ap-table">
         <thead><tr><th>Kochi Airport to</th><th>Distance</th><th>Taxi Time</th><th>Sedan <span class="ap-from">from</span></th><th>Ertiga <span class="ap-from">from</span></th><th>Innova <span class="ap-from">from</span></th></tr></thead>
         <tbody>
@@ -606,10 +631,10 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
         </tbody>
       </table>
     </div>
-    <label for="ap-more-routes" class="ap-more-btn"><span class="ap-more-open">See all routes (23)</span><span class="ap-more-close">Show fewer routes</span></label>
+    <label for="ap-more-routes" class="ap-more-btn twa-m-hide"><span class="ap-more-open">See all routes (23)</span><span class="ap-more-close">Show fewer routes</span></label>
 
     {% assign kochi_routes = site.taxi_routes | where: "from_slug", "kochi-airport" %}
-    <details class="ap-routes">
+    <details class="ap-routes twa-m-hide">
       <summary>View all {{ kochi_routes.size | minus: apf.route_table_hide.size }} Kochi Airport taxi routes (hotels, hospitals, temples &amp; more)</summary>
       <div class="ap-table-wrap">
         <table class="ap-table">
@@ -661,19 +686,19 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
     <p class="ap-lead">Important information for travelers arriving at Cochin International Airport (COK).</p>
     <div class="ap-faq">
       <details open><summary>How much does a taxi from Kochi Airport cost?</summary><p>With Tour With Anand, one-way sedan fares from Kochi Airport start at {% for r in site.data.airport_fares.routes %}<strong>{{ r.name }} {% include inr.html n=r.sedan %}</strong>{% unless forloop.last %}, {% endunless %}{% endfor %}. Ertiga and Innova Crysta cost more (see the fare table above). Tolls, parking, the driver and flight-delay waiting are included. The airport's own prepaid taxi counters charge a regulated per-km rate, and app cab prices change with demand.</p></details>
-      <details><summary>What is the best taxi service at Kochi Airport?</summary><p>It depends on your trip. The official CIAL prepaid taxi counter is easy if you have not booked anything. App cabs suit short, budget trips. A pre-booked private taxi is best if you want the driver waiting at arrivals with a name board, a fixed all-inclusive fare, flight tracking and an English-speaking driver for longer trips to Munnar, Alleppey or Thekkady.</p></details>
-      <details><summary>Is a taxi or Uber cheaper from Kochi Airport?</summary><p>For short trips to Aluva or Angamaly an app cab can be cheaper. For longer trips, late-night arrivals and family luggage, a fixed pre-booked fare is often better value: tolls, parking and waiting are included, and the price does not go up with demand.</p></details>
-      <details><summary>Are Ola and Uber available at Kochi Airport?</summary><p>Yes, app cabs operate at Cochin International Airport from the pickup points outside the terminals. You book after landing and wait for a car, and availability and price vary with the time and demand. With a pre-booked taxi the driver is already waiting when you come out.</p></details>
+      <details class="twa-m-hide"><summary>What is the best taxi service at Kochi Airport?</summary><p>It depends on your trip. The official CIAL prepaid taxi counter is easy if you have not booked anything. App cabs suit short, budget trips. A pre-booked private taxi is best if you want the driver waiting at arrivals with a name board, a fixed all-inclusive fare, flight tracking and an English-speaking driver for longer trips to Munnar, Alleppey or Thekkady.</p></details>
+      <details class="twa-m-hide"><summary>Is a taxi or Uber cheaper from Kochi Airport?</summary><p>For short trips to Aluva or Angamaly an app cab can be cheaper. For longer trips, late-night arrivals and family luggage, a fixed pre-booked fare is often better value: tolls, parking and waiting are included, and the price does not go up with demand.</p></details>
+      <details class="twa-m-hide"><summary>Are Ola and Uber available at Kochi Airport?</summary><p>Yes, app cabs operate at Cochin International Airport from the pickup points outside the terminals. You book after landing and wait for a car, and availability and price vary with the time and demand. With a pre-booked taxi the driver is already waiting when you come out.</p></details>
       <details><summary>Which terminal will I arrive at in Kochi Airport?</summary><p>Domestic flights from within India arrive at <strong>Terminal 1</strong> and international flights arrive at <strong>Terminal 3</strong>. Send us your flight number and your driver will reach the right terminal before your flight lands and meet you at the arrivals exit with a name board. <a href="#terminals" style="color:#ffcc00;">See the arrivals guide</a>.</p></details>
       <details><summary>Are there hidden charges for tolls or parking?</summary><p>No. We operate with 100% transparent pricing. When Anand provides your custom fare via WhatsApp, it is final. It includes all highway tolls, state permits, and airport parking fees.</p></details>
       <details><summary>Where will my driver meet me at Cochin Airport?</summary><p>Your driver waits directly outside the terminal exit with a name board, so you are recognised immediately. Anand personally welcomes our guests at Kochi Airport.</p></details>
-      <details><summary>How far is Kochi Airport from Ernakulam and Fort Kochi?</summary><p>Cochin International Airport is about 27 km (around 45 minutes) from Ernakulam Town railway station and about 45 km (around 1.5 hours) from Fort Kochi, depending on traffic.</p></details>
+      <details class="twa-m-hide"><summary>How far is Kochi Airport from Ernakulam and Fort Kochi?</summary><p>Cochin International Airport is about 27 km (around 45 minutes) from Ernakulam Town railway station and about 45 km (around 1.5 hours) from Fort Kochi, depending on traffic.</p></details>
       <details><summary>What happens if my flight is delayed?</summary><p>We track your COK flight in real time and adjust the pickup automatically. There are no waiting fees for flight delays.</p></details>
-      <details><summary>Is it safe to travel at night from the airport?</summary><p>Yes. Safety is our highest priority. All our chauffeurs are strictly vetted and our vehicles are tracked. We are a trusted choice for solo travelers and families landing late at night.</p></details>
-      <details><summary>Do the drivers speak English?</summary><p>Yes. Our professional chauffeurs speak English and act as your local guides, ensuring smooth communication throughout your journey.</p></details>
-      <details><summary>Can I meet my driver on a video call before booking?</summary><p>Yes. You can video call our team on Google Meet or WhatsApp before you book, see the car, talk to the driver and choose who drives you.</p></details>
-      <details><summary>Do you also provide drops to Kochi Airport?</summary><p>Yes. We provide 24/7 pickup from and drop to Cochin International Airport from anywhere in Kerala, at the same fixed, all-inclusive pricing.</p></details>
-      <details><summary>How do I get an exact price and book?</summary><p>Use the quote form on this page or message us on WhatsApp. Booking is instant via WhatsApp. We accept advance digital payments (UPI/GPay) as well as cash payments directly to your chauffeur.</p></details>
+      <details class="twa-m-hide"><summary>Is it safe to travel at night from the airport?</summary><p>Yes. Safety is our highest priority. All our chauffeurs are strictly vetted and our vehicles are tracked. We are a trusted choice for solo travelers and families landing late at night.</p></details>
+      <details class="twa-m-hide"><summary>Do the drivers speak English?</summary><p>Yes. Our professional chauffeurs speak English and act as your local guides, ensuring smooth communication throughout your journey.</p></details>
+      <details class="twa-m-hide"><summary>Can I meet my driver on a video call before booking?</summary><p>Yes. You can video call our team on Google Meet or WhatsApp before you book, see the car, talk to the driver and choose who drives you.</p></details>
+      <details class="twa-m-hide"><summary>Do you also provide drops to Kochi Airport?</summary><p>Yes. We provide 24/7 pickup from and drop to Cochin International Airport from anywhere in Kerala, at the same fixed, all-inclusive pricing.</p></details>
+      <details class="twa-m-hide"><summary>How do I get an exact price and book?</summary><p>Use the quote form on this page or message us on WhatsApp. Booking is instant via WhatsApp. We accept advance digital payments (UPI/GPay) as well as cash payments directly to your chauffeur.</p></details>
     </div>
   </section>
 
@@ -690,6 +715,12 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
 </div>
 
 <script>
+function mQuote(e) {
+  e.preventDefault();
+  var g = function (id) { return (document.getElementById(id).value || '').trim(); };
+  var f = { name: g('m-name'), phone: g('m-phone'), date: g('m-date') };
+  twaLead('kochi_airport_taxi', f, 'Hi Anand, I need a Kochi Airport taxi.\nName: ' + f.name + '\nPhone: ' + f.phone + '\nDate: ' + f.date, 'kochi_airport');
+}
 function sendWhatsAppQuote(event) {
   event.preventDefault();
   var v = function (id) { return (document.getElementById(id).value || '').trim(); };

@@ -235,9 +235,13 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 <span class="icon">📞</span>
 <a href="tel:+919400620615">+91 94006 20615</a>
 </div>
-<div class="footer-contact-item">
+<div class="footer-contact-item footer-email-item">
 <span class="icon">✉️</span>
 <a href="mailto:infostarkholidays@gmail.com">infostarkholidays@gmail.com</a>
+</div>
+<div class="footer-contact-item footer-wa-item">
+<span class="icon">💬</span>
+<a href="{{ twa_wa_href }}" target="_blank" rel="noopener" data-loc="footer">WhatsApp Anand</a>
 </div>
 <div class="footer-contact-item">
 <span class="icon">📍</span>
@@ -484,6 +488,7 @@ line-height: 1.5;
 .footer-contact-item { display: flex; align-items: flex-start; gap: 10px; color: #a0a4ab; font-size: 15px; line-height: 1.6;}
 .footer-contact-item a { color: #ffcc00; text-decoration: none; transition: color 0.3s ease; }
 .footer-contact-item a:hover { color: #fff; }
+.footer-wa-item { display: none; } /* shown only on phones on selected pages (see _includes/m-lead.html) */
 .footer-social { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 18px; font-size: 15px; }
 .footer-social a { color: #ffcc00; text-decoration: none; padding: 6px 0; }
 .footer-social a:hover { color: #fff; }
