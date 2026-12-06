@@ -291,20 +291,20 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
     <div class="destinations-grid">
       <div class="destination-card">
         <picture>
-          <source media="(max-width: 768px)" srcset="/images/places-to-visit-kerala-mobile.webp">
-          <img src="/images/places-to-visit-kerala-mobile.webp" width="1050" height="1881" alt="Top Places to Visit in Kerala" loading="lazy">
+          <source media="(max-width: 768px)" srcset="/images/top-attractions-kerala-map.webp">
+          <img src="/images/top-attractions-kerala-map.webp" width="1050" height="1881" alt="Map of top attractions in Kerala: backwaters, hill stations, wildlife and beaches" loading="lazy">
         </picture>
       </div>
       <div class="destination-card">
         <picture>
-          <source media="(max-width: 768px)" srcset="/images/places-to-visit-tamilnadu-mobile.webp">
-          <img src="/images/places-to-visit-tamilnadu-mobile.webp" width="1050" height="1881" alt="Top Places to Visit in Tamil Nadu" loading="lazy">
+          <source media="(max-width: 768px)" srcset="/images/top-attractions-tamil-nadu-map.webp">
+          <img src="/images/top-attractions-tamil-nadu-map.webp" width="1050" height="1881" alt="Map of top attractions in Tamil Nadu: temples, heritage sites, hill stations and beaches" loading="lazy">
         </picture>
       </div>
       <div class="destination-card">
         <picture>
-          <source media="(max-width: 768px)" srcset="/images/places-to-visit-karnataka-mobile.webp">
-          <img src="/images/places-to-visit-karnataka-mobile.webp" width="1050" height="1881" alt="Top Places to Visit in Karnataka" loading="lazy">
+          <source media="(max-width: 768px)" srcset="/images/top-attractions-karnataka-map.webp">
+          <img src="/images/top-attractions-karnataka-map.webp" width="1050" height="1881" alt="Map of top attractions in Karnataka: heritage sites, coffee hills, wildlife and beaches" loading="lazy">
         </picture>
       </div>
     </div>
