@@ -204,3 +204,5 @@ Update 6 Dec: Anand sent 3 banners (Pamba, Kochi airport taxi, Tempo Kochi). Use
 Update: Anand said 'Merge 73'; merged (squash) 6 Dec. Banners live on /taxi/kochi-airport/, /sabarimala-taxi-kochi-airport/, /tempo-traveller-rentals-kochi-kerala/. Next: Request indexing for those 3 URLs.
 
 Update 6 Dec: Anand asked for banners in the HERO. PR #74 (seo-hero-banners): Kochi airport taxi + Sabarimala hero replaced by the banners (strips removed); tempo rentals already had it at top. Waiting for 'merge 74'.
+
+Update: Anand said 'Merge 74'; merged (squash) 6 Dec. Hero banners live on /taxi/kochi-airport/ and /sabarimala-taxi-kochi-airport/. Next: Request indexing for both.
