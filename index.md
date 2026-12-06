@@ -337,8 +337,8 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
     <h2 class="section-title">World Heritage Trails</h2>
     <div class="unesco-image-wrapper">
       <picture>
-        <source media="(max-width: 768px)" srcset="/images/places-to-visit-unesco-hertiage-places-in-south-india.webp">
-        <img src="/images/places-to-visit-unesco-hertiage-places-in-south-india.webp" width="1200" height="670" alt="UNESCO World Heritage Sites South India" loading="lazy">
+        <source media="(max-width: 768px)" srcset="/images/unesco-world-heritage-sites-south-india-map.webp">
+        <img src="/images/unesco-world-heritage-sites-south-india-map.webp" width="1200" height="670" alt="Map of UNESCO World Heritage Sites in South India: Hampi, Pattadakal, Hoysalas, Chola temples, Mahabalipuram, Ramappa, Nilgiri Mountain Railway and Western Ghats" loading="lazy">
       </picture>
     </div>
     <div class="unesco-text">

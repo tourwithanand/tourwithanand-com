@@ -5,7 +5,7 @@ date: 2026-12-06 12:00:00 +0530
 last_modified_at: 2026-12-06 12:00:00 +0530
 description: "Landing in Bangalore and going to Hampi? Distance, drive time, route, where to stay, best season and what to send for a private car with driver quote."
 permalink: /blog/bangalore-airport-to-hampi-private-car/
-image: "/images/places-to-visit-unesco-hertiage-places-in-south-india.webp"
+image: "/images/unesco-world-heritage-sites-south-india-map.webp"
 category: "Travel Guide"
 keywords: "bangalore airport to hampi by car, bangalore to hampi private driver, hampi tour from bangalore, private driver bangalore to hampi, south india tour for foreigners"
 chat_card_text: "Landing at Bangalore and heading to Hampi? Send me your dates and group size on WhatsApp and I'll quote a private car with driver."
@@ -119,7 +119,7 @@ chat_card_text: "Landing at Bangalore and heading to Hampi? Send me your dates a
 <a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20land%20at%20Bangalore%20airport%20and%20want%20a%20private%20car%20with%20driver%20to%20Hampi.%20People%3A%20__%20Bags%3A%20__%20Arrival%20date%20and%20flight%3A%20__%20Days%20in%20Hampi%3A%20__" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_top">Get a Quote on WhatsApp</a>
 </div>
 
-<img src="/images/places-to-visit-unesco-hertiage-places-in-south-india.webp" width="1200" height="670" alt="Map of heritage sites in South India including the Group of Monuments at Hampi" class="blog-hero-image" fetchpriority="high">
+<img src="/images/unesco-world-heritage-sites-south-india-map.webp" width="1200" height="670" alt="Map of UNESCO World Heritage Sites in South India, including the Group of Monuments at Hampi" class="blog-hero-image" fetchpriority="high">
 
 <nav class="blog-toc" aria-label="Contents">
 <p>In this guide</p>
