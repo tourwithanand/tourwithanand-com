@@ -80,3 +80,5 @@ Buying links, fake reviews, keyword stuffing, copied text, thin duplicate pages,
 - [ ] New page: Kochi outstation taxi (5 Ads conversions, no organic page)
 - [ ] Tempo rentals page: 12 seater section + "tempo traveller rent in Kochi" FAQ; Kochi->Munnar tempo route page upgrade
 - [ ] Guruvayur temple route page upgrade (/taxi/kochi-airport-to-guruvayur/, pos 46)
+
+- [x] Sun 6 Dec: /tempo-traveller-kochi-airport/ upgraded (PR #70)

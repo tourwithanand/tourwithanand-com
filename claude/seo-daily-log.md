@@ -164,3 +164,20 @@ Done: PR #67 https://github.com/tourwithanand/tourwithanand-com/pull/67 - /triva
 Open: Trivandrum taxi fares still unknown - "from" price would help CTR.
 
 Update: Anand said 'Merge 67'; merged (squash) 5 Dec evening. Next: Request indexing for https://tourwithanand.com/trivandrum-airport-taxi/.
+
+## 2026-12-06 (Sun) - MORNING run - improve day (Tempo Kochi)
+Data: seo-data export of 5 Dec (still summary of 26 Nov-2 Dec vs 19-25 Nov; GSC lags). No PRs waiting at start.
+
+| Segment | Impr (this/last) | Clicks | Best |
+|---|---|---|---|
+| Taxi Kochi | 139 / 47 | 0 / 0 | amrita distance 8.2-10.5; main terms ~76 |
+| Tempo Kochi | 2 / 0 | 0 / 0 | - |
+| Taxi Trivandrum | 26 / 30 | 0 / 0 | cab services 71.7 |
+| Tempo Trivandrum | 7 / 24 | 0 / 0 | trivandrum tempo traveller 16.5 |
+| Foreign tours | not split in summary; kerala-tours-from-uk 12 impr (pos 56), aarupadai-bangalore 11 (pos 20) | 0 | - |
+
+Enquiries: whatsapp_click 99 vs 87; form_start 23 vs 43; calls 9 vs 21; organic sessions 31 (channel split file not on seo-data yet).
+Experiments: none due (first 17 Dec).
+Done: PR #70 https://github.com/tourwithanand/tourwithanand-com/pull/70 - /tempo-traveller-kochi-airport/ quick answer, what-to-send, related links, 2 FAQs, breadcrumb schema.
+Open questions: Trivandrum fares; Amrita fares; cancellation rule; Trivandrum airport photos (ask after 7 Dec).
+Note: Sunday - Claude usage check reminder sent. No Monday audit today.

@@ -75,3 +75,8 @@ Categories: Taxi service; Airport shuttle service; Tour operator; Bus and coach 
 Partner link request (WhatsApp to hotels/homestays you drop guests at):
 "Hi, this is Anand from Tour With Anand (Kochi airport taxi). We bring guests to your property regularly. Could you add our website https://tourwithanand.com on your 'How to reach us' or 'Airport transfer' page? We can mention your property to our guests too. Thank you!"
 - [ ] Bing Places  - [ ] Apple Business Connect  - [ ] Justdial  - [ ] Sulekha  - [ ] 3 partner hotels asked
+
+## Given 6 Dec (waiting for confirmation)
+1. Merge #70 ('merge 70'), then Request indexing for https://tourwithanand.com/tempo-traveller-kochi-airport/ (and /trivandrum-airport-taxi/ if not yet done)
+2. Bing Places listing (draft in anand-tasks, 15 min) - still open
+3. Ask 3 recent customers for a Tripadvisor review (link in facts.md)
