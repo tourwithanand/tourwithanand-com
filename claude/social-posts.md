@@ -8,3 +8,12 @@
 - Not used: scenic-1200 Munnar image (AI cartoon, not a real photo); fleet guests-Munnar photo (guest faces, no consent).
 - Connectors: Windsor has only cowboy_dorms Instagram; no instagram_public / facebook_organic, so past posts not checked. social-posts.md was missing, created now.
 - Status: Facebook text post PUBLISHED 5 Dec (post id 1562241970716306_1696943732444104, text only, no photo). Instagram PUBLISHED 5 Dec (media id 18119953010122786) using 4:5 JPEG crop at raw.githubusercontent.com seo-memory social/2026-12-05-munnar-tea-ertiga-4x5.jpg.
+
+## 2026-12-06 (Sun) - Kochi airport arrival help (how to get a ride)
+- Topic: Uber, Ola and taxis at Kochi airport (Search Console last 7 days: "is ola available in kochi airport", "cabs in kochi airport", "does ola uber work in kochi"). Gentle Cowboy Dorms mention (Sunday).
+- Link: https://tourwithanand.com/blog/uber-ola-taxi-kochi-airport/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-hotel-pickup.webp (real Ertiga, no people, 600x800). Needs 4:5 JPEG: crop saved at social/2026-12-06-ertiga-pickup-4x5.jpg on seo-memory.
+- Not used: kochi-airport-taxi-anand-welcome-cat.jpg (AI image with cat).
+- Facts used: 24-hour pickup, pre-booked driver waits at arrivals with flight tracking (site), Aluva sedan from Rs 800 (airport_fares.yml, Facebook only), Cowboy Dorms 24-bed AC dorm near Cochin Airport.
+- Connectors: facebook_organic + instagram (tour_with_anand) connected; past posts not read (no read needed, last post topic was Munnar 5 Dec).
+- Status: DRAFT sent to Anand, not published.
