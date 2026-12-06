@@ -194,3 +194,5 @@ Update: Anand said "Merge 71"; merged (squash) 6 Dec midday. Next: Request index
 
 ## 2026-12-06 - Anand request: new UNESCO map of South India
 PR #72 https://github.com/tourwithanand/tourwithanand-com/pull/72 - new map image replaces old on homepage + Hampi guide. UNESCO list checked on whc.unesco.org/en/statesparties/in (Hampi confirmed, 1986). Gingee Fort (Maratha Military Landscapes, 2025) from Wikipedia only. Goa churches left out. Waiting for "merge 72".
+
+Update 6 Dec: Anand sent 4 Gemini maps (TN, Kerala, UNESCO, Karnataka); PR #72 now uses them site-wide (homepage, south-india-tours, blog index, Hampi guide, 4 posts). Flaws listed in PR body (duplicate pin 9 on UNESCO map etc.). Waiting for 'merge 72'.
