@@ -191,3 +191,6 @@ Facts used: ~340-350 km, 6-8 h Bangalore city to Hampi (hampi.in, Rough Guides, 
 Open: UNESCO page (whc.unesco.org/en/list/241) could not be fetched - Hampi UNESCO status rests on search hit + site's own map; verify. Opening hours/tickets not stated.
 
 Update: Anand said "Merge 71"; merged (squash) 6 Dec midday. Next: Request indexing for https://tourwithanand.com/blog/bangalore-airport-to-hampi-private-car/ . UNESCO wording for Hampi still to be verified on whc.unesco.org.
+
+## 2026-12-06 - Anand request: new UNESCO map of South India
+PR #72 https://github.com/tourwithanand/tourwithanand-com/pull/72 - new map image replaces old on homepage + Hampi guide. UNESCO list checked on whc.unesco.org/en/statesparties/in (Hampi confirmed, 1986). Gingee Fort (Maratha Military Landscapes, 2025) from Wikipedia only. Goa churches left out. Waiting for "merge 72".
