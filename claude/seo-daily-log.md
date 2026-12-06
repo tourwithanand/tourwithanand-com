@@ -189,3 +189,5 @@ Earlier today: morning = Tempo Kochi (#70, merged). 0 PRs waiting at start.
 Done: PR #71 https://github.com/tourwithanand/tourwithanand-com/pull/71 - guide /blog/bangalore-airport-to-hampi-private-car/ + link on /south-india-tours/.
 Facts used: ~340-350 km, 6-8 h Bangalore city to Hampi (hampi.in, Rough Guides, Savaari); Hospet ~13 km from Hampi; best season winter-spring (Savaari).
 Open: UNESCO page (whc.unesco.org/en/list/241) could not be fetched - Hampi UNESCO status rests on search hit + site's own map; verify. Opening hours/tickets not stated.
+
+Update: Anand said "Merge 71"; merged (squash) 6 Dec midday. Next: Request indexing for https://tourwithanand.com/blog/bangalore-airport-to-hampi-private-car/ . UNESCO wording for Hampi still to be verified on whc.unesco.org.
