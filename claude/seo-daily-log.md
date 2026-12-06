@@ -198,3 +198,5 @@ PR #72 https://github.com/tourwithanand/tourwithanand-com/pull/72 - new map imag
 Update 6 Dec: Anand sent 4 Gemini maps (TN, Kerala, UNESCO, Karnataka); PR #72 now uses them site-wide (homepage, south-india-tours, blog index, Hampi guide, 4 posts). Flaws listed in PR body (duplicate pin 9 on UNESCO map etc.). Waiting for 'merge 72'.
 
 Update: Anand said 'Merge 72'; merged (squash) 6 Dec. New maps live on homepage, south-india-tours, blog index, Hampi guide, 4 posts. Open: fix UNESCO map duplicate pin 9 (offered to Anand).
+
+Update 6 Dec: Anand sent 3 banners (Pamba, Kochi airport taxi, Tempo Kochi). Used in PR (seo-page-banners): strips on /taxi/kochi-airport/ and /sabarimala-taxi-kochi-airport/, replaced top banner on /tempo-traveller-rentals-kochi-kerala/. Waiting for merge.
