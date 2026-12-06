@@ -1,0 +1,9 @@
+# Mobile quick-form lead capture (Kochi airport taxi + Sabarimala pages).
+# The form always opens WhatsApp with the details. To ALSO get every lead by email, create a free
+# form at formspree.io (or web3forms.com) that sends to the business email, then paste its endpoint here.
+#   Formspree:  endpoint: "https://formspree.io/f/xxxxxxxx"
+#   Web3Forms:  endpoint: "https://api.web3forms.com/submit"  and  access_key: "<key from web3forms>"
+# Left empty = WhatsApp only, nothing is sent anywhere else.
+endpoint: ""
+access_key: ""
+subject: "New mobile lead - Tour With Anand"

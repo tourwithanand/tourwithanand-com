@@ -49,7 +49,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
   background: #0a0b0e;
 }
 .sb-hero-banner { display: block; width: 100%; height: auto; aspect-ratio: 1776 / 886; }
-.sb-hero-banner + .section-container { margin-top: 36px; }
+picture + .section-container { margin-top: 36px; }
 .sb-hero .section-container { width: 100%; box-sizing: border-box; }
 .sb-eyebrow { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #ffcc00; }
 .sb-hero h1 { font-size: 54px; line-height: 1.1; color: #fff; max-width: 820px; margin: 16px 0 20px; }
@@ -130,7 +130,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 @media (max-width: 768px) {
   /* Hero on mobile: banner on top, text below */
   .sb-hero { padding: 80px 0 50px; }
-  .sb-hero-banner + .section-container { margin-top: 24px; }
+  picture + .section-container { margin-top: 24px; }
   .sb-hero h1 { font-size: 34px; }
   .sb-lead { font-size: 16px; }
   .sb-cta a { width: 100%; text-align: center; box-sizing: border-box; }
@@ -149,19 +149,40 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 }
 </style>
 
+{% include m-lead.html %}
+<style>
+@media (max-width: 767px) {
+  /* pickup rules as a small 3-column table: Vehicle | Drops you at | Picks you up at */
+  .sb-page .sr-table { display: table; width: 100%; }
+  .sb-page .sr-table thead { display: table-header-group; }
+  .sb-page .sr-table tbody { display: table-row-group; }
+  .sb-page .sr-table tr { display: table-row; padding: 0; border: 0; }
+  .sb-page .sr-table th, .sb-page .sr-table td { display: table-cell; width: auto; padding: 10px 8px; font-size: 13.5px; line-height: 1.4; border-bottom: 1px solid rgba(255,255,255,.07); }
+  .sb-page .sr-table tbody th { color: #fff; font-size: 13.5px; }
+  .sb-page .sr-table thead th { font-size: 11px; padding: 10px 8px; }
+  .sb-page .sr-table td::before { content: none; }
+  .sb-page .sr-table th:nth-child(4), .sb-page .sr-table td:nth-child(4) { display: none; }
+}
+</style>
+
 <div class="sb-page">
 
   <!-- HERO -->
   <section class="sb-hero">
-    <img class="sb-hero-banner" src="/images/pamba-taxi-banner-anand-innova.webp" srcset="/images/pamba-taxi-banner-anand-innova-1000.webp 1000w, /images/pamba-taxi-banner-anand-innova.webp 1776w" sizes="100vw" width="1776" height="886" fetchpriority="high" alt="Kochi Airport to Pamba taxi: Anand, the owner, with our white Toyota Innova. Direct from the owner, no middleman, no commission, no hidden charges">
+    <picture>
+      <source media="(max-width: 767px)" srcset="/images/pamba-taxi-banner-anand-innova-800.webp" width="800" height="399">
+      <img class="sb-hero-banner" src="/images/pamba-taxi-banner-anand-innova.webp" srcset="/images/pamba-taxi-banner-anand-innova-1000.webp 1000w, /images/pamba-taxi-banner-anand-innova.webp 1776w" sizes="100vw" width="1776" height="886" fetchpriority="high" alt="Kochi Airport to Pamba taxi: Anand, the owner, with our white Toyota Innova. Direct from the owner, no middleman, no commission, no hidden charges">
+    </picture>
     <div class="section-container">
-      <span class="sb-eyebrow">Swamiye Saranam Ayyappa · Season 2026–27</span>
+      <span class="sb-eyebrow twa-m-hide">Swamiye Saranam Ayyappa · Season 2026–27</span>
       <h1>Kochi Airport to Pamba (Sabarimala) Taxi</h1>
+      <!-- Mobile proof line. When the Google rating and review count are confirmed, change to: ⭐ 4.9 on Google · NNN reviews · 15+ years -->
+      <p class="twa-m-only twa-m-proof">⭐ <a href="/customer-reviews/">Guest reviews</a> · 15+ years in Kerala</p>
       <p class="sb-sub">One-way drop from {% include inr.html n=sbf_ow_from %} &middot; Round trip from {% include inr.html n=sbf_from %} &middot; Pickup at Kochi Airport, Aluva or Ernakulam</p>
-      <p class="sb-intro">Sabarimala taxi from Kochi Airport, Aluva and Ernakulam</p>
-      <p class="sb-lead">Fixed fares, no hidden charges. Choose a one-way drop to Pamba/Nilakkal, or a round trip where the driver waits during darshan and brings you back within 24 hours.</p>
+      <p class="sb-intro twa-m-hide">Sabarimala taxi from Kochi Airport, Aluva and Ernakulam</p>
+      <p class="sb-lead twa-m-hide">Fixed fares, no hidden charges. Choose a one-way drop to Pamba/Nilakkal, or a round trip where the driver waits during darshan and brings you back within 24 hours.</p>
 
-      <div class="sb-farebox" aria-label="Sedan fares">
+      <div class="sb-farebox twa-m-hide" aria-label="Sedan fares">
         <a class="sb-fare" href="#rates" data-loc="hero_fare" data-route="sabarimala_oneway">
           <span class="sb-fare-label">One-way drop</span>
           <span class="sb-fare-price">{% include inr.html n=sbf_ow_from %}</span>
@@ -173,14 +194,18 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
           <span class="sb-fare-note">Driver waits during darshan &middot; back in 24 hrs &middot; Sedan</span>
         </a>
       </div>
-      <p class="sb-fare-more">Ertiga, Innova, Crysta and Tempo Traveller fares <a href="#rates">below &darr;</a> &middot; Fuel, tolls and parking included</p>
+      <p class="sb-fare-more twa-m-hide">Ertiga, Innova, Crysta and Tempo Traveller fares <a href="#rates">below &darr;</a> &middot; Fuel, tolls and parking included</p>
 
-      <div class="sb-cta">
+      <div class="twa-m-only twa-m-ctas">
+        <a href="tel:+919400620615" class="twa-m-btn twa-m-btn-call" data-loc="hero" data-route="sabarimala">📞 Call Anand</a>
+        <a href="{{ sb_wa_link }}" class="twa-m-btn twa-m-btn-wa" target="_blank" rel="noopener" data-loc="hero" data-route="sabarimala">💬 WhatsApp Fare</a>
+      </div>
+      <div class="sb-cta twa-m-hide">
         <a class="sb-btn-wa" href="{{ sb_wa_link }}" target="_blank" rel="noopener" data-loc="hero" data-route="sabarimala">Check availability on WhatsApp</a>
         <a class="luxury-btn-outline" href="tel:+919400620615" data-loc="hero" data-route="sabarimala">Call +91 94006 20615</a>
       </div>
 
-      <ul class="sb-points" aria-label="Pickup points">
+      <ul class="sb-points twa-m-hide" aria-label="Pickup points">
         <li>Kochi Airport (COK)</li>
         <li>Kochi city</li>
         <li>Aluva railway station</li>
@@ -229,7 +254,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
       <h2 class="section-title">Book your Sabarimala taxi</h2>
       <p class="section-subtitle">Fill in your trip details and send them to us on WhatsApp. We reply with your confirmation. Return trips: book at least 5 hours ahead.</p>
 
-      <form class="sb-form" onsubmit="sbBook(event)">
+      <form class="sb-form twa-m-hide" onsubmit="sbBook(event)">
         <div class="sb-field">
           <label for="sb-name">Your name</label>
           <input id="sb-name" type="text" autocomplete="name" required>
@@ -275,6 +300,16 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
         </div>
         <button type="submit" class="whatsapp-submit-btn sb-wide">Send booking on WhatsApp</button>
         <a href="tel:+919400620615" class="call-submit-btn sb-wide" style="text-align:center;" data-loc="form" data-route="sabarimala">Or call +91 94006 20615</a>
+      </form>
+      <form class="twa-m-only twa-m-form" onsubmit="sbQuick(event)">
+        <label for="sbm-name">Name</label>
+        <input type="text" id="sbm-name" autocomplete="name" required>
+        <label for="sbm-phone">Phone number</label>
+        <input type="tel" id="sbm-phone" autocomplete="tel" inputmode="tel" minlength="7" required>
+        <label for="sbm-date">Travel date</label>
+        <input type="date" id="sbm-date" required>
+        <button type="submit" class="twa-m-submit">Send on WhatsApp &rarr;</button>
+        <p class="twa-m-note">We reply within 5 minutes</p>
       </form>
     </div>
   </section>
@@ -378,7 +413,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
           <h3>What if we need more than 24 hours?</h3>
           <p>Tell us before you travel if you expect a longer stay, for example around Makaravilakku. We will give you the extra charge before you confirm, never after the trip.{% if sbf.extra_hour_car != "" and sbf.extra_hour_car %} After 24 hours it is {% include inr.html n=sbf.extra_hour_car %} per hour for a car{% if sbf.extra_hour_tempo != "" and sbf.extra_hour_tempo %} and {% include inr.html n=sbf.extra_hour_tempo %} per hour for a tempo traveller{% endif %}.{% endif %}</p>
         </div>
-        <div class="faq-item">
+        <div class="faq-item twa-m-hide">
           <h3>Is the fare different from Aluva or Ernakulam railway station?</h3>
           <p>No. The fare is the same from Kochi Airport, Kochi city, Aluva and Ernakulam railway stations, with drop back at the same place.</p>
         </div>
@@ -386,7 +421,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
           <h3>Can the vehicle wait for us at Pamba?</h3>
           <p>Only if you have your own privilege parking pass for Pamba. Otherwise the vehicle waits at the permitted parking area at Nilakkal and your driver will tell you the pickup point, which depends on the traffic rules that day. The 17 and 26-seat tempo travellers drop and pick up at Nilakkal (see <a href="#tempo-rules">where each vehicle drops and picks up</a>).</p>
         </div>
-        <div class="faq-item">
+        <div class="faq-item twa-m-hide">
           <h3>Which areas count as "Kochi city" pickup?</h3>
           <p>{{ sbf.kochi_city_areas }}. The fare is the same as from Kochi Airport, Aluva and Ernakulam railway stations. For other places, send your location on WhatsApp.</p>
         </div>
@@ -421,6 +456,13 @@ function sbCapHint() {
     hint.textContent = 'The ' + opt.value + ' seats up to ' + cap + '. For ' + n + ' pilgrims, choose a bigger vehicle or two vehicles. You can still send the request.';
     hint.hidden = false;
   } else { hint.hidden = true; hint.textContent = ''; }
+}
+// Phone quick form: save the lead, then open WhatsApp
+function sbQuick(e) {
+  e.preventDefault();
+  var g = function (id) { return (document.getElementById(id).value || '').trim(); };
+  var f = { name: g('sbm-name'), phone: g('sbm-phone'), date: g('sbm-date') };
+  twaLead('sabarimala_taxi', f, 'Hi Anand, I need a Sabarimala taxi.\nName: ' + f.name + '\nPhone: ' + f.phone + '\nDate: ' + f.date, 'sabarimala');
 }
 // Send the booking form to WhatsApp
 function sbBook(e) {
