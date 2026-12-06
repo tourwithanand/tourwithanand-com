@@ -5,7 +5,7 @@ date: 2026-06-29 10:00:00 +0530
 last_modified_at: 2026-11-30
 description: "Planning your first trip to Kerala? Discover essential travel tips, the best destinations, and why booking a private English-speaking chauffeur from Kochi Airport is a must."
 permalink: /blog/ultimate-kerala-guide-first-timers/
-image: "/images/places-to-visit-unesco-hertiage-places-in-south-india.png"
+image: "/images/unesco-world-heritage-sites-south-india-map.webp"
 category: "Travel Guide"
 keywords: "kerala travel guide for foreigners, private driver kochi airport, luxury taxi kerala, munnar itinerary, tour with anand, innova crysta hire kochi, cok airport taxi"
 ---

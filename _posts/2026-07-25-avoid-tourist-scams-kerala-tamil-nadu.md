@@ -5,7 +5,7 @@ date: 2026-07-25 10:00:00 +0530
 last_modified_at: 2026-11-27
 description: "The scams most likely to catch out first-time visitors to Kerala and Tamil Nadu, from fake guides to inflated taxi fares, and simple ways to avoid every one of them."
 permalink: /blog/avoid-tourist-scams-kerala-tamil-nadu/
-image: "/images/places-to-visit-tamilnadu-mobile.png"
+image: "/images/top-attractions-tamil-nadu-map.webp"
 category: "Travel Guide"
 keywords: "avoid scams kerala, taxi scams india tourists, fake guide scam india, tourist scams tamil nadu, safe travel south india"
 ---
@@ -175,7 +175,7 @@ margin-top: 25px;
 <h1 class="blog-title">How to Avoid Common Tourist Scams in Kerala and Tamil Nadu</h1>
 </header>
 
-<img src="/images/places-to-visit-tamilnadu-mobile.png" alt="Temple architecture in Tamil Nadu" class="blog-hero-image">
+<img src="/images/top-attractions-tamil-nadu-map.webp" alt="Map of top attractions in Tamil Nadu" class="blog-hero-image">
 
 <div class="blog-content">
 <p>Most visitors to Kerala and Tamil Nadu have a completely trouble-free trip. The handful who don't almost always run into the same small set of scams, and every one of them is easy to avoid once you know what to look for.</p>
