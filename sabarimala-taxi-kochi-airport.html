@@ -33,26 +33,23 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 </script>
 
 
-<!-- Hero image: WebP (was a 2.3 MB PNG); preload the size each screen uses -->
-<link rel="preload" as="image" href="/images/sabarimala-pilgrims-misty-sunrise-900.webp" media="(max-width: 768px)" fetchpriority="high">
-<link rel="preload" as="image" href="/images/sabarimala-pilgrims-misty-sunrise.webp" media="(min-width: 769px)" fetchpriority="high">
+<!-- Hero banner (Anand + our Innova): preload the size each screen uses -->
+<link rel="preload" as="image" href="/images/pamba-taxi-banner-anand-innova-1000.webp" media="(max-width: 1000px)" fetchpriority="high">
+<link rel="preload" as="image" href="/images/pamba-taxi-banner-anand-innova.webp" media="(min-width: 1001px)" fetchpriority="high">
 <!-- Page styles first, so the page does not jump while it loads (was at the end of the page) -->
 <style>
 .sb-page { background: #0a0b0e; }
 
-/* Hero with banner image (desktop) */
+/* Hero: banner image on top (text is part of the image), booking details below */
 .sb-hero {
-  min-height: 80vh;
   box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  padding: 150px 0 90px;
+  display: block;
+  padding: 74px 0 70px;
   border-bottom: 1px solid rgba(255,204,0,0.1);
-  background:
-    linear-gradient(to right, rgba(10,11,14,0.95) 0%, rgba(10,11,14,0.65) 45%, rgba(10,11,14,0.1) 100%),
-    url("/images/sabarimala-pilgrims-misty-sunrise.webp") right center / cover no-repeat,
-    #0a0b0e;
+  background: #0a0b0e;
 }
+.sb-hero-banner { display: block; width: 100%; height: auto; aspect-ratio: 1776 / 886; }
+.sb-hero-banner + .section-container { margin-top: 36px; }
 .sb-hero .section-container { width: 100%; box-sizing: border-box; }
 .sb-eyebrow { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #ffcc00; }
 .sb-hero h1 { font-size: 54px; line-height: 1.1; color: #fff; max-width: 820px; margin: 16px 0 20px; }
@@ -131,16 +128,9 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 }
 
 @media (max-width: 768px) {
-  /* Hero on mobile: full image on top, text below */
-  .sb-hero {
-    min-height: 0;
-    display: block;
-    padding: calc(80px + 52vw) 0 50px;
-    background:
-      linear-gradient(to bottom, transparent calc(80px + 34vw), #0a0b0e calc(80px + 54vw)),
-      url("/images/sabarimala-pilgrims-misty-sunrise-900.webp") center 80px / 100% auto no-repeat,
-      #0a0b0e;
-  }
+  /* Hero on mobile: banner on top, text below */
+  .sb-hero { padding: 80px 0 50px; }
+  .sb-hero-banner + .section-container { margin-top: 24px; }
   .sb-hero h1 { font-size: 34px; }
   .sb-lead { font-size: 16px; }
   .sb-cta a { width: 100%; text-align: center; box-sizing: border-box; }
@@ -163,6 +153,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 
   <!-- HERO -->
   <section class="sb-hero">
+    <img class="sb-hero-banner" src="/images/pamba-taxi-banner-anand-innova.webp" srcset="/images/pamba-taxi-banner-anand-innova-1000.webp 1000w, /images/pamba-taxi-banner-anand-innova.webp 1776w" sizes="100vw" width="1776" height="886" fetchpriority="high" alt="Kochi Airport to Pamba taxi: Anand, the owner, with our white Toyota Innova. Direct from the owner, no middleman, no commission, no hidden charges">
     <div class="section-container">
       <span class="sb-eyebrow">Swamiye Saranam Ayyappa · Season 2026–27</span>
       <h1>Kochi Airport to Pamba (Sabarimala) Taxi</h1>
@@ -201,15 +192,6 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
     </div>
   </section>
 
-<!-- Banner: Anand with our real car (added 6 Dec 2026) -->
-<section class="page-banner-strip" aria-label="Kochi Airport to Pamba taxi banner">
-  <img src="/images/pamba-taxi-banner-anand-innova.webp" srcset="/images/pamba-taxi-banner-anand-innova-1000.webp 1000w, /images/pamba-taxi-banner-anand-innova.webp 1776w" sizes="(max-width: 1100px) 100vw, 1100px" width="1776" height="886" loading="lazy" decoding="async" alt="Kochi Airport to Pamba taxi: Anand, the owner, with our white Toyota Innova, direct from the owner with no middleman, no commission and no hidden charges">
-</section>
-<style>
-.page-banner-strip { background: #0a0b0e; padding: 28px 20px 8px; }
-.page-banner-strip img { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto; border-radius: 12px; border: 1px solid rgba(255,204,0,0.2); }
-@media (max-width: 768px) { .page-banner-strip { padding: 16px 12px 4px; } }
-</style>
 
   <!-- RATES -->
   <section class="sb-section sb-alt" id="rates">

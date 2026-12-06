@@ -294,20 +294,18 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
   /* short phones: trim more of the ground than the sky so Anand's face stays in the picture */
   .ap-hero-img { object-position: 50% 25%; }
 }
+
+/* Hero banner (Anand + our Innova, text is part of the image): show the whole picture on every screen, never cropped */
+.ap-hero .ap-hero-banner { aspect-ratio: 1776 / 886; height: auto !important; min-height: 0 !important; max-height: none !important; object-fit: contain; object-position: center; }
 </style>
 
 <!-- HERO: banner, heading, fare strip, main buttons -->
 <section class="ap-hero">
-  <picture>
-  <source media="(max-width: 600px)" width="1080" height="1080"
-          srcset="/images/kochi-airport-taxi-real-guests-square-480.webp 480w, /images/kochi-airport-taxi-real-guests-square-720.webp 720w, /images/kochi-airport-taxi-real-guests-square-1080.webp 1080w"
-          sizes="100vw">
-  <img class="ap-hero-img"
-       src="/images/kochi-airport-taxi-real-guests-banner-1200.webp"
-       srcset="/images/kochi-airport-taxi-real-guests-banner-800.webp 800w, /images/kochi-airport-taxi-real-guests-banner-1200.webp 1200w, /images/kochi-airport-taxi-real-guests-banner.webp 2048w"
-       sizes="100vw" width="2048" height="768" fetchpriority="high"
-       alt="Kochi Airport taxi: Tour With Anand guests with their driver beside our white Innova at Cochin International Airport">
-  </picture>
+  <img class="ap-hero-img ap-hero-banner"
+       src="/images/kochi-airport-taxi-banner-anand-innova.webp"
+       srcset="/images/kochi-airport-taxi-banner-anand-innova-1000.webp 1000w, /images/kochi-airport-taxi-banner-anand-innova.webp 1776w"
+       sizes="100vw" width="1776" height="886" fetchpriority="high"
+       alt="Kochi Airport Taxi Service: Anand, the owner, with our white Toyota Innova Crysta. Direct from the owner, no middleman, no commission, no hidden charges">
   <div class="ap-hero-shade"></div>
   <div class="ap-hero-content">
     <span class="ap-eyebrow">Cochin International Airport (COK) &middot; 24/7</span>
@@ -321,15 +319,6 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
   </div>
 </section>
 
-<!-- Banner: Anand with our real car (added 6 Dec 2026) -->
-<section class="page-banner-strip" aria-label="Kochi Airport taxi banner">
-  <img src="/images/kochi-airport-taxi-banner-anand-innova.webp" srcset="/images/kochi-airport-taxi-banner-anand-innova-1000.webp 1000w, /images/kochi-airport-taxi-banner-anand-innova.webp 1776w" sizes="(max-width: 1100px) 100vw, 1100px" width="1776" height="886" loading="lazy" decoding="async" alt="Kochi Airport Taxi Service: Anand, the owner, with our white Toyota Innova Crysta, direct from the owner with no middleman, no commission and no hidden charges">
-</section>
-<style>
-.page-banner-strip { background: #0a0b0e; padding: 28px 20px 8px; }
-.page-banner-strip img { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto; border-radius: 12px; border: 1px solid rgba(255,204,0,0.2); }
-@media (max-width: 768px) { .page-banner-strip { padding: 16px 12px 4px; } }
-</style>
 
 <!-- TRUST ROW (moved here from the hero tick list, plus reviews and a real photo) -->
 {%- assign apf = site.data.airport_fares %}
