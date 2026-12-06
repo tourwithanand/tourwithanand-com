@@ -36,3 +36,6 @@ Converting clusters (conversions from Ads, approx):
 - TEMPO KOCHI: kochi tempo traveller rental (4), 12 seater tempo traveller in kochi (3), tempo traveller rent in kochi (2), cochin to munnar tempo traveller (2), tempo traveller in kerala (2), tempo traveller price/rate in kerala (2). ACTION: rentals page + 12 seater section; Kochi->Munnar tempo route page.
 - Others converting: kochi airport to guruvayur temple taxi fare (2), cochin airport to palakkad, kochi to kollam, varkala to kochi airport, taxi kochi to alleppey, thrissur.
 - Clicks but no conversions: urbania kochi / rental (10+ clicks), kochi airport to pamba (generic), cochin airport prepaid taxi rates, kochi airport to munnar fare.
+
+## 6 Dec - Hampi from Bangalore (facts for guide, not a SERP check)
+hampi.in: ~340 km, 6-6.5 h; Rough Guides: ~350 km, 7-8 h; Savaari: ~350 km, <6 h. Route Tumakuru-Sira-Hiriyur-Chitradurga-Hospet-Hampi. Hospet ~13 km from Hampi. Nearest small airports: Toranagallu/JSW Vidyanagar ~35-40 km, Ballari ~60 km (unconfirmed schedules). TODO: confirm UNESCO page text; Virupaksha/Vittala hours.

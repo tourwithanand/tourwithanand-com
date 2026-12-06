@@ -183,3 +183,9 @@ Open questions: Trivandrum fares; Amrita fares; cancellation rule; Trivandrum ai
 Note: Sunday - Claude usage check reminder sent. No Monday audit today.
 
 Update: Anand said "Merge 70"; merged (squash) 6 Dec. Next: Request indexing for https://tourwithanand.com/tempo-traveller-kochi-airport/.
+
+## 2026-12-06 (Sun) - MIDDAY run - Part B (Bangalore arrival + Hampi, new content)
+Earlier today: morning = Tempo Kochi (#70, merged). 0 PRs waiting at start.
+Done: PR #71 https://github.com/tourwithanand/tourwithanand-com/pull/71 - guide /blog/bangalore-airport-to-hampi-private-car/ + link on /south-india-tours/.
+Facts used: ~340-350 km, 6-8 h Bangalore city to Hampi (hampi.in, Rough Guides, Savaari); Hospet ~13 km from Hampi; best season winter-spring (Savaari).
+Open: UNESCO page (whc.unesco.org/en/list/241) could not be fetched - Hampi UNESCO status rests on search hit + site's own map; verify. Opening hours/tickets not stated.
