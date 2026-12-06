@@ -181,3 +181,5 @@ Experiments: none due (first 17 Dec).
 Done: PR #70 https://github.com/tourwithanand/tourwithanand-com/pull/70 - /tempo-traveller-kochi-airport/ quick answer, what-to-send, related links, 2 FAQs, breadcrumb schema.
 Open questions: Trivandrum fares; Amrita fares; cancellation rule; Trivandrum airport photos (ask after 7 Dec).
 Note: Sunday - Claude usage check reminder sent. No Monday audit today.
+
+Update: Anand said "Merge 70"; merged (squash) 6 Dec. Next: Request indexing for https://tourwithanand.com/tempo-traveller-kochi-airport/.
