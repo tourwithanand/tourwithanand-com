@@ -206,3 +206,9 @@ Update: Anand said 'Merge 73'; merged (squash) 6 Dec. Banners live on /taxi/koch
 Update 6 Dec: Anand asked for banners in the HERO. PR #74 (seo-hero-banners): Kochi airport taxi + Sabarimala hero replaced by the banners (strips removed); tempo rentals already had it at top. Waiting for 'merge 74'.
 
 Update: Anand said 'Merge 74'; merged (squash) 6 Dec. Hero banners live on /taxi/kochi-airport/ and /sabarimala-taxi-kochi-airport/. Next: Request indexing for both.
+
+## 2026-12-06 (Sun) - EVENING run - Taxi Kochi / Sabarimala (improve)
+Earlier today: morning Tempo Kochi (#70), midday Hampi (#71), plus Anand's map/banner PRs (#72-74); all merged, 0 waiting at start.
+Done: PR #75 https://github.com/tourwithanand/tourwithanand-com/pull/75 - /blog/how-to-book-sabarimala-direct/: 'spot booking time' section + FAQ (no official counter times found; none stated; darshan 3-13h, 15-23h from DT Next, flagged confirm), USP, what-to-send, richer WhatsApp prefill.
+Before: page 28d 43 impr / pos 7.5 / 0 clicks; 'erumeli spot booking time' 17 impr pos 7.5.
+Waiting for 'merge 75'.
