@@ -1,37 +1,40 @@
 landing_page,channel,sessions,engaged_sessions
-/sabarimala-taxi-kochi-airport,Paid Search,90,63
-/taxi/kochi-airport,Paid Search,88,71
-/,Direct,84,11
-/tempo-traveller-kochi-airport,Paid Search,41,28
-/,Organic Search,12,8
+/sabarimala-taxi-kochi-airport,Paid Search,99,70
+/,Direct,86,8
+/taxi/kochi-airport,Paid Search,85,68
+/tempo-traveller-kochi-airport,Paid Search,42,27
+/,Organic Search,11,7
 /tempo-traveller-kochi-airport,Direct,9,1
-/taxi/kochi-airport,Direct,7,2
-/taxi/kochi-airport,Organic Search,7,6
 /pamba-to-kochi-airport-taxi,Paid Search,6,6
 (not set),Paid Search,5,1
 /tempo-traveller-ernakulam,Paid Search,5,3
 /,Referral,4,3
+/taxi/kochi-airport,Direct,4,0
 /travel-agents,Direct,4,2
 /,Paid Search,3,3
+/private-driver-kerala,AI Assistant,3,3
+/private-driver-kerala,Direct,3,1
+/south-india-tours/aarupadai-veedu-tour-packages-from-kochi-airport,Direct,3,0
 /taxi/kochi-airport-to-sabarimala-pamba,Direct,3,0
 (not set),Organic Search,2,0
 /,Organic Social,2,1
 /blog/tempo-traveller-vs-taxi-kerala-group-trip,Organic Social,2,0
-/private-driver-kerala,AI Assistant,2,2
-/private-driver-kerala,Direct,2,1
-/sabarimala-taxi-kochi-airport,Cross-network,2,1
 /sabarimala-taxi-kochi-airport,Direct,2,0
 /south-india-tours/4-day-kerala-backwaters-tour,Direct,2,0
 /south-india-tours/7-day-kerala-wildlife,Direct,2,0
-/south-india-tours/aarupadai-veedu-tour-packages-from-kochi-airport,Direct,2,0
-/taxi/kochi-airport-to-munnar,Paid Search,2,0
+/taxi/kochi-airport,Organic Search,2,1
 /tempo-traveller-aluva,Paid Search,2,1
 /tempo-traveller-rentals-kochi-kerala,Paid Search,2,0
 (not set),Direct,1,1
 /about-us,Organic Search,1,1
+/blog,Direct,1,0
+/blog/how-to-book-sabarimala-direct,Referral,1,1
+/blog/is-kerala-safe-for-tourists,Organic Search,1,1
 /blog/kochi-airport-to-sabarimala-pilgrimage-taxi,Organic Search,1,1
 /blog/tempo-traveller-vs-taxi-kerala-group-trip,Organic Search,1,1
+/blog/trivandrum-airport-arrival-guide,Direct,1,0
 /blog/trivandrum-airport-arrival-guide,Organic Search,1,1
+/blog/uber-ola-taxi-kochi-airport,Referral,1,1
 /kerala-tours-from-australia,Direct,1,0
 /kerala-tours-from-canada,Direct,1,0
 /kerala-tours-from-france,Direct,1,0
@@ -40,19 +43,24 @@ landing_page,channel,sessions,engaged_sessions
 /kerala-tours-from-singapore,Direct,1,0
 /kerala-tours-from-uae,Direct,1,0
 /kerala-tours-from-uk,Direct,1,0
+/kerala-tours-from-usa,Direct,1,0
 /kochi-airport-taxi-routes,Direct,1,0
 /pamba-to-kochi-airport-taxi,Cross-network,1,1
 /pamba-to-kochi-airport-taxi,Direct,1,0
+/pamba-to-kochi-airport-taxi,Referral,1,0
 /privacy-policy,Direct,1,0
 /sabarimala-taxi-kochi-airport,Organic Search,1,1
 /sabarimala-taxi-kochi-airport,Referral,1,1
+/sabarimala-taxi-kochi-airport,Unassigned,1,0
 /south-india-tours/3-day-kerala-transit,Direct,1,0
+/south-india-tours/5-day-coastal-escape,Direct,1,0
+/south-india-tours/5-day-kerala-family-package,Direct,1,0
 /south-india-tours/7-day-kerala-culture-heritage,Direct,1,0
 /south-india-tours/7-day-luxury-kerala-honeymoon,Direct,1,0
 /south-india-tours/7-day-north-kerala-wayanad,Direct,1,0
+/south-india-tours/7-day-nri-group-tour,Direct,1,0
 /taxi/kochi-airport-to-amrita-hospital,Organic Search,1,1
-/taxi/kochi-airport-to-sabarimala-pamba,Organic Search,1,1
-/taxi/kochi-airport-to-sabarimala-pamba,Paid Search,1,1
+/taxi/kochi-airport-to-munnar,Paid Search,1,0
 /taxi/kochi-airport-to-varkala,Direct,1,0
 /tempo-traveller-aluva,Direct,1,0
 /tempo-traveller-ernakulam,Direct,1,0
@@ -63,6 +71,7 @@ landing_page,channel,sessions,engaged_sessions
 /tempo-traveller-trivandrum-airport,Direct,1,0
 /tempo-traveller-trivandrum-airport,Organic Search,1,1
 /tempo-traveller/kochi-to-alleppey,Direct,1,0
+/tempo-traveller/kochi-to-munnar,Direct,1,0
 /tempo-traveller/kochi-to-sabarimala-pamba,Direct,1,0
 /travel-agents,Organic Search,1,0
 /trivandrum-airport-taxi,Direct,1,0
