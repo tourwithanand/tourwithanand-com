@@ -239,3 +239,9 @@ Lesson: do not `git add -A` in the repo root while mem/ worktree sits inside it 
 Waiting for 'merge 80'.
 
 Update: Anand said 'Merge 80'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/blog/chennai-airport-tamil-nadu-temple-tour-private-car/ .
+
+## 2026-12-07 (Mon) - EVENING run - Tempo Trivandrum airport (improve)
+Earlier today: morning Tempo Kochi routes (#77), midday Chennai/Tamil Nadu temples (#80), both merged. 0 SEO PRs waiting at start (#79 is an ads tag PR).
+Done: PR #81 https://github.com/tourwithanand/tourwithanand-com/pull/81 - /tempo-traveller-trivandrum-airport/: USP in quick answer, "what to send" paragraph + richer WhatsApp prefill, 2 FAQs (+JSON-LD), schema description.
+Before: 'tempo traveller in trivandrum' 21 impr pos 23.2, 'trivandrum tempo traveller' 19 impr pos 25.3, 0 clicks (28d).
+Waiting for 'merge 81'.

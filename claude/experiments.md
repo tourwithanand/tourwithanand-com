@@ -28,3 +28,5 @@
 
 - 2026-12-07 PR #77 (tempo route pages Munnar/Alleppey/Thekkady/Pamba): hero + schema description from unique_desc, USP FAQ, meta descriptions. Target query: kochi to munnar tempo traveller / cochin to munnar tempo traveller. Before (GSC 28d): /tempo-traveller/kochi-to-sabarimala-pamba/ 2 impr pos 21.5; Munnar/Alleppey/Thekkady ~0 impr. Enquiries on these pages: not in top 10. Score from 28 Dec.
 - 2026-12-07 PR #80: new guide /blog/chennai-airport-tamil-nadu-temple-tour-private-car/ (Part B). Target: tamil nadu temple tour from chennai, chennai airport pickup for temple tour, chennai to thanjavur by car. Before: page did not exist; no impressions for these queries; /south-india-tours/ enquiries not split. Score after 21 days (28 Dec).
+
+- 2026-12-07 (evening) PR #81 - /tempo-traveller-trivandrum-airport/ - USP + what-to-send + 2 FAQs. Target: 'tempo traveller in trivandrum' (before 21 impr, pos 23.2, 0 clicks), 'trivandrum tempo traveller' (19 impr, pos 25.3). Enquiries on page before: not measured. Score after 28 Dec.
