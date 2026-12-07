@@ -700,6 +700,46 @@ if (mSoundBtn) {
 }
 }
 
+// --- WHATSAPP AD TAG (2026-12-07) ---
+// Visitors who arrive from Google Ads get a short tag at the end of their WhatsApp message,
+// e.g. "(Ref: PAMBA)". It only shows up in chats where the message was really sent, so the
+// WhatsApp inbox can be searched for it to count real ad enquiries. Organic visitors get no tag.
+// The tag is remembered for the browser session (sessionStorage) so it survives page changes.
+// It does not touch the lead tracking below: the links keep matching wa.me and still fire whatsapp_click.
+function twaAdTag() {
+try {
+var q = new URLSearchParams(location.search);
+var paid = /^(cpc|ppc|paid)$/i.test(q.get('utm_medium') || '') || q.has('gclid') || q.has('gbraid') || q.has('wbraid');
+var tag = '';
+if (paid) {
+var camp = (q.get('utm_campaign') || '').toLowerCase();
+var names = { pamba_taxi: 'PAMBA', airport_taxi: 'AIRPORT', tempo_traveller: 'TEMPO' };
+tag = names[camp] || camp.replace(/[^a-z0-9]/g, '').toUpperCase().slice(0, 12) || 'AD';
+try { sessionStorage.setItem('twa_ad_tag', tag); } catch (e) {}
+} else {
+try { tag = sessionStorage.getItem('twa_ad_tag') || ''; } catch (e) {}
+}
+return tag;
+} catch (e) { return ''; }
+}
+document.addEventListener('click', function (e) {
+try {
+var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+if (!a) { return; }
+var href = a.getAttribute('href') || '';
+if (!/^https?:\/\/(wa\.me\/|api\.whatsapp\.com\/send)/.test(href)) { return; }
+var tag = twaAdTag();
+if (!tag) { return; }
+var parts = href.split('#')[0].split('?');
+var qs = parts[1] || '';
+var m = qs.match(/(?:^|&)text=([^&]*)/);
+var t = m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : 'Hi Anand';
+if (t.indexOf('(Ref:') !== -1) { return; }
+var rest = qs.replace(/(?:^|&)text=[^&]*/, '').replace(/^&/, '');
+a.setAttribute('href', parts[0] + '?' + (rest ? rest + '&' : '') + 'text=' + encodeURIComponent(t + ' (Ref: ' + tag + ')'));
+} catch (err) {}
+}, true);
+
 // WhatsApp Form Script
 function sendWhatsApp() {
 var name = document.getElementById("name").value;
@@ -714,6 +754,9 @@ var text =
 "Email: " + email + "%0A%0A" +
 "Travel Plan:%0A" + msg + "%0A%0A" +
 "Contact Email: infostarkholidays@gmail.com";
+
+var adTag = twaAdTag();
+if (adTag) { text += "%0A%0A" + encodeURIComponent("(Ref: " + adTag + ")"); }
 
 twaTrack('whatsapp_click', 'enquiry_form', 'Send via WhatsApp');
 window.open(
