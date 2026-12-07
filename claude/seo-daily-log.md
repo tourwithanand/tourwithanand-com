@@ -221,3 +221,5 @@ Audit (Monday): no broken pages. Real: tempo_page layout gave generic hero + sch
 Weekly SERP check: kochi airport taxi, trivandrum airport taxi = Uber, Sixt, MakeMyTrip, aggregators (atobtransfer, city-airport-taxis, hurryupcabs, gobytaxi) - authority problem, no small direct operator. Part B (Tamil Nadu temple tour Chennai): Viator-style listings (aaa tripcanvas, onthegotours, daytrip, toursbylocals) - marketplace listings dominate.
 Done: PR #77 https://github.com/tourwithanand/tourwithanand-com/pull/77 - tempo route layout + 3 descriptions + USP FAQ. No full Jekyll build (not installed).
 Open: Trivandrum fares; Amrita fares; cancellation rule; Trivandrum airport photos (ask again).
+
+Update: Anand said 'Merge 77'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/tempo-traveller/kochi-to-munnar/ (also alleppey, thekkady).
