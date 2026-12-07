@@ -237,3 +237,5 @@ Done: PR #80 https://github.com/tourwithanand/tourwithanand-com/pull/80 - guide 
 Facts: UNESCO list 250 (Great Living Chola Temples: Thanjavur, Gangaikondacholapuram, Darasuram; Thanjavur 1987 per ASI) and list 249 (Mahabalipuram) read on whc.unesco.org; Chennai-Mahabalipuram ~58 km/1.5 h (Savaari); Chennai-Thanjavur 292 km, Trichy-Thanjavur 56, Madurai-Thanjavur ~170 (Trawell, bus table 190). Madurai/Rameswaram NOT called UNESCO. Mahabalipuram inscription year and 2004 extension year not stated (not read in English text).
 Lesson: do not `git add -A` in the repo root while mem/ worktree sits inside it (embedded repo got into PR; fixed in a follow-up commit). Use explicit paths.
 Waiting for 'merge 80'.
+
+Update: Anand said 'Merge 80'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/blog/chennai-airport-tamil-nadu-temple-tour-private-car/ .
