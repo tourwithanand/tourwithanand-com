@@ -223,3 +223,5 @@ Done: PR #77 https://github.com/tourwithanand/tourwithanand-com/pull/77 - tempo 
 Open: Trivandrum fares; Amrita fares; cancellation rule; Trivandrum airport photos (ask again).
 
 Update: Anand said 'Merge 77'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/tempo-traveller/kochi-to-munnar/ (also alleppey, thekkady).
+
+Update: Anand said 'Merge 75'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/blog/how-to-book-sabarimala-direct/ .
