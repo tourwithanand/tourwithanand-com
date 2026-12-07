@@ -27,7 +27,7 @@ layout: default
         { "@type": "Place", "name": "{{ page.from_location | default: 'Kochi' }}" },
         { "@type": "Place", "name": "{{ page.destination_name }}" }
       ],
-      "description": "{{ page.meta_description | default: 'Premium group transport.' | escape }}"
+      "description": {{ page.meta_description | default: page.description | default: page.unique_desc | default: 'Tempo Traveller and Force Urbania group transport in Kerala. Direct provider: no middleman, no commission, no hidden charges.' | strip_html | jsonify }}
     },
     {
       "@type": "BreadcrumbList",
@@ -45,12 +45,17 @@ layout: default
         {
           "@type": "Question",
           "name": "What is the price of a Tempo Traveller from {{ page.from_location | default: 'Kochi' }} to {{ page.destination_name }}?",
-          "acceptedAnswer": { "@type": "Answer", "text": {% if page.sabarimala_fares %}{% capture tt_price_ans %}Round trip within 24 hours from Kochi Airport, Aluva or Ernakulam: {% for v in site.data.sabarimala_fares.vehicles %}{% if v.tempo %}{{ v.short }} {% include inr.html n=v.round_trip %}{% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}. Fuel, driver allowance, tolls and regular parking included.{% endcapture %}{{ tt_price_ans | strip | jsonify }}{% else %}"Pricing is fully transparent and depends on the seating capacity (9 to 26 seater) and your trip duration. Contact us on WhatsApp for an instant, fixed quote."{% endif %} }
+          "acceptedAnswer": { "@type": "Answer", "text": {% if page.sabarimala_fares %}{% capture tt_price_ans %}Round trip within 24 hours from Kochi Airport, Aluva or Ernakulam: {% for v in site.data.sabarimala_fares.vehicles %}{% if v.tempo %}{{ v.short }} {% include inr.html n=v.round_trip %}{% unless forloop.last %}, {% endunless %}{% endif %}{% endfor %}. Fuel, driver allowance, tolls and regular parking included.{% endcapture %}{{ tt_price_ans | strip | jsonify }}{% else %}"Pricing is fully transparent and depends on the seating capacity and your trip duration. Contact us on WhatsApp for an instant, fixed quote."{% endif %} }
         },
         {
           "@type": "Question",
           "name": "Do you provide airport pickups from Cochin International Airport?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes, we provide 24/7 VIP meet-and-greet airport pickups. Our drivers will track your flight and wait for your group at the arrivals gate." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work through a middleman or add commission?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Tour With Anand is a direct provider of Tempo Travellers and Force Urbania in Kerala: no middleman, no commission and no hidden charges. You deal directly with us on WhatsApp or phone." }
         }
       ]
     }
@@ -442,7 +447,8 @@ layout: default
       {%- if page.page_subtitle %}
       <p class="tt-hero-sub">{{ page.page_subtitle }}</p>
       {%- endif %}
-      <p class="tt-hero-desc">{{ page.meta_description | default: "Book safe, spacious, and professional group transport across Kerala." }}</p>
+      <p class="tt-hero-desc">{{ page.meta_description | default: page.unique_desc | default: "Book safe, spacious, and professional group transport across Kerala." }}</p>
+      <p class="tt-hero-desc" style="font-weight:600;">We are direct providers: no middleman, no commission, no hidden charges.</p>
       
       <div class="tt-btn-group">
         <a href="{% if tt_wa %}{{ tt_wa }}{% else %}https://wa.me/919400620615?text=Hello%20Tour%20With%20Anand,%20I%20want%20to%20book%20a%20vehicle%20to%20{{ page.destination_name | url_encode }}.{% endif %}" class="tt-btn tt-btn-primary" target="_blank" rel="noopener" data-loc="hero"{% if page.track_route %} data-route="{{ page.track_route }}"{% endif %}>Book Via WhatsApp</a>
@@ -691,6 +697,11 @@ layout: default
         <details>
           <summary>Which vehicle is best for large groups?</summary>
           <p>We recommend the <strong>{{ page.recommended_vehicle | default: "Tempo Traveller" }}</strong>. Both our Tempo Travellers and Urbanias provide excellent luggage space, comfortable seating, and powerful air-conditioning.</p>
+        </details>
+
+        <details>
+          <summary>Do you work through a middleman or add commission?</summary>
+          <p>No. We are direct providers of Tempo Travellers and Force Urbania in Kerala: no middleman, no commission and no hidden charges. You deal directly with us on WhatsApp or phone.</p>
         </details>
 
         <details>

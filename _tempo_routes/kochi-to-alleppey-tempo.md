@@ -15,6 +15,8 @@ top_attractions: "Must-do activities for groups include an overnight stay in a l
 internal_link_text: "Scenic group cab to Thekkady forests"
 internal_link_url: "/tempo-traveller/kochi-to-thekkady/"
 seo_keywords: "kochi to alleppey tempo traveller, cochin airport to alleppey urbania, ernakulam to alleppey group taxi, aluva to alappuzha tempo, force urbania rent kochi to alleppey, houseboat group transfer kochi"
+description: "Tempo Traveller and Force Urbania from Kochi airport or Ernakulam to Alleppey, 85 km, about 2.5 hours. Direct provider: no middleman, no hidden charges."
 title: "Tempo & Urbania Rentals: Kochi, Ernakulam & Airport to Alleppey | Tour With Anand"
+last_modified_at: 2026-12-07
 permalink: /tempo-traveller/kochi-to-alleppey/
 ---

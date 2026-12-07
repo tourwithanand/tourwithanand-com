@@ -15,6 +15,8 @@ top_attractions: "Don't miss the Eravikulam National Park to spot the endangered
 internal_link_text: "Premium group transfer to Alleppey Houseboats"
 internal_link_url: "/tempo-traveller/kochi-to-alleppey/"
 seo_keywords: "kochi to munnar tempo traveller, cochin airport to munnar urbania, ernakulam to munnar group taxi, aluva to munnar tempo, hire force urbania kochi to munnar, 17 seater tempo traveller ernakulam"
+description: "Tempo Traveller and Force Urbania from Kochi airport or Ernakulam to Munnar, 110 km, about 3.5 hours. Direct provider: no middleman, no hidden charges."
 title: "Tempo & Urbania Rentals: Kochi, Ernakulam & Airport to Munnar | Tour With Anand"
+last_modified_at: 2026-12-07
 permalink: /tempo-traveller/kochi-to-munnar/
 ---
