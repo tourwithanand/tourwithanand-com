@@ -17,3 +17,11 @@
 - Facts used: 24-hour pickup, pre-booked driver waits at arrivals with flight tracking (site), Aluva sedan from Rs 800 (airport_fares.yml, Facebook only), Cowboy Dorms 24-bed AC dorm near Cochin Airport.
 - Connectors: facebook_organic + instagram (tour_with_anand) connected; past posts not read (no read needed, last post topic was Munnar 5 Dec).
 - Status: DRAFT sent to Anand, not published.
+
+## 2026-12-07 (Mon) - Kochi airport to Alleppey taxi
+- Topic: Kochi airport to Alleppey (houseboat transfer). Munnar was 5 Dec, arrival help 6 Dec, so a different route.
+- Link: https://tourwithanand.com/taxi/kochi-airport-to-alleppey/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-interior-three-rows.webp (real Ertiga interior, no people, 800x600). JPEG copy (4:3, fits Instagram) at social/2026-12-07-ertiga-interior-4x3.jpg on seo-memory.
+- Facts used (site route page + airport_fares.yml): 85 km, about 2 hr 30 min, fixed fare from Rs 3,500 sedan / Rs 4,000 Ertiga, driver, fuel, tolls, parking included, 24-hour pickup.
+- Connectors: facebook_organic + instagram (tour_with_anand) connected; past posts not read. Search Console pull was slow (background) so topic was chosen from weekday plan.
+- Status: DRAFT sent to Anand, not published.
