@@ -225,3 +225,6 @@ Open: Trivandrum fares; Amrita fares; cancellation rule; Trivandrum airport phot
 Update: Anand said 'Merge 77'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/tempo-traveller/kochi-to-munnar/ (also alleppey, thekkady).
 
 Update: Anand said 'Merge 75'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/blog/how-to-book-sabarimala-direct/ .
+
+## 2026-12-07 - Anand photos: Sabarimala real trips
+PR #78 https://github.com/tourwithanand/tourwithanand-com/pull/78 - "Real Sabarimala trips" section with 3 photos on /sabarimala-taxi-kochi-airport/. Waiting for 'merge 78'. Experiment: no ranking target (trust/conversion); watch Sabarimala page enquiries (organic + paid) before/after.
