@@ -1,0 +1,125 @@
+{%- comment -%}
+Ad-only landing layout (Google Ads). No site menu, no footer links, noindex. Canonical points to the main page.
+Tracking: same GTM container and the same dataLayer events as default.html (whatsapp_click, call_click).
+{%- endcomment -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NV2JP38B');</script>
+<!-- End Google Tag Manager -->
+{%- if site.clarity_id and site.clarity_id != "" %}
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","{{ site.clarity_id }}");</script>
+<script>try { clarity('set', 'traffic', 'google_ads'); clarity('set', 'page_type', 'ad_landing'); } catch (e) {}</script>
+{%- endif %}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ page.canonical_url }}">
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:#0a0b0e;color:#e6e7ea;font:400 16px/1.55 -apple-system,'Inter','Segoe UI',Roboto,Arial,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+.lp-wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.lp-top{background:#0a0b0e;border-bottom:1px solid rgba(255,204,0,.18);padding:10px 0}
+.lp-top .lp-wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lp-top img{height:44px;width:auto}
+.lp-top-call{color:#ffcc00;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+.lp-hero{position:relative;background:#0e1015}
+.lp-hero-img{width:100%;aspect-ratio:2/1;object-fit:cover;max-height:420px}
+.lp-hero-body{padding:22px 0 8px}
+.lp-eyebrow{color:#ffcc00;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 8px}
+h1{margin:0 0 10px;color:#fff;font-size:28px;line-height:1.2;font-weight:800}
+.lp-sub{margin:0 0 18px;color:#c9ccd2;font-size:17px}
+.lp-ctas{display:flex;flex-direction:column;gap:12px;margin:0 0 14px}
+.lp-btn{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:12px;color:#fff;text-decoration:none;font-weight:800;font-size:18px;border:0;cursor:pointer;width:100%}
+.lp-btn-wa{background:#1da851}
+.lp-btn-call{background:#1a6fe0}
+.lp-note{margin:0;color:#a8acb4;font-size:14px}
+.lp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.lp-chips li{background:#15181e;border:1px solid rgba(255,204,0,.25);border-radius:999px;padding:7px 12px;font-size:13.5px;color:#f1f1f1}
+section.lp-s{padding:30px 0;border-top:1px solid rgba(255,255,255,.06)}
+h2{margin:0 0 14px;color:#fff;font-size:22px;line-height:1.25}
+.lp-cars{display:grid;grid-template-columns:1fr;gap:14px}
+.lp-car{background:#15181e;border:1px solid rgba(255,255,255,.08);border-radius:14px;overflow:hidden}
+.lp-car img{width:100%;aspect-ratio:633/394;object-fit:cover}
+.lp-car div{padding:14px 16px}
+.lp-car h3{margin:0 0 4px;color:#fff;font-size:18px}
+.lp-car p{margin:0;color:#b9bdc4;font-size:14.5px}
+.lp-steps{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.lp-steps li{background:#15181e;border-radius:12px;padding:14px 16px;border:1px solid rgba(255,255,255,.06)}
+.lp-steps b{color:#ffcc00}
+.lp-trust{display:grid;gap:18px;grid-template-columns:1fr;align-items:center}
+.lp-trust img{border-radius:14px}
+.lp-form{background:#15181e;border:1px solid rgba(255,204,0,.3);border-radius:16px;padding:18px}
+.lp-form label{display:block;margin:0 0 6px;color:#dcdfe4;font-weight:600;font-size:14px}
+.lp-form input,.lp-form select{display:block;width:100%;min-height:50px;margin:0 0 14px;padding:0 14px;border:1px solid rgba(255,255,255,.2);border-radius:10px;background:#0e1015;color:#fff;font:400 16px 'Inter',sans-serif}
+.lp-form .lp-btn{margin-top:4px}
+details{background:#15181e;border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:12px 16px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:700;color:#fff}
+details p{margin:10px 0 0;color:#c2c5cc}
+.lp-foot{padding:22px 0 110px;color:#8d9199;font-size:13px;text-align:center;border-top:1px solid rgba(255,255,255,.06)}
+.lp-sticky{position:fixed;left:0;right:0;bottom:0;display:flex;z-index:50;padding-bottom:env(safe-area-inset-bottom,0)}
+.lp-sticky a{flex:1;display:flex;align-items:center;justify-content:center;min-height:58px;color:#fff;text-decoration:none;font-weight:800;font-size:16px}
+.lp-sticky .c{background:#1a6fe0}.lp-sticky .w{background:#1da851}
+@media(min-width:768px){
+h1{font-size:40px}.lp-ctas{flex-direction:row;max-width:560px}
+.lp-cars{grid-template-columns:1fr 1fr}.lp-trust{grid-template-columns:1fr 1fr}
+.lp-hero-img{aspect-ratio:auto;height:420px}
+.lp-sticky{display:none}.lp-foot{padding-bottom:30px}
+}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NV2JP38B" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager" aria-hidden="true" tabindex="-1"></iframe></noscript>
+{{ content }}
+<script>
+window.dataLayer = window.dataLayer || [];
+var twaFired = {};
+function twaTrack(eventName, loc, text, extra) {
+  extra = extra || {};
+  var key = eventName + '|' + (extra.key || loc);
+  if (twaFired[key]) { return; }
+  twaFired[key] = 1;
+  if (typeof window.clarity === 'function') { try { window.clarity('event', eventName); window.clarity('set', 'lead', eventName); window.clarity('upgrade', eventName); } catch (e) {} }
+  window.dataLayer.push({ event: eventName, click_source: 'button', click_text: (text || '').replace(/\s+/g, ' ').trim().slice(0, 60), button_location: loc, route: extra.route || '', car: extra.car || '' });
+}
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+  if (!a) { return; }
+  var href = a.getAttribute('href') || '';
+  var ev = /wa\.me\//.test(href) ? 'whatsapp_click' : (href.indexOf('tel:') === 0 ? 'call_click' : '');
+  if (!ev) { return; }
+  twaTrack(ev, a.getAttribute('data-loc') || 'button', a.textContent, { key: (a.getAttribute('data-loc') || 'button') + '|' + href, route: 'kochi-airport', car: a.getAttribute('data-car') || '' });
+}, true);
+function twaLpSubmit(ev) {
+  ev.preventDefault();
+  var f = ev.target, g = function (n) { return (f.elements[n] && f.elements[n].value || '').trim(); };
+  var name = g('name'), phone = g('phone'), flight = g('flight'), drop = g('drop'), car = g('car'), pax = g('pax');
+  if (!name || !phone || !drop) { return false; }
+  var msg = 'Hi Anand, I need a Kochi Airport taxi.\nName: ' + name + '\nPhone: ' + phone + '\nArrival (date, flight): ' + (flight || '-') + '\nDrop place: ' + drop + '\nPassengers: ' + (pax || '-') + '\nCar: ' + (car || 'Innova Crysta');
+  var ep = {{ site.data.lead_form.endpoint | default: "" | jsonify }};
+  if (ep) {
+    try {
+      var body = { page: location.href, source: 'ad_landing_kochi_airport_taxi', name: name, phone: phone, flight: flight, drop: drop, passengers: pax, car: car, submitted_at: new Date().toISOString(), subject: {{ site.data.lead_form.subject | default: "New lead" | jsonify }} };
+      var key = {{ site.data.lead_form.access_key | default: "" | jsonify }};
+      if (key) { body.access_key = key; }
+      fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body), keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+  twaTrack('whatsapp_click', 'form', 'Landing page form', { key: 'lp_form', route: 'kochi-airport', car: car });
+  window.location.href = 'https://wa.me/919400620615?text=' + encodeURIComponent(msg);
+  return false;
+}
+</script>
+</body>
+</html>
