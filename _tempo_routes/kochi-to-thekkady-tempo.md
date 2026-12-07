@@ -15,6 +15,8 @@ top_attractions: "Large groups love the Periyar Lake boat safari, guided spice p
 internal_link_text: "Group transfer to Wayanad hills"
 internal_link_url: "/tempo-traveller/kochi-to-wayanad/"
 seo_keywords: "kochi to thekkady tempo traveller, cochin airport to thekkady urbania, ernakulam to thekkady group cab, aluva to periyar national park taxi, force urbania rent kochi, 12 seater cab thekkady"
+description: "Tempo Traveller and Force Urbania from Kochi airport or Ernakulam to Thekkady, 150 km, about 4.5 hours. Direct provider: no middleman, no hidden charges."
 title: "Tempo & Urbania Rentals: Kochi, Ernakulam & Airport to Thekkady | Tour With Anand"
+last_modified_at: 2026-12-07
 permalink: /tempo-traveller/kochi-to-thekkady/
 ---
