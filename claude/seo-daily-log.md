@@ -212,3 +212,12 @@ Earlier today: morning Tempo Kochi (#70), midday Hampi (#71), plus Anand's map/b
 Done: PR #75 https://github.com/tourwithanand/tourwithanand-com/pull/75 - /blog/how-to-book-sabarimala-direct/: 'spot booking time' section + FAQ (no official counter times found; none stated; darshan 3-13h, 15-23h from DT Next, flagged confirm), USP, what-to-send, richer WhatsApp prefill.
 Before: page 28d 43 impr / pos 7.5 / 0 clicks; 'erumeli spot booking time' 17 impr pos 7.5.
 Waiting for 'merge 75'.
+
+## 2026-12-07 (Mon) - MORNING run - Monday audit + Tempo Kochi route pages (fix)
+Data: seo-data export of 6 Dec (still weeks 27 Nov-3 Dec vs 20-26 Nov; GSC lags). 1 PR waiting at start (#75 Sabarimala booking guide).
+Impressions this/last: Taxi Kochi 140/56, Tempo Kochi 4/0, Taxi Trivandrum 26/32, Tempo Trivandrum 11/24; all 0 clicks. Foreign tours: kerala-tours-from-uk 10 impr (pos 41.6), usa 8 (pos 53.1), private-driver-kerala 2.
+Enquiries: whatsapp_click 85 vs 90; form_start 21 vs 40; calls 10 vs 20. ORGANIC SEARCH enquiries 13 vs 17 (organic sessions 25). Paid still drives most (71 of 85 WA clicks). AI Assistant channel: 1 WA click, 3 sessions on /private-driver-kerala.
+Audit (Monday): no broken pages. Real: tempo_page layout gave generic hero + schema text; 3 tempo routes had no description; price FAQ said "9 to 26 seater" (unconfirmed). 2 pairs of taxi route pages share descriptions (Deshadan/Lemon Tree; Kumily/Cardamom County) - to fix later. _tours/ pages lack title but are not output. JSON-LD "errors" were Liquid false positives.
+Weekly SERP check: kochi airport taxi, trivandrum airport taxi = Uber, Sixt, MakeMyTrip, aggregators (atobtransfer, city-airport-taxis, hurryupcabs, gobytaxi) - authority problem, no small direct operator. Part B (Tamil Nadu temple tour Chennai): Viator-style listings (aaa tripcanvas, onthegotours, daytrip, toursbylocals) - marketplace listings dominate.
+Done: PR #77 https://github.com/tourwithanand/tourwithanand-com/pull/77 - tempo route layout + 3 descriptions + USP FAQ. No full Jekyll build (not installed).
+Open: Trivandrum fares; Amrita fares; cancellation rule; Trivandrum airport photos (ask again).

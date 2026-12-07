@@ -80,3 +80,8 @@ Partner link request (WhatsApp to hotels/homestays you drop guests at):
 1. Merge #70 ('merge 70'), then Request indexing for https://tourwithanand.com/tempo-traveller-kochi-airport/ (and /trivandrum-airport-taxi/ if not yet done)
 2. Bing Places listing (draft in anand-tasks, 15 min) - still open
 3. Ask 3 recent customers for a Tripadvisor review (link in facts.md)
+
+## Given 7 Dec (waiting for confirmation)
+1. Merge #75 and #77 ('merge 75', 'merge 77'); Request indexing for https://tourwithanand.com/blog/how-to-book-sabarimala-direct/ and https://tourwithanand.com/tempo-traveller/kochi-to-munnar/
+2. Bing Places listing (draft above) - still open
+3. Send 3 real photos at Trivandrum airport pickup (asked after 7 Dec as agreed)

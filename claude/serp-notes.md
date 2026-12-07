@@ -39,3 +39,7 @@ Converting clusters (conversions from Ads, approx):
 
 ## 6 Dec - Hampi from Bangalore (facts for guide, not a SERP check)
 hampi.in: ~340 km, 6-6.5 h; Rough Guides: ~350 km, 7-8 h; Savaari: ~350 km, <6 h. Route Tumakuru-Sira-Hiriyur-Chitradurga-Hospet-Hampi. Hospet ~13 km from Hampi. Nearest small airports: Toranagallu/JSW Vidyanagar ~35-40 km, Ballari ~60 km (unconfirmed schedules). TODO: confirm UNESCO page text; Virupaksha/Vittala hours.
+
+## 7 Dec - weekly check
+"kochi airport taxi": Uber COK, Sixt, atobtransfer, welcomepickups, kiwitaxi, MakeMyTrip, hurryupcabs, cabbazar, sites.google.com Innova Rs 1800 page. "trivandrum airport taxi": Uber TRV, Sixt, Adani airport taxi page, mytransfers, MakeMyTrip, quickride. Idea: price "from" in title (competitor sites.google page uses "Innova @ Rs 1800") - only with fares from _data.
+Part B "tamil nadu temple tour from chennai private driver": AAA tripcanvas, Marriott activities, onthegotours (Tamil Nadu Temple Explorer 8 days), toursbylocals, daytrip.com. All marketplaces/agents with fixed itineraries. Angle for us: custom tour, direct provider, driver + optional guide. Need UNESCO check (Great Living Chola Temples, Mahabalipuram) on whc.unesco.org before the Chennai guide.
