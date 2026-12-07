@@ -230,3 +230,10 @@ Update: Anand said 'Merge 75'; merged (squash) 7 Dec. Next: Request indexing for
 PR #78 https://github.com/tourwithanand/tourwithanand-com/pull/78 - "Real Sabarimala trips" section with 3 photos on /sabarimala-taxi-kochi-airport/. Waiting for 'merge 78'. Experiment: no ranking target (trust/conversion); watch Sabarimala page enquiries (organic + paid) before/after.
 
 Update: Anand said 'merge 78'; merged (squash) 7 Dec. Next: Request indexing for https://tourwithanand.com/sabarimala-taxi-kochi-airport/ .
+
+## 2026-12-07 (Mon) - MIDDAY run - Part B (Chennai arrival + Tamil Nadu temples, new content)
+Earlier today: morning = Tempo Kochi routes (#77 merged), plus #75, #78 merged. Midday run first failed (shell classifier errors), Anand asked to retry; done 13:00-13:40 IST. Open SEO PRs at start: 0 (#79 is an ads tag PR, not SEO).
+Done: PR #80 https://github.com/tourwithanand/tourwithanand-com/pull/80 - guide /blog/chennai-airport-tamil-nadu-temple-tour-private-car/ + links from /south-india-tours/ and the Hampi guide.
+Facts: UNESCO list 250 (Great Living Chola Temples: Thanjavur, Gangaikondacholapuram, Darasuram; Thanjavur 1987 per ASI) and list 249 (Mahabalipuram) read on whc.unesco.org; Chennai-Mahabalipuram ~58 km/1.5 h (Savaari); Chennai-Thanjavur 292 km, Trichy-Thanjavur 56, Madurai-Thanjavur ~170 (Trawell, bus table 190). Madurai/Rameswaram NOT called UNESCO. Mahabalipuram inscription year and 2004 extension year not stated (not read in English text).
+Lesson: do not `git add -A` in the repo root while mem/ worktree sits inside it (embedded repo got into PR; fixed in a follow-up commit). Use explicit paths.
+Waiting for 'merge 80'.
