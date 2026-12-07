@@ -3,7 +3,7 @@ layout: default
 title: Sabarimala Taxi from Kochi Airport, Aluva & Ernakulam
 description: Sabarimala taxi from Kochi Airport, Kochi city, Aluva and Ernakulam railway stations. One-way drop to Pamba from ₹5,500, 24-hour round trip from ₹7,500. Sedan, Ertiga, Innova, Crysta, Hycross and Tempo Traveller. No hidden charges.
 permalink: /sabarimala-taxi-kochi-airport/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 wa_text: "Hi Anand, I need a Sabarimala taxi."
 sticky_wa_label: "WhatsApp fare"
 chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims on WhatsApp and I'll reply with the fare."
@@ -105,6 +105,11 @@ picture + .section-container { margin-top: 36px; }
 .sb-book:hover { background: #25d366; color: #06210f; }
 .sb-fineprint { max-width: 1000px; margin: 24px auto 0; font-size: 13px; color: #7a7e85; text-align: center; }
 
+.sb-real { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0; }
+.sb-real figure { margin: 0; }
+.sb-real img { width: 100%; height: 320px; object-fit: cover; border-radius: 10px; display: block; }
+.sb-real figcaption { font-size: 14px; line-height: 1.45; color: #c8ccd2; margin-top: 8px; }
+@media (max-width: 767px) { .sb-real { grid-template-columns: 1fr; } .sb-real img { height: auto; max-height: 420px; } }
 .sb-steps { list-style: none; counter-reset: sb; display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; padding: 0; margin: 0; }
 .sb-steps li { counter-increment: sb; border-top: 1px solid rgba(255,204,0,0.3); padding-top: 20px; }
 .sb-steps li::before { content: counter(sb, decimal-leading-zero); font-family: 'Playfair Display', Georgia, serif; font-size: 34px; color: #ffcc00; }
@@ -347,6 +352,28 @@ picture + .section-container { margin-top: 36px; }
           <p>After darshan, your driver brings you back to the same airport, station or city location within 24 hours.</p>
         </li>
       </ol>
+    </div>
+  </section>
+
+  <!-- REAL TRIPS -->
+  <section class="sb-section">
+    <div class="section-container">
+      <h2 class="section-title">Real Sabarimala trips</h2>
+      <p class="section-subtitle">Photos from our own Sabarimala trips, shared with our guests' permission. We are direct providers: no middleman, no commission, no hidden charges.</p>
+      <div class="sb-real">
+        <figure>
+          <img src="/images/sabarimala-guests-ertiga-kochi-airport-drop.webp" alt="Sabarimala pilgrims in black dress with their Ertiga taxi at Kochi airport after a drop" width="506" height="900" loading="lazy">
+          <figcaption>Guests with our Ertiga at Kochi airport at the end of their Sabarimala trip.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/sabarimala-guests-selfie-ertiga-kochi-airport.webp" alt="Happy Sabarimala pilgrims taking a selfie beside a white Ertiga taxi at Kochi airport" width="900" height="675" loading="lazy">
+          <figcaption>Happy guests at the Kochi airport drop.</figcaption>
+        </figure>
+        <figure>
+          <img src="/images/sabarimala-innova-ertiga-fuel-stop.webp" alt="White Innova and Ertiga taxis at a fuel station with two groups of Sabarimala pilgrims" width="675" height="900" loading="lazy">
+          <figcaption>Our Innova and Ertiga at a fuel station stop, with two guest groups on the way.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
