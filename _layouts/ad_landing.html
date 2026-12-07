@@ -107,24 +107,33 @@ document.addEventListener('click', function (e) {
   var href = a.getAttribute('href') || '';
   var ev = /wa\.me\//.test(href) ? 'whatsapp_click' : (href.indexOf('tel:') === 0 ? 'call_click' : '');
   if (!ev) { return; }
-  twaTrack(ev, a.getAttribute('data-loc') || 'button', a.textContent, { key: (a.getAttribute('data-loc') || 'button') + '|' + href, route: 'kochi-airport', car: a.getAttribute('data-car') || '' });
+  twaTrack(ev, a.getAttribute('data-loc') || 'button', a.textContent, { key: (a.getAttribute('data-loc') || 'button') + '|' + href, route: {{ page.lp_route | default: "kochi-airport" | jsonify }}, car: a.getAttribute('data-car') || '' });
 }, true);
 function twaLpSubmit(ev) {
   ev.preventDefault();
   var f = ev.target, g = function (n) { return (f.elements[n] && f.elements[n].value || '').trim(); };
-  var name = g('name'), phone = g('phone'), flight = g('flight'), drop = g('drop'), car = g('car'), pax = g('pax');
+  var name = g('name'), phone = g('phone'), drop = g('drop'), car = g('car');
   if (!name || !phone || !drop) { return false; }
-  var msg = 'Hi Anand, I need a Kochi Airport taxi.\nName: ' + name + '\nPhone: ' + phone + '\nArrival (date, flight): ' + (flight || '-') + '\nDrop place: ' + drop + '\nPassengers: ' + (pax || '-') + '\nCar: ' + (car || 'Innova Crysta');
+  var lines = [{{ page.lp_wa_intro | default: "Hi Anand, I need a Kochi Airport taxi." | jsonify }}];
+  var body = { page: location.href, source: {{ page.lp_source | default: "ad_landing_kochi_airport_taxi" | jsonify }}, submitted_at: new Date().toISOString(), subject: {{ site.data.lead_form.subject | default: "New lead" | jsonify }} };
+  for (var i = 0; i < f.elements.length; i++) {
+    var el = f.elements[i], lab = el.getAttribute && el.getAttribute('data-label');
+    if (!lab || !el.name) { continue; }
+    var v = (el.value || '').trim();
+    lines.push(lab + ': ' + (v || '-'));
+    body[el.name] = v;
+  }
+  body.passengers = g('pax');
+  var msg = lines.join('\n');
   var ep = {{ site.data.lead_form.endpoint | default: "" | jsonify }};
   if (ep) {
     try {
-      var body = { page: location.href, source: 'ad_landing_kochi_airport_taxi', name: name, phone: phone, flight: flight, drop: drop, passengers: pax, car: car, submitted_at: new Date().toISOString(), subject: {{ site.data.lead_form.subject | default: "New lead" | jsonify }} };
       var key = {{ site.data.lead_form.access_key | default: "" | jsonify }};
       if (key) { body.access_key = key; }
       fetch(ep, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(body), keepalive: true }).catch(function () {});
     } catch (e) {}
   }
-  twaTrack('whatsapp_click', 'form', 'Landing page form', { key: 'lp_form', route: 'kochi-airport', car: car });
+  twaTrack('whatsapp_click', 'form', 'Landing page form', { key: 'lp_form', route: {{ page.lp_route | default: "kochi-airport" | jsonify }}, car: car });
   window.location.href = 'https://wa.me/919400620615?text=' + encodeURIComponent(msg);
   return false;
 }
