@@ -87,3 +87,5 @@ Partner link request (WhatsApp to hotels/homestays you drop guests at):
 3. Send 3 real photos at Trivandrum airport pickup (asked after 7 Dec as agreed)
 
 7 Dec (Anand): DONE - merged #75 and #77; Request indexing done for /blog/how-to-book-sabarimala-direct/ and the tempo route pages (Munnar/Alleppey/Thekkady). Do NOT ask again. Still open: Bing Places; Trivandrum airport photos; Trivandrum taxi fares.
+
+7 Dec (Anand): DONE - Request indexing for /sabarimala-taxi-kochi-airport/. Do NOT ask again. Open: Bing Places; Trivandrum airport photos; Trivandrum taxi fares.
