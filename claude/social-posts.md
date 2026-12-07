@@ -24,4 +24,4 @@
 - Photo: https://tourwithanand.com/images/ertiga-taxi-interior-three-rows.webp (real Ertiga interior, no people, 800x600). JPEG copy (4:3, fits Instagram) at social/2026-12-07-ertiga-interior-4x3.jpg on seo-memory.
 - Facts used (site route page + airport_fares.yml): 85 km, about 2 hr 30 min, fixed fare from Rs 3,500 sedan / Rs 4,000 Ertiga, driver, fuel, tolls, parking included, 24-hour pickup.
 - Connectors: facebook_organic + instagram (tour_with_anand) connected; past posts not read. Search Console pull was slow (background) so topic was chosen from weekday plan.
-- Status: DRAFT sent to Anand, not published.
+- Status: Anand replied "Post" 7 Dec. PUBLISHED both. Instagram media id 17881226187651143 (4:3 JPEG from seo-memory raw URL). Facebook text post id 1562241970716306_1699357448869399 (text only, no photo).
