@@ -91,10 +91,10 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
   :root {
     --av-gold: #d4af37;
     --av-gold-light: #f9df9f;
-    --av-bg-main: #0a0a0c;
-    --av-bg-card: #121418;
-    --av-text-main: #e2e8f0;
-    --av-text-muted: #94a3b8;
+    --av-bg-main: #ffffff;
+    --av-bg-card: #fbf9f4;
+    --av-text-main: #1b1e24;
+    --av-text-muted: #4a505a;
     --av-border: #2a2a2a;
     --av-radius: 4px;
   }
@@ -121,13 +121,13 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
   }
 
   .av-bg-alt {
-    background-color: #0f1115;
+    background-color: #f7f5f0;
   }
 
   /* Typography */
   .av-wrapper h1, .av-wrapper h2, .av-wrapper h3, .av-wrapper h4 {
     font-family: 'Playfair Display', serif;
-    color: #fff;
+    color: #1b1e24;
     margin-top: 0;
     font-weight: 600;
   }
@@ -136,7 +136,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
     font-size: clamp(2rem, 3vw, 2.5rem);
     text-align: center;
     margin-bottom: 15px;
-    color: var(--av-gold);
+    color: #7a5800;
   }
 
   .av-subtitle {
@@ -174,7 +174,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
 
   .av-breadcrumb {
     display: inline-block;
-    color: var(--av-gold);
+    color: #7a5800;
     font-size: 13px;
     text-transform: uppercase;
     letter-spacing: 1.5px;
@@ -186,7 +186,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
     font-size: clamp(2.2rem, 4vw, 3.8rem);
     line-height: 1.2;
     margin-bottom: 20px;
-    color: #fff;
+    color: #1b1e24;
   }
 
   .av-hero-desc {
@@ -231,7 +231,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
 
   .av-btn-outline {
     background-color: transparent;
-    color: var(--av-gold);
+    color: #7a5800;
     border-color: var(--av-gold);
   }
 
@@ -266,7 +266,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
   }
 
   .av-card-title {
-    color: var(--av-gold);
+    color: #7a5800;
     font-size: 1.5rem;
     margin-bottom: 15px;
     padding-bottom: 10px;
@@ -289,7 +289,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
   }
 
   .av-fleet-card h4 {
-    color: var(--av-gold);
+    color: #7a5800;
     font-size: 1.3rem;
     margin-bottom: 5px;
   }
@@ -323,7 +323,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
     border-radius: 50%;
   }
   .av-itinerary-day h4 {
-    color: #fff;
+    color: #1b1e24;
     font-family: 'Inter', sans-serif;
     font-size: 1.25rem;
     margin-bottom: 10px;
@@ -352,7 +352,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
     position: absolute;
     left: 0;
     top: 8px;
-    color: var(--av-gold);
+    color: #7a5800;
     font-size: 10px;
   }
 
@@ -373,11 +373,11 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: #fff;
+    color: #1b1e24;
     outline: none;
   }
   .av-faq summary::-webkit-details-marker { display: none; }
-  .av-faq summary::after { content: '+'; color: var(--av-gold); font-size: 1.6rem; font-weight: 300; }
+  .av-faq summary::after { content: '+'; color: #7a5800; font-size: 1.6rem; font-weight: 300; }
   .av-faq details[open] summary::after { content: '−'; }
   .av-faq p { margin-top: 15px; padding-top: 15px; border-top: 1px solid var(--av-border); color: var(--av-text-muted); }
 
@@ -571,7 +571,7 @@ chat_card_text: "Planning the Aarupadai Veedu temple tour? Send me your dates an
   <!-- Final CTA -->
   <section class="av-section" style="text-align: center; padding-bottom: 80px;">
     <div class="av-container">
-      <h2 class="av-h2" style="font-size: 2.2rem; color: #fff;">Begin Your Spiritual Journey Today</h2>
+      <h2 class="av-h2" style="font-size: 2.2rem; color: #1b1e24;">Begin Your Spiritual Journey Today</h2>
       <p style="margin-bottom: 30px; color: var(--av-text-muted);">Transparent fixed pricing, deeply cleaned vehicles, and professional drivers for your ultimate pilgrimage logistics.</p>
       
       <a href="https://wa.me/919400620615?text=Hello%20Tour%20With%20Anand,%20I%20want%20to%20book%20the%20Aarupadai%20Veedu%20Tour%20Package%20from%20Kochi%20Airport.%20My%20group%20size%20is%20___." class="av-btn av-btn-primary" style="padding: 18px 40px; font-size: 1.1rem;">GET FIXED QUOTE VIA WHATSAPP</a>

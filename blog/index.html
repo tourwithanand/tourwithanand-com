@@ -30,7 +30,7 @@ line-height: 1.6;
 /* --- BLOG GRID --- */
 .blog-index-section {
 padding: 100px 0;
-background: #0a0b0e;
+background: #ffffff;
 }
 .blog-grid {
 display: grid;
@@ -38,8 +38,8 @@ grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
 gap: 40px;
 }
 .blog-post-card {
-background: #15181e;
-border: 1px solid rgba(255, 255, 255, 0.05);
+background: #fbf9f4;
+border: 1px solid rgba(0,0,0,0.085);
 border-radius: 12px;
 overflow: hidden;
 display: flex;
@@ -50,7 +50,7 @@ text-decoration: none;
 .blog-post-card:hover {
 border-color: rgba(255, 204, 0, 0.4);
 transform: translateY(-8px);
-box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+box-shadow: 0 15px 30px rgba(0,0,0,0.088);
 }
 .blog-card-img {
 height: 220px;
@@ -75,7 +75,7 @@ flex-grow: 1;
 }
 .blog-meta {
 font-size: 12px;
-color: #ffcc00;
+color: #7a5800;
 text-transform: uppercase;
 letter-spacing: 1px;
 margin-bottom: 12px;
@@ -84,12 +84,12 @@ justify-content: space-between;
 align-items: center;
 }
 .blog-date {
-color: #888;
+color: #4a505a;
 font-size: 11px;
 letter-spacing: 0.5px;
 }
 .blog-card-title {
-color: #fff;
+color: #1b1e24;
 font-size: 22px;
 margin: 0 0 15px;
 font-family: 'Playfair Display', serif;
@@ -97,17 +97,17 @@ transition: color 0.3s ease;
 line-height: 1.3;
 }
 .blog-post-card:hover .blog-card-title {
-color: #ffcc00;
+color: #7a5800;
 }
 .blog-card-excerpt {
-color: #a0a4ab;
+color: #4a505a;
 font-size: 15px;
 line-height: 1.7;
 margin-bottom: 25px;
 flex-grow: 1;
 }
 .read-more-link {
-color: #fff;
+color: #1b1e24;
 font-size: 14px;
 font-weight: 600;
 text-transform: uppercase;
@@ -145,7 +145,7 @@ align-self: flex-start;
 {% if post.image %}
 <img src="{{ post.image }}" alt="{{ post.title }}" class="blog-card-img" loading="lazy">
 {% else %}
-<img src="/images/tour-with-anand-logo.png" alt="{{ post.title }}" class="blog-card-img" loading="lazy" style="object-fit: contain; padding: 20px; background: #0a0b0e;">
+<img src="/images/tour-with-anand-logo.png" alt="{{ post.title }}" class="blog-card-img" loading="lazy" style="object-fit: contain; padding: 20px; background: #ffffff;">
 {% endif %}
 </div>
 <div class="blog-card-content">

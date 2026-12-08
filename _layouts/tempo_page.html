@@ -74,10 +74,10 @@ layout: default
   :root {
     --tt-gold: #d4af37;
     --tt-gold-light: #f9df9f;
-    --tt-bg-main: #0a0a0c;
-    --tt-bg-card: #121418;
-    --tt-text-main: #e2e8f0;
-    --tt-text-muted: #94a3b8;
+    --tt-bg-main: #ffffff;
+    --tt-bg-card: #fbf9f4;
+    --tt-text-main: #1b1e24;
+    --tt-text-muted: #4a505a;
     --tt-border: #2a2a2a;
     --tt-radius: 6px;
   }
@@ -104,13 +104,13 @@ layout: default
   }
 
   .tt-bg-alt {
-    background-color: #0d0f12;
+    background-color: #f7f5f0;
   }
 
   /* Typography */
   .tt-wrapper h1, .tt-wrapper h2, .tt-wrapper h3, .tt-wrapper h4 {
     font-family: 'Playfair Display', serif;
-    color: #fff;
+    color: #1b1e24;
     margin-top: 0;
     font-weight: 600;
   }
@@ -119,7 +119,7 @@ layout: default
     font-size: clamp(2rem, 3vw, 2.5rem);
     text-align: center;
     margin-bottom: 15px;
-    color: var(--tt-gold);
+    color: #7a5800;
   }
 
   .tt-subtitle {
@@ -155,7 +155,7 @@ layout: default
 
   .tt-breadcrumb {
     display: inline-block;
-    color: var(--tt-gold);
+    color: #7a5800;
     font-size: 13px;
     text-transform: uppercase;
     letter-spacing: 1.5px;
@@ -167,7 +167,7 @@ layout: default
     font-size: clamp(2.2rem, 4vw, 3.5rem);
     line-height: 1.2;
     margin-bottom: 20px;
-    color: #fff;
+    color: #1b1e24;
   }
 
   .tt-hero-desc {
@@ -212,7 +212,7 @@ layout: default
 
   .tt-btn-outline {
     background-color: transparent;
-    color: var(--tt-gold);
+    color: #7a5800;
     border-color: var(--tt-gold);
   }
 
@@ -248,7 +248,7 @@ layout: default
   .tt-fact-value {
     font-family: 'Playfair Display', serif;
     font-size: 22px;
-    color: #fff;
+    color: #1b1e24;
   }
 
   /* Text Columns */
@@ -277,7 +277,7 @@ layout: default
   }
 
   .tt-card-title {
-    color: var(--tt-gold);
+    color: #7a5800;
     font-size: 1.5rem;
     margin-bottom: 15px;
     padding-bottom: 10px;
@@ -318,7 +318,7 @@ layout: default
     position: absolute;
     left: 0;
     top: 6px;
-    color: var(--tt-gold);
+    color: #7a5800;
     font-size: 10px;
   }
 
@@ -326,7 +326,7 @@ layout: default
   .tt-table-wrapper { overflow-x: auto; border: 1px solid var(--tt-border); margin: 30px 0; border-radius: var(--tt-radius); }
   .tt-table { width: 100%; border-collapse: collapse; background-color: var(--tt-bg-card); }
   .tt-table th, .tt-table td { padding: 18px; text-align: left; border-bottom: 1px solid var(--tt-border); }
-  .tt-table th { color: var(--tt-gold); font-family: 'Playfair Display', serif; font-size: 1.1rem; }
+  .tt-table th { color: #7a5800; font-family: 'Playfair Display', serif; font-size: 1.1rem; }
 
   /* Gallery Grid - Uniform Images */
   .tt-gallery {
@@ -375,11 +375,11 @@ layout: default
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: #fff;
+    color: #1b1e24;
     outline: none;
   }
   .tt-faq summary::-webkit-details-marker { display: none; }
-  .tt-faq summary::after { content: '+'; color: var(--tt-gold); font-size: 1.6rem; font-weight: 300; }
+  .tt-faq summary::after { content: '+'; color: #7a5800; font-size: 1.6rem; font-weight: 300; }
   .tt-faq details[open] summary::after { content: '−'; }
   .tt-faq p { margin-top: 15px; padding-top: 15px; border-top: 1px solid var(--tt-border); color: var(--tt-text-muted); }
 
@@ -402,7 +402,7 @@ layout: default
   }
   .tt-links a:hover {
     border-color: var(--tt-gold);
-    color: var(--tt-gold);
+    color: #7a5800;
   }
 
   /* Mobile Adjustments */
@@ -416,19 +416,19 @@ layout: default
 </style>
 
 <style>
-.tt-hero-sub { font-size: 1.05rem; color: #ffcc00; font-weight: 600; margin: -6px 0 14px; }
+.tt-hero-sub { font-size: 1.05rem; color: #7a5800; font-weight: 600; margin: -6px 0 14px; }
 .tt-fares { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 26px; }
-.tt-fare { background: #15181e; border: 1px solid rgba(255,204,0,.3); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px; }
-.tt-fare h3 { margin: 0; color: #fff; font-size: 1.3rem; }
-.tt-fare-price { margin: 0; color: #ffcc00; font-size: 1.8rem; font-weight: 700; font-family: 'Playfair Display', Georgia, serif; }
-.tt-fare-price span { font-family: 'Inter', sans-serif; font-size: .85rem; color: #a0a4ab; font-weight: 400; }
-.tt-fare-note { margin: 0 0 8px; color: #c8ccd2; font-size: .95rem; line-height: 1.5; }
+.tt-fare { background: #fbf9f4; border: 1px solid rgba(255,204,0,.3); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 6px; }
+.tt-fare h3 { margin: 0; color: #1b1e24; font-size: 1.3rem; }
+.tt-fare-price { margin: 0; color: #7a5800; font-size: 1.8rem; font-weight: 700; font-family: 'Playfair Display', Georgia, serif; }
+.tt-fare-price span { font-family: 'Inter', sans-serif; font-size: .85rem; color: #4a505a; font-weight: 400; }
+.tt-fare-note { margin: 0 0 8px; color: #1b1e24; font-size: .95rem; line-height: 1.5; }
 .tt-fare-btn { margin-top: auto; display: block; text-align: center; padding: 12px; border-radius: 8px; background: #1da851; color: #fff !important; font-weight: 700; text-decoration: none; }
 .tt-fare-btn:hover { background: #179647; }
-.tt-fare-incl { margin: 18px 0 30px; text-align: center; color: #dcdfe4; font-weight: 600; }
-.tt-h3 { color: #fff; font-size: 1.4rem; margin: 0 0 16px; text-align: center; }
-.tt-fare-cars { margin: 22px 0 0; text-align: center; color: #c8ccd2; }
-.tt-fare-cars a { color: #ffcc00; }
+.tt-fare-incl { margin: 18px 0 30px; text-align: center; color: #1b1e24; font-weight: 600; }
+.tt-h3 { color: #1b1e24; font-size: 1.4rem; margin: 0 0 16px; text-align: center; }
+.tt-fare-cars { margin: 22px 0 0; text-align: center; color: #1b1e24; }
+.tt-fare-cars a { color: #7a5800; }
 @media (max-width: 768px) { .tt-fares { grid-template-columns: 1fr; } }
 </style>
 
@@ -627,19 +627,19 @@ layout: default
       
       <div class="tt-grid-4">
         <div class="tt-card" style="padding: 20px;">
-          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #fff;">Airport Pickups</h4>
+          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #1b1e24;">Airport Pickups</h4>
           <p style="font-size: 0.95rem; color: var(--tt-text-muted); margin:0;">Punctual VIP meet-and-greets at Cochin Airport (COK) directly to your destination.</p>
         </div>
         <div class="tt-card" style="padding: 20px;">
-          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #fff;">One-Way & Return</h4>
+          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #1b1e24;">One-Way & Return</h4>
           <p style="font-size: 0.95rem; color: var(--tt-text-muted); margin:0;">Book a simple drop-off, or secure the vehicle for a multi-day round trip itinerary.</p>
         </div>
         <div class="tt-card" style="padding: 20px;">
-          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #fff;">Weddings & Events</h4>
+          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #1b1e24;">Weddings & Events</h4>
           <p style="font-size: 0.95rem; color: var(--tt-text-muted); margin:0;">Deploy multiple 26-seater Tempos to transport your entire guest list safely.</p>
         </div>
         <div class="tt-card" style="padding: 20px;">
-          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #fff;">Pilgrimage Tours</h4>
+          <h4 style="font-size: 1.1rem; margin-bottom: 10px; color: #1b1e24;">Pilgrimage Tours</h4>
           <p style="font-size: 0.95rem; color: var(--tt-text-muted); margin:0;">Spiritual temple tours managed by drivers with deep knowledge of route logistics.</p>
         </div>
       </div>
@@ -740,7 +740,7 @@ layout: default
   <!-- Related Links & Final CTA -->
   <section class="tt-section" style="text-align: center;">
     <div class="tt-container">
-      <h2 class="tt-h2" style="font-size: 2.2rem; color: #fff;">Secure Your Vehicle Today</h2>
+      <h2 class="tt-h2" style="font-size: 2.2rem; color: #1b1e24;">Secure Your Vehicle Today</h2>
       <p style="margin-bottom: 30px; color: var(--tt-text-muted);">Transparent pricing, clean vehicles, and professional drivers.</p>
       
       <a href="{% if tt_wa %}{{ tt_wa }}{% else %}https://wa.me/919400620615?text=Hello%20Tour%20With%20Anand,%20I%20want%20to%20book%20a%20vehicle%20from%20{{ page.from_location | url_encode }}%20to%20{{ page.destination_name | url_encode }}.{% endif %}" class="tt-btn tt-btn-primary" style="padding: 18px 40px; font-size: 1.1rem;">GET FIXED QUOTE</a>

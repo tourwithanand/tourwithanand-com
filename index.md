@@ -134,7 +134,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 <section class="why-section" id="why-anand">
   <div class="section-container">
     <h2 class="section-title">Why Travel With Anand</h2>
-    <p class="section-subtitle">A personal, premium welcome to Kerala, and a team that looks after every detail of your journey. Landing soon? See our <a href="/taxi/kochi-airport/" style="color:#ffcc00;">Kochi Airport taxi fares</a>.</p>
+    <p class="section-subtitle">A personal, premium welcome to Kerala, and a team that looks after every detail of your journey. Landing soon? See our <a href="/taxi/kochi-airport/" style="color:#7a5800;">Kochi Airport taxi fares</a>.</p>
 
     <div class="founder-card">
       <div class="founder-photo">
@@ -544,14 +544,14 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .hero-content .hero-heading { font-size: 58px; color: #fff; margin: 0 0 20px; line-height: 1.1; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; letter-spacing: 0; }
 
 /* --- HOMEPAGE: promise strip directly under the banner --- */
-.promise-section { background: #0a0b0e; width: 100%; box-sizing: border-box; padding: 70px 20px; }
+.promise-section { background: #ffffff; width: 100%; box-sizing: border-box; padding: 70px 20px; }
 .promise-box { max-width: 900px; margin: 0 auto; text-align: center; border-top: 1px solid rgba(255,204,0,0.45); border-bottom: 1px solid rgba(255,204,0,0.45); padding: 40px 20px; }
-.promise-kicker { display: inline-block; color: #ffcc00; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 14px; }
-.promise-title { color: #fff; font-size: 44px; line-height: 1.2; margin: 0 0 16px; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
-.promise-title span { color: #ffcc00; }
-.promise-box p { color: #c4c8cf; font-size: 17px; line-height: 1.75; margin: 0 auto; max-width: 640px; }
-.promise-box .promise-ask { color: #e6e8ec; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 21px; margin: 0 auto 10px; }
-.promise-box .promise-joy { margin-top: 16px; color: #ffcc00; font-weight: 600; }
+.promise-kicker { display: inline-block; color: #7a5800; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 14px; }
+.promise-title { color: #1b1e24; font-size: 44px; line-height: 1.2; margin: 0 0 16px; font-family: 'Playfair Display', Georgia, serif; font-weight: 600; }
+.promise-title span { color: #7a5800; }
+.promise-box p { color: #1b1e24; font-size: 17px; line-height: 1.75; margin: 0 auto; max-width: 640px; }
+.promise-box .promise-ask { color: #1b1e24; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 21px; margin: 0 auto 10px; }
+.promise-box .promise-joy { margin-top: 16px; color: #7a5800; font-weight: 600; }
 @media (max-width: 768px) {
   .promise-section { padding: 30px 20px 30px; }
   .promise-box { padding: 28px 4px; }
@@ -561,25 +561,25 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 }
 
 /* --- HOMEPAGE: "Why Travel With Anand" USPs --- */
-.why-section { padding: 110px 0; background: #0e1015; width: 100vw; text-align: center; }
-.founder-card { display: grid; grid-template-columns: 260px 1fr; gap: 44px; align-items: center; text-align: left; margin: 0 auto 18px; background: #15181e; border: 1px solid rgba(255,204,0,0.35); border-radius: 16px; padding: 36px 40px; }
+.why-section { padding: 110px 0; background: #f7f5f0; width: 100vw; text-align: center; }
+.founder-card { display: grid; grid-template-columns: 260px 1fr; gap: 44px; align-items: center; text-align: left; margin: 0 auto 18px; background: #fbf9f4; border: 1px solid rgba(255,204,0,0.35); border-radius: 16px; padding: 36px 40px; }
 .founder-photo { position: relative; }
 .founder-photo::after { content: ''; position: absolute; inset: 12px -12px -12px 12px; border: 1px solid #ffcc00; border-radius: 12px; z-index: 0; }
-.founder-photo img { position: relative; z-index: 1; display: block; width: 100%; height: auto; aspect-ratio: 430 / 580; object-fit: cover; border-radius: 12px; background: #0e1015; }
+.founder-photo img { position: relative; z-index: 1; display: block; width: 100%; height: auto; aspect-ratio: 430 / 580; object-fit: cover; border-radius: 12px; background: #f7f5f0; }
 .founder-text { max-width: 760px; }
-.founder-kicker { color: #ffcc00; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; }
-.founder-text h3 { color: #fff; font-size: 38px; margin: 8px 0 4px; line-height: 1.1; }
-.founder-role { color: #8d929a; font-size: 14px; letter-spacing: 0.5px; margin: 0 0 22px; }
-.founder-text blockquote { margin: 0 0 24px; padding: 0 0 0 20px; border-left: 3px solid #ffcc00; color: #e3e6ea; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; line-height: 1.5; font-style: italic; }
+.founder-kicker { color: #7a5800; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; }
+.founder-text h3 { color: #1b1e24; font-size: 38px; margin: 8px 0 4px; line-height: 1.1; }
+.founder-role { color: #4a505a; font-size: 14px; letter-spacing: 0.5px; margin: 0 0 22px; }
+.founder-text blockquote { margin: 0 0 24px; padding: 0 0 0 20px; border-left: 3px solid #ffcc00; color: #1b1e24; font-family: 'Playfair Display', Georgia, serif; font-size: 22px; line-height: 1.5; font-style: italic; }
 .founder-points { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.founder-points li { color: #dcdfe4; font-size: 13.5px; border: 1px solid rgba(255,255,255,0.12); border-radius: 30px; padding: 7px 14px 7px 30px; position: relative; }
+.founder-points li { color: #1b1e24; font-size: 13.5px; border: 1px solid rgba(0,0,0,0.204); border-radius: 30px; padding: 7px 14px 7px 30px; position: relative; }
 .founder-points li::before { content: ''; position: absolute; left: 13px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: #ffcc00; }
 .why-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; text-align: left; }
-.why-card { background: #15181e; border: 1px solid rgba(255,255,255,0.05); border-radius: 14px; padding: 24px 20px; transition: border-color 0.3s ease; }
+.why-card { background: #fbf9f4; border: 1px solid rgba(0,0,0,0.085); border-radius: 14px; padding: 24px 20px; transition: border-color 0.3s ease; }
 .why-card:hover { border-color: rgba(255,204,0,0.4); }
 .why-icon { width: 34px; height: 34px; fill: none; stroke: #ffcc00; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 14px; }
-.why-card h3 { color: #fff; font-size: 17px; margin: 0 0 8px; line-height: 1.3; }
-.why-card p { color: #a0a4ab; font-size: 14px; line-height: 1.65; margin: 0; }
+.why-card h3 { color: #1b1e24; font-size: 17px; margin: 0 0 8px; line-height: 1.3; }
+.why-card p { color: #4a505a; font-size: 14px; line-height: 1.65; margin: 0; }
 
 @media (max-width: 1200px) { .why-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 768px) {
@@ -604,16 +604,16 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 }
 
 /* --- HOMEPAGE: "How We Work" sales process --- */
-.process-section { padding: 110px 0; background: #0a0b0e; width: 100vw; text-align: center; }
-.process-kicker { display: inline-block; color: #ffcc00; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; border: 1px solid rgba(255,204,0,0.35); border-radius: 30px; padding: 6px 14px; margin-bottom: 18px; }
+.process-section { padding: 110px 0; background: #ffffff; width: 100vw; text-align: center; }
+.process-kicker { display: inline-block; color: #7a5800; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; border: 1px solid rgba(255,204,0,0.35); border-radius: 30px; padding: 6px 14px; margin-bottom: 18px; }
 .process-steps { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; text-align: left; counter-reset: none; }
-.process-step { display: flex; gap: 18px; align-items: flex-start; background: #15181e; border: 1px solid rgba(255,255,255,0.05); border-radius: 14px; padding: 26px 24px; transition: border-color 0.3s ease; }
+.process-step { display: flex; gap: 18px; align-items: flex-start; background: #fbf9f4; border: 1px solid rgba(0,0,0,0.085); border-radius: 14px; padding: 26px 24px; transition: border-color 0.3s ease; }
 .process-step:hover { border-color: rgba(255,204,0,0.4); }
 .step-num { flex: 0 0 42px; height: 42px; border-radius: 50%; background: #ffcc00; color: #0a0b0e; font-weight: 700; font-size: 18px; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', Georgia, serif; }
-.step-body h3 { color: #fff; font-size: 19px; margin: 6px 0 8px; }
-.step-body p { color: #a0a4ab; font-size: 14.5px; line-height: 1.7; margin: 0; }
-.step-highlight { border-color: rgba(255,204,0,0.55); background: linear-gradient(160deg, #1d1a10 0%, #15181e 60%); }
-.step-badge { display: inline-block; background: rgba(255,204,0,0.15); color: #ffcc00; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; border-radius: 4px; padding: 3px 8px; }
+.step-body h3 { color: #1b1e24; font-size: 19px; margin: 6px 0 8px; }
+.step-body p { color: #4a505a; font-size: 14.5px; line-height: 1.7; margin: 0; }
+.step-highlight { border-color: rgba(255,204,0,0.55); background: linear-gradient(160deg, #fbf9f4 0%, #fbf9f4 60%); }
+.step-badge { display: inline-block; background: rgba(255,204,0,0.15); color: #7a5800; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; border-radius: 4px; padding: 3px 8px; }
 .step-badge + h3 { margin-top: 8px; }
 .process-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 40px; }
 
@@ -627,21 +627,21 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
   .process-steps::before { content: ''; position: absolute; left: 20px; top: 24px; bottom: 24px; width: 2px; background: linear-gradient(#ffcc00, rgba(255,204,0,0.15)); }
   .process-step { background: transparent; border: 0; border-radius: 0; padding: 0 0 26px; gap: 16px; position: relative; }
   .process-step:last-child { padding-bottom: 0; }
-  .step-num { position: relative; z-index: 1; box-shadow: 0 0 0 5px #0a0b0e; }
+  .step-num { position: relative; z-index: 1; box-shadow: 0 0 0 5px rgba(0,0,0,0.22); }
   .step-body h3 { font-size: 18px; margin-top: 9px; }
-  .step-highlight .step-body { background: linear-gradient(160deg, #1d1a10 0%, #15181e 70%); border: 1px solid rgba(255,204,0,0.5); border-radius: 12px; padding: 14px 16px; margin-top: -4px; }
+  .step-highlight .step-body { background: linear-gradient(160deg, #fbf9f4 0%, #fbf9f4 70%); border: 1px solid rgba(255,204,0,0.5); border-radius: 12px; padding: 14px 16px; margin-top: -4px; }
   .step-highlight .step-body h3 { margin-top: 8px; }
   .process-cta .luxury-btn, .process-cta .luxury-btn-outline { width: 100%; text-align: center; }
 }
 
 /* --- HOMEPAGE: popular routes + tour packages link grids --- */
-.packages-section { padding: 120px 0; background: #0e1015; width: 100vw; }
+.packages-section { padding: 120px 0; background: #f7f5f0; width: 100vw; }
 .link-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.link-card { background: #15181e; border-radius: 14px; padding: 24px 26px; border: 1px solid rgba(255,255,255,0.05); text-decoration: none; display: block; transition: all 0.3s ease; }
-.link-card:hover { border-color: #ffcc00; transform: translateY(-4px); background: #1a1d24; }
-.link-card h3 { color: #fff; font-size: 19px; margin: 0 0 8px; transition: color 0.3s ease; }
-.link-card:hover h3 { color: #ffcc00; }
-.link-card span { font-size: 14px; color: #a0a4ab; line-height: 1.6; }
+.link-card { background: #fbf9f4; border-radius: 14px; padding: 24px 26px; border: 1px solid rgba(0,0,0,0.085); text-decoration: none; display: block; transition: all 0.3s ease; }
+.link-card:hover { border-color: #ffcc00; transform: translateY(-4px); background: #fbf9f4; }
+.link-card h3 { color: #1b1e24; font-size: 19px; margin: 0 0 8px; transition: color 0.3s ease; }
+.link-card:hover h3 { color: #7a5800; }
+.link-card span { font-size: 14px; color: #4a505a; line-height: 1.6; }
 .link-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 40px; }
 .price-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
@@ -656,11 +656,11 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 }
 
 /* --- PHONE: short 'what we do' line under the Maxx video --- */
-.m-quick { padding: 14px 18px 16px; text-align: center; background: #0f1116; border-bottom: 1px solid rgba(255,204,0,.25); font-family: 'Inter', sans-serif; }
-.m-quick-kicker { margin: 0; color: #ffcc00; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
-.m-quick-title { margin: 3px 0 9px; color: #fff; font: 700 21px/1.2 'Playfair Display', Georgia, serif; }
+.m-quick { padding: 14px 18px 16px; text-align: center; background: #f7f5f0; border-bottom: 1px solid rgba(255,204,0,.25); font-family: 'Inter', sans-serif; }
+.m-quick-kicker { margin: 0; color: #7a5800; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
+.m-quick-title { margin: 3px 0 9px; color: #1b1e24; font: 700 21px/1.2 'Playfair Display', Georgia, serif; }
 .m-quick-title a { color: inherit; text-decoration: none; }
-.m-quick-line { margin: 0; color: #b9bdc5; font-size: 13.5px; line-height: 1.5; }
+.m-quick-line { margin: 0; color: #1b1e24; font-size: 13.5px; line-height: 1.5; }
 /* Under-video strip (owner 2026-11-28): Anand in his white shirt on the left, service caption on the right */
 .m-quick-row { display: flex; align-items: center; gap: 14px; text-align: left; max-width: 520px; margin: 0 auto; }
 .m-quick-ico { flex: 0 0 60px; width: 60px; height: 60px; border-radius: 50%; border: 2px solid rgba(255,204,0,.8); object-fit: cover; display: block; }
@@ -677,7 +677,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
 .m-sound-btn { position: absolute; top: 12px; right: 12px; z-index: 6; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px 8px 11px; border-radius: 999px; border: 1px solid rgba(255,204,0,.6); background: rgba(10,11,14,.7); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: #fff; font: 600 13px/1 'Inter', sans-serif; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.45); animation: soundPulse 2s ease-in-out 1s 3; }
 .m-sound-btn .m-sound-ico { font-size: 15px; }
 .m-sound-btn.is-on { border-color: rgba(255,255,255,.35); }
-@keyframes soundPulse { 0%,100% { box-shadow: 0 6px 16px rgba(0,0,0,.45), 0 0 0 0 rgba(255,204,0,.55); } 50% { box-shadow: 0 6px 16px rgba(0,0,0,.45), 0 0 0 9px rgba(255,204,0,0); } }
+@keyframes soundPulse { 0%,100% { box-shadow: 0 6px 16px rgba(0,0,0,0.099), 0 0 0 0 rgba(255,204,0,.55); } 50% { box-shadow: 0 6px 16px rgba(0,0,0,0.099), 0 0 0 9px rgba(255,204,0,0); } }
 
 /* Desktop / Mobile Toggle Handling */
 .mobile-only { display: none; }
