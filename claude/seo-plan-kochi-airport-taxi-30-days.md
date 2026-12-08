@@ -21,7 +21,7 @@ Review 27 Dec, then write the next plan from learnings.md.
 - [ ] Guide: Kochi Airport prepaid taxi vs pre-booked taxi
 - [x] Guide: Uber, Ola and taxis at Kochi Airport (PR #59, 3 Dec)
 - [ ] Improve top 20 airport route pages (by impressions); fix duplicate route pages; WebP banners
-- [ ] Sabarimala blog: queries at positions 11-24 ("cochin airport to sabarimala taxi/distance"); link to /sabarimala-taxi-kochi-airport/
+- [x] Sabarimala blog: queries at positions 11-24 (PR #90, 8 Dec evening)
 - [ ] Trivandrum taxi page: unique content (needs one-way fares from Anand)
 
 ## Week 3 (11 - 17 Dec)

@@ -12,3 +12,4 @@
 | Foreign travellers (new 5 Dec) | kerala-tours-from-*.md, /private-driver-kerala/ | - | - | not started |
 
 - 8 Dec midday (Part B): PR #89 custom-tour/guide page. Social task idea: "plan your own South India route" post once #89 is live.
+- 8 Dec evening (Taxi Kochi): PR #90 Sabarimala airport guide upgrade (open). Next Kochi taxi: Alleppey route page (9 Dec), "Ernakulam to Pamba" section on the main Sabarimala page.

@@ -278,3 +278,9 @@ Note: whc.unesco.org/en/list/241 fetch not approved in time; linked the statespa
 Open question (for a later morning report): are the claims on /private-driver-kerala/ (English-speaking drivers; tolls, parking, driver allowance included) correct for tours outside Kerala? Not repeated on the new guide.
 
 Update: Anand said 'Merge 89'; merged (squash, 1489a8d) 8 Dec. Next: Request indexing for https://tourwithanand.com/blog/custom-south-india-tour-private-driver/ . Experiment score from 29 Dec.
+
+## 2026-12-08 (Tue) - EVENING run - Taxi Kochi / Sabarimala (improve)
+Earlier today: morning Taxi Trivandrum (#87), midday Part B custom tour (#89); both merged. 0 SEO PRs waiting at start (#79 ads tag PR open). Data: export for 29 Nov-5 Dec; Organic Search enquiries 8 vs 23.
+Done: PR #90 https://github.com/tourwithanand/tourwithanand-com/pull/90 - /blog/kochi-airport-to-sabarimala-pilgrimage-taxi/: short answer + USP + fare from data, nearest-airport section (Kerala Tourism), quote checklist, 2 FAQs, BreadcrumbList, title/description, tracked WhatsApp. No Jekyll build. Waiting for 'merge 90'; then Request indexing for that URL.
+Note: /taxi/kochi-airport-to-sabarimala-pamba/ points its canonical to the main Sabarimala page (owner decision 25 Nov) - do not spend SEO work on it.
+Open question (a later morning report): older claims on this blog - 15 years experience, Brahmin family, drivers speak Hindi/Tamil/English/Malayalam, buses available - still correct? Not in facts.md; not repeated in new text.
