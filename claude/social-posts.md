@@ -25,3 +25,11 @@
 - Facts used (site route page + airport_fares.yml): 85 km, about 2 hr 30 min, fixed fare from Rs 3,500 sedan / Rs 4,000 Ertiga, driver, fuel, tolls, parking included, 24-hour pickup.
 - Connectors: facebook_organic + instagram (tour_with_anand) connected; past posts not read. Search Console pull was slow (background) so topic was chosen from weekday plan.
 - Status: Anand replied "Post" 7 Dec. PUBLISHED both. Instagram media id 17881226187651143 (4:3 JPEG from seo-memory raw URL). Facebook text post id 1562241970716306_1699357448869399 (text only, no photo).
+
+## 2026-12-08 (Tue) - Tempo Traveller from Kochi Airport (groups)
+- Topic: families / wedding guests in one Tempo Traveller; luggage tip (12 vs 17 seater).
+- Link: https://tourwithanand.com/tempo-traveller-kochi-airport/
+- Photo: https://tourwithanand.com/images/fleet/tempo-traveller-interior-seats.webp (real interior, no people, 900x1200). 4:5 JPEG crop at social/2026-12-08-tempo-interior-4x5.jpg on seo-memory.
+- Facts used (site page + task facts): 12/17/26 seater + Force Urbania, 24-hour pickup, direct provider, no middleman, no hidden charges. No fares.
+- Search Console 7d: Kochi tempo queries low ("tempo traveller in kochi" 4 impr, pos ~70).
+- Status: DRAFT sent to Anand, not published.
