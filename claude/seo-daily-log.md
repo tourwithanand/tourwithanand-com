@@ -284,3 +284,5 @@ Earlier today: morning Taxi Trivandrum (#87), midday Part B custom tour (#89); b
 Done: PR #90 https://github.com/tourwithanand/tourwithanand-com/pull/90 - /blog/kochi-airport-to-sabarimala-pilgrimage-taxi/: short answer + USP + fare from data, nearest-airport section (Kerala Tourism), quote checklist, 2 FAQs, BreadcrumbList, title/description, tracked WhatsApp. No Jekyll build. Waiting for 'merge 90'; then Request indexing for that URL.
 Note: /taxi/kochi-airport-to-sabarimala-pamba/ points its canonical to the main Sabarimala page (owner decision 25 Nov) - do not spend SEO work on it.
 Open question (a later morning report): older claims on this blog - 15 years experience, Brahmin family, drivers speak Hindi/Tamil/English/Malayalam, buses available - still correct? Not in facts.md; not repeated in new text.
+
+Update: Anand said "Merge 90" (live); merged (squash, ad282e5) 8 Dec evening, Pages build succeeded. Next: Request indexing for https://tourwithanand.com/blog/kochi-airport-to-sabarimala-pilgrimage-taxi/ . Experiment score from 29 Dec.

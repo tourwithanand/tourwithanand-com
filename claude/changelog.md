@@ -42,3 +42,4 @@
 - 5 Dec 2026: 7 growth tasks agreed with Anand and added to the plan. Google Ads search-term analysis saved to serp-notes.md. PR #66 opened - Cowboy Dorms links on /taxi/kochi-airport/ and /tempo-traveller-kochi-airport/.
 - 5 Dec 2026: PR #66 merged ("Merge 66" from Anand) - Cowboy Dorms links live on Kochi taxi + tempo pages.
 - 8 Dec 2026: PR #87 merged ("Merge 87" from Anand) - Trivandrum Airport to Varkala taxi guide.
+- 8 Dec 2026: PR #90 merged ("Merge 90" from Anand) - Sabarimala airport guide upgrade.
