@@ -10,3 +10,5 @@
 | Guided tours: Kerala / UNESCO / pilgrim (new 5 Dec) | to decide | - | - | not started; need guide facts |
 | Airport pickups other South India airports (new 5 Dec) | to decide | - | - | need airport list from Anand |
 | Foreign travellers (new 5 Dec) | kerala-tours-from-*.md, /private-driver-kerala/ | - | - | not started |
+
+- 8 Dec midday (Part B): PR #89 custom-tour/guide page. Social task idea: "plan your own South India route" post once #89 is live.

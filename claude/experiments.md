@@ -32,3 +32,5 @@
 - 2026-12-07 (evening) PR #81 - /tempo-traveller-trivandrum-airport/ - USP + what-to-send + 2 FAQs. Target: 'tempo traveller in trivandrum' (before 21 impr, pos 23.2, 0 clicks), 'trivandrum tempo traveller' (19 impr, pos 25.3). Enquiries on page before: not measured. Score after 28 Dec.
 
 - 2026-12-08 PR #87: new guide /blog/trivandrum-airport-to-varkala-taxi/ + 2 internal links (Taxi Trivandrum). Target: "trivandrum airport to varkala taxi". Before: page did not exist; no Varkala-from-TVM impressions in 28d; /trivandrum-airport-taxi/ 28 impr/week pos 72, 0 clicks. Score 21 days after merge (from 29 Dec).
+
+- 2026-12-08 (midday) PR #89: new guide /blog/custom-south-india-tour-private-driver/ + 2 internal links + llms.txt (Part B). Target: "custom south india tour", "tailor made south india tour", "private driver south india". Before: page did not exist; none of these queries in the 28d export; /private-driver-kerala/ 3 AI Assistant sessions, 1 WA click (week to 3 Dec). Score 21 days after merge.

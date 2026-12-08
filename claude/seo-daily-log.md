@@ -270,3 +270,9 @@ Done: PR #87 https://github.com/tourwithanand/tourwithanand-com/pull/87 - guide 
 Open questions: Trivandrum taxi one-way fares (Varkala first); Trivandrum airport photos.
 
 Update: Anand said 'Merge 87'; merged (squash, ac7e2d2) 8 Dec. Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ . Experiment score from 29 Dec.
+
+## 2026-12-08 (Tue) - MIDDAY run - Part B (custom tour / guide page, new content)
+Earlier today: morning Taxi Trivandrum (#87 merged); Anand also merged #88 (white theme). 0 SEO PRs waiting at start (#79 ads tag PR open). Data: seo-data export of 7 Dec.
+Done: PR #89 https://github.com/tourwithanand/tourwithanand-com/pull/89 - guide /blog/custom-south-india-tour-private-driver/ + links from /south-india-tours/ and /private-driver-kerala/ + llms.txt (USP, pickup airports, guide terms). Waiting for 'merge 89'.
+Note: whc.unesco.org/en/list/241 fetch not approved in time; linked the statesparties/in page verified on 6 Dec.
+Open question (for a later morning report): are the claims on /private-driver-kerala/ (English-speaking drivers; tolls, parking, driver allowance included) correct for tours outside Kerala? Not repeated on the new guide.

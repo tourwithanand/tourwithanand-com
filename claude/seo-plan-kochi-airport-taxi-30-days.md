@@ -90,3 +90,5 @@ Buying links, fake reviews, keyword stuffing, copied text, thin duplicate pages,
 - [ ] Week 2-3: "How a custom South India tour with a private driver (and optional guide) works" page
 - [ ] Week 3: Italy country page (none yet); UNESCO sites in South India by road
 - [ ] Week 4: improve UK / USA country pages (they get impressions)
+
+- [x] 8 Dec midday: custom South India tour with private driver guide (PR #89, waiting for merge). Next Part B: Italy country page or UNESCO sites by road; then UK / USA page upgrades.
