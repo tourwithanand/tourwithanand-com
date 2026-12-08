@@ -94,3 +94,5 @@ Partner link request (WhatsApp to hotels/homestays you drop guests at):
 1. Reply 'merge 87', then Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ and https://tourwithanand.com/blog/chennai-airport-tamil-nadu-temple-tour-private-car/ (only if not done) and /tempo-traveller-trivandrum-airport/ (merged 7 Dec evening)
 2. Send one-way fares Trivandrum Airport -> Kovalam, Varkala, Kanyakumari (Sedan, Ertiga, Innova)
 3. Ask 3 recent guests for a Tripadvisor review (message sent in report; link in facts.md)
+
+8 Dec (Anand, verbatim "Indexed done"): DONE - Request indexing (read as task 1 of 8 Dec: /blog/trivandrum-airport-to-varkala-taxi/, /blog/chennai-airport-tamil-nadu-temple-tour-private-car/, /tempo-traveller-trivandrum-airport/). Do NOT ask again. Open: Trivandrum one-way fares; review requests; Bing Places; Trivandrum airport photos.
