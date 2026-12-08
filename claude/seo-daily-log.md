@@ -268,3 +268,5 @@ Top pages by clicks: / 5, amrita route 1, is-kerala-safe 1, about-us 1. Impr but
 Experiments: none due (first 17 Dec). Learnings: nothing new.
 Done: PR #87 https://github.com/tourwithanand/tourwithanand-com/pull/87 - guide /blog/trivandrum-airport-to-varkala-taxi/ + links (TVM taxi page, arrival guide) + llms.txt. Waiting for 'merge 87'.
 Open questions: Trivandrum taxi one-way fares (Varkala first); Trivandrum airport photos.
+
+Update: Anand said 'Merge 87'; merged (squash, ac7e2d2) 8 Dec. Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ . Experiment score from 29 Dec.

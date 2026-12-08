@@ -83,7 +83,7 @@ Buying links, fake reviews, keyword stuffing, copied text, thin duplicate pages,
 
 - [x] Sun 6 Dec: /tempo-traveller-kochi-airport/ upgraded (PR #70)
 
-- [x] Tue 8 Dec: Taxi Trivandrum new content - Trivandrum Airport to Varkala guide (PR #87). Next new content: Thu 10 Dec Tempo Kochi.
+- [x] Tue 8 Dec: Taxi Trivandrum new content - Trivandrum Airport to Varkala guide (PR #87, merged 8 Dec). Next new content: Thu 10 Dec Tempo Kochi.
 
 ## Part B items for weeks 2-4 (added 8 Dec)
 - [x] Bangalore airport to Hampi guide (#71)  - [x] Chennai airport to Tamil Nadu temples guide (#80)
