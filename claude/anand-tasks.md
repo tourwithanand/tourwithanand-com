@@ -98,3 +98,5 @@ Partner link request (WhatsApp to hotels/homestays you drop guests at):
 8 Dec (Anand, verbatim "Indexed done"): DONE - Request indexing (read as task 1 of 8 Dec: /blog/trivandrum-airport-to-varkala-taxi/, /blog/chennai-airport-tamil-nadu-temple-tour-private-car/, /tempo-traveller-trivandrum-airport/). Do NOT ask again. Open: Trivandrum one-way fares; review requests; Bing Places; Trivandrum airport photos.
 
 8 Dec midday (Anand, verbatim "Done and indexed"): DONE - Request indexing for https://tourwithanand.com/blog/custom-south-india-tour-private-driver/ (PR #89). Do NOT ask again.
+
+8 Dec evening (Anand, verbatim "Done"): DONE - read as Request indexing for https://tourwithanand.com/blog/kochi-airport-to-sabarimala-pilgrimage-taxi/ (PR #90). Do NOT ask again. Still open: older claims on that guide (15 years, Brahmin family, 4 languages, buses) - not answered.
