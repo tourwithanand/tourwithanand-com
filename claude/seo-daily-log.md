@@ -276,3 +276,5 @@ Earlier today: morning Taxi Trivandrum (#87 merged); Anand also merged #88 (whit
 Done: PR #89 https://github.com/tourwithanand/tourwithanand-com/pull/89 - guide /blog/custom-south-india-tour-private-driver/ + links from /south-india-tours/ and /private-driver-kerala/ + llms.txt (USP, pickup airports, guide terms). Waiting for 'merge 89'.
 Note: whc.unesco.org/en/list/241 fetch not approved in time; linked the statesparties/in page verified on 6 Dec.
 Open question (for a later morning report): are the claims on /private-driver-kerala/ (English-speaking drivers; tolls, parking, driver allowance included) correct for tours outside Kerala? Not repeated on the new guide.
+
+Update: Anand said 'Merge 89'; merged (squash, 1489a8d) 8 Dec. Next: Request indexing for https://tourwithanand.com/blog/custom-south-india-tour-private-driver/ . Experiment score from 29 Dec.
