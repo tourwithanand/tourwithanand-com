@@ -247,3 +247,24 @@ Before: 'tempo traveller in trivandrum' 21 impr pos 23.2, 'trivandrum tempo trav
 Waiting for 'merge 81'.
 
 Update: Anand said 'Merge 81'; merged (squash) 7 Dec evening. Next: Request indexing for https://tourwithanand.com/tempo-traveller-trivandrum-airport/ .
+
+
+## 2026-12-08 (Tue) - MORNING run - new content day (Taxi Trivandrum)
+Data: seo-data export of 7 Dec (28 Nov-4 Dec vs 21-27 Nov). 0 SEO PRs waiting at start (#79 ads tag PR open).
+
+| Segment | Impr (this/last) | Clicks (queries) | Best position |
+|---|---|---|---|
+| Taxi Kochi | 140 / 75 | 0 / 0 | amrita distance 5.8 |
+| Tempo Kochi | 4 / 0 | 0 / 0 | - |
+| Taxi Trivandrum | 29 / 29 | 0 / 0 | airport taxi trivandrum 53.5 |
+| Tempo Trivandrum | 14 / 20 | 0 / 0 | 12 seater 10 |
+| Foreign tour pages | 73 / 47 | 0 / 1 | kerala-tours-from-uk 15.1; top target country UK 17 impr/28d, US 16 |
+
+Organic Search enquiries: 9 vs 21 (WA 7 vs 17, call 2 vs 1, form_start 0 vs 3); organic sessions 20. Small numbers - watch next week, no cause known.
+All events: whatsapp_click 85 vs 97; call 12 vs 17; form_start 25 vs 37. AI Assistant: 1 WA click, 3 sessions on /private-driver-kerala/.
+Top queries (impr): erumeli spot booking time 67 (8.3), cochin airport taxi 18 (76), honeymoon kochi 16 (49), kochi airport to munnar taxi fare 10 (42).
+Top pages by clicks: / 5, amrita route 1, is-kerala-safe 1, about-us 1. Impr but 0 clicks: sabarimala booking guide 120 (8.0), /taxi/kochi-airport/ 88, trivandrum arrival guide 69, tempo TVM 29, uber guide 27 (8.1).
+8-20: erumeli spot booking, amrita distance, trivandrum tempo traveller, is ola available.
+Experiments: none due (first 17 Dec). Learnings: nothing new.
+Done: PR #87 https://github.com/tourwithanand/tourwithanand-com/pull/87 - guide /blog/trivandrum-airport-to-varkala-taxi/ + links (TVM taxi page, arrival guide) + llms.txt. Waiting for 'merge 87'.
+Open questions: Trivandrum taxi one-way fares (Varkala first); Trivandrum airport photos.

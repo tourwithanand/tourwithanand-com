@@ -43,3 +43,6 @@ hampi.in: ~340 km, 6-6.5 h; Rough Guides: ~350 km, 7-8 h; Savaari: ~350 km, <6 h
 ## 7 Dec - weekly check
 "kochi airport taxi": Uber COK, Sixt, atobtransfer, welcomepickups, kiwitaxi, MakeMyTrip, hurryupcabs, cabbazar, sites.google.com Innova Rs 1800 page. "trivandrum airport taxi": Uber TRV, Sixt, Adani airport taxi page, mytransfers, MakeMyTrip, quickride. Idea: price "from" in title (competitor sites.google page uses "Innova @ Rs 1800") - only with fares from _data.
 Part B "tamil nadu temple tour from chennai private driver": AAA tripcanvas, Marriott activities, onthegotours (Tamil Nadu Temple Explorer 8 days), toursbylocals, daytrip.com. All marketplaces/agents with fixed itineraries. Angle for us: custom tour, direct provider, driver + optional guide. Need UNESCO check (Great Living Chola Temples, Mahabalipuram) on whc.unesco.org before the Chennai guide.
+
+## 8 Dec - facts for Trivandrum airport -> Varkala guide
+Keralatourism: Varkala beach = Papanasam; cliffs declared national geological monument by GSI; cliff-top footpath with hotels; temple faces the beach; Sivagiri Mutt ~3 km from town, pilgrimage 30 Dec-1 Jan. Wikivoyage: main season 1 Dec-31 Mar, monsoon Jun-mid Sep, non-Hindus not in inner sanctum. Distance: mytransfers 43.6 km/1h09, wikivoyage 50 km/1h15 (site uses 45 km/1h15).
