@@ -38,9 +38,9 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
 {%- unless mv_assets_done %}{% assign mv_assets_done = true %}
 <style>
 .mv-section, .mv-section * { box-sizing: border-box; }
-.mv-section { width: 100%; padding: 80px 20px; background: radial-gradient(700px 400px at 25% 50%, rgba(255,204,0,.10), rgba(255,204,0,0) 65%), #0a0b0e; }
+.mv-section { width: 100%; padding: 80px 20px; background: radial-gradient(700px 400px at 25% 50%, rgba(255,204,0,.10), rgba(255,204,0,0) 65%), #ffffff; }
 .mv-card { max-width: 1050px; margin: 0 auto; display: grid; grid-template-columns: 320px 1fr; gap: 56px; align-items: center; }
-.mv-media { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,204,0,.35); box-shadow: 0 24px 50px rgba(0,0,0,.55); background: #000; }
+.mv-media { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,204,0,.35); box-shadow: 0 24px 50px rgba(0,0,0,0.121); background: #000; }
 .mv-video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 55%; }
 .mv-landscape .mv-card { grid-template-columns: 1.15fr 1fr; gap: 48px; }
 .mv-landscape .mv-video, .mv-landscape .mv-poster { aspect-ratio: 16 / 9; object-position: center; }
@@ -48,17 +48,17 @@ Params: heading (H2 text), extra_class (e.g. "desktop-only"), src (tracking labe
 .mv-sound-btn.is-on { border-color: rgba(255,255,255,.35); }
 .mv-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; z-index: 2; }
 .mv-section[data-tap] .mv-video { background: #000; }
-.mv-play-btn { top: 50%; right: auto; left: 50%; transform: translate(-50%, -50%); padding: 14px 22px 14px 18px; font-size: 15px; background: rgba(10,11,14,.78); }
+.mv-play-btn { top: 50%; right: auto; left: 50%; transform: translate(-50%, -50%); padding: 14px 22px 14px 18px; font-size: 15px; background: rgba(255,255,255,0.78); }
 .mv-play-btn.is-on, .mv-play-btn.was-played { top: 12px; right: 12px; left: auto; transform: none; padding: 8px 14px 8px 11px; font-size: 13px; }
 .mv-sound-btn .mv-ico { font-size: 15px; }
 .mv-sound-btn.pulse { animation: mvPulse 2s ease-in-out 3; }
-@keyframes mvPulse { 0%,100% { box-shadow: 0 6px 16px rgba(0,0,0,.45), 0 0 0 0 rgba(255,204,0,.55); } 50% { box-shadow: 0 6px 16px rgba(0,0,0,.45), 0 0 0 9px rgba(255,204,0,0); } }
-.mv-eyebrow { display: inline-block; color: #ffcc00; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; margin-bottom: 10px; font-family: 'Inter', sans-serif; }
-.mv-text h2 { font-family: 'Playfair Display', Georgia, serif; color: #fff; font-size: 38px; line-height: 1.2; margin: 0 0 16px; }
-.mv-text p { color: #b4b8bf; font-size: 17px; line-height: 1.8; margin: 0 0 18px; }
+@keyframes mvPulse { 0%,100% { box-shadow: 0 6px 16px rgba(0,0,0,0.099), 0 0 0 0 rgba(255,204,0,.55); } 50% { box-shadow: 0 6px 16px rgba(0,0,0,0.099), 0 0 0 9px rgba(255,204,0,0); } }
+.mv-eyebrow { display: inline-block; color: #7a5800; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; margin-bottom: 10px; font-family: 'Inter', sans-serif; }
+.mv-text h2 { font-family: 'Playfair Display', Georgia, serif; color: #1b1e24; font-size: 38px; line-height: 1.2; margin: 0 0 16px; }
+.mv-text p { color: #1b1e24; font-size: 17px; line-height: 1.8; margin: 0 0 18px; }
 .mv-ticks { list-style: none; padding: 0; margin: 0 0 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; }
-.mv-ticks li { position: relative; padding-left: 24px; color: #dcdfe4; font-size: 15px; line-height: 1.5; }
-.mv-ticks li::before { content: '✓'; position: absolute; left: 0; color: #ffcc00; font-weight: 700; }
+.mv-ticks li { position: relative; padding-left: 24px; color: #1b1e24; font-size: 15px; line-height: 1.5; }
+.mv-ticks li::before { content: '✓'; position: absolute; left: 0; color: #7a5800; font-weight: 700; }
 .mv-btn { display: inline-block; padding: 15px 28px; border-radius: 6px; background: linear-gradient(135deg, #ffcc00, #d4a500); color: #000; font-weight: 700; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; transition: transform .25s, box-shadow .25s; }
 .mv-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(255,204,0,.3); }
 @media (max-width: 900px) {

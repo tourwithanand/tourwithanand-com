@@ -125,11 +125,11 @@ layout: default
   :root {
     --tp-gold: #ffcc00;
     --tp-gold-hover: #e6b800;
-    --tp-bg-dark: #0a0b0e;
-    --tp-bg-surface: #15181e;
-    --tp-bg-elevated: #1a1d24;
-    --tp-text-light: #e0e4eb;
-    --tp-text-muted: #a0a4ab;
+    --tp-bg-dark: #ffffff;
+    --tp-bg-surface: #fbf9f4;
+    --tp-bg-elevated: #fbf9f4;
+    --tp-text-light: #1b1e24;
+    --tp-text-muted: #4a505a;
     --tp-border: rgba(255, 204, 0, 0.15);
     --tp-radius: 12px;
   }
@@ -210,7 +210,7 @@ layout: default
 
   .tp-desc {
     font-size: clamp(16px, 2vw, 18px);
-    color: var(--tp-text-muted);
+    color: #c4c8cf;
     line-height: 1.7;
     margin-bottom: 40px;
   }
@@ -255,6 +255,7 @@ layout: default
     border: 1px solid var(--tp-gold);
   }
 
+  .tp-btn-outline:not([data-loc="hero"]) { color: #7a5800; border-color: #7a5800; }
   .tp-btn-outline:hover {
     background: rgba(255, 204, 0, 0.1);
   }
@@ -275,7 +276,7 @@ layout: default
     padding: 30px;
     border-radius: var(--tp-radius);
     border: 1px solid var(--tp-border);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.132);
     backdrop-filter: blur(10px);
   }
 
@@ -301,14 +302,14 @@ layout: default
   .tp-stat-value {
     font-family: 'Playfair Display', serif;
     font-size: 22px;
-    color: #fff;
+    color: #1b1e24;
     font-weight: 600;
   }
 
   /* Main Layout */
   .tp-section {
     padding: 80px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(0,0,0,0.085);
   }
 
   .tp-layout-grid {
@@ -328,7 +329,7 @@ layout: default
   .tp-content-block h2 {
     font-family: 'Playfair Display', serif;
     font-size: 32px;
-    color: #fff;
+    color: #1b1e24;
     margin-top: 0;
     margin-bottom: 20px;
     padding-bottom: 15px;
@@ -338,7 +339,7 @@ layout: default
   .tp-content-block h3 {
     font-family: 'Playfair Display', serif;
     font-size: 24px;
-    color: var(--tp-gold);
+    color: #7a5800;
     margin-bottom: 15px;
     margin-top: 30px;
   }
@@ -390,7 +391,7 @@ layout: default
 
   .tp-sidebar-list strong {
     display: block;
-    color: #fff;
+    color: #1b1e24;
     font-size: 16px;
     margin-bottom: 5px;
   }
@@ -439,7 +440,7 @@ layout: default
   .tp-car-card h4 {
     font-family: 'Playfair Display', serif;
     font-size: 22px;
-    color: var(--tp-gold);
+    color: #7a5800;
     margin: 0 0 5px 0;
   }
 
@@ -463,7 +464,7 @@ layout: default
     font-size: 14px;
     color: var(--tp-text-light);
     padding: 8px 0;
-    border-top: 1px solid rgba(255,255,255,0.05);
+    border-top: 1px solid rgba(0,0,0,0.085);
   }
 
   /* Trust Grid */
@@ -476,7 +477,7 @@ layout: default
 
   .tp-trust-item h4 {
     font-family: 'Inter', sans-serif;
-    color: #fff;
+    color: #1b1e24;
     font-size: 18px;
     margin: 15px 0 10px 0;
   }
@@ -500,7 +501,7 @@ layout: default
   /* FAQ */
   .tp-faq-item {
     background: var(--tp-bg-surface);
-    border: 1px solid rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,0,0,0.085);
     border-radius: 8px;
     margin-bottom: 15px;
     overflow: hidden;
@@ -510,7 +511,7 @@ layout: default
     padding: 20px;
     font-size: 16px;
     font-weight: 600;
-    color: #fff;
+    color: #1b1e24;
     cursor: pointer;
     list-style: none;
     display: flex;
@@ -522,7 +523,7 @@ layout: default
   
   .tp-faq-item summary::after {
     content: '+';
-    color: var(--tp-gold);
+    color: #7a5800;
     font-size: 24px;
     font-weight: 300;
   }
@@ -535,7 +536,7 @@ layout: default
     color: var(--tp-text-muted);
     font-size: 15px;
     line-height: 1.7;
-    border-top: 1px solid rgba(255,255,255,0.05);
+    border-top: 1px solid rgba(0,0,0,0.085);
     padding-top: 15px;
   }
 
@@ -594,11 +595,11 @@ layout: default
 .tp-hero-content .fs { margin: 18px 0 20px; }
 .tp-fares { padding-top: 30px !important; }
 .tp-extra { padding-top: 0 !important; }
-.tp-extra-list { margin: 0 0 20px; padding-left: 20px; color: var(--tp-text-muted, #a0a4ab); font-size: 16px; line-height: 1.8; }
-.tp-extra a:not(.tp-btn) { color: #ffcc00; }
-.tp-fares-h { font-family: 'Playfair Display', serif; font-size: 32px; color: #fff; margin: 0 0 6px; }
-.tp-fares-more { color: var(--tp-text-muted, #a0a4ab); font-size: 15px; margin: 18px 0 0; }
-.tp-fares-more a { color: #ffcc00; }
+.tp-extra-list { margin: 0 0 20px; padding-left: 20px; color: var(--tp-text-muted, #4a505a); font-size: 16px; line-height: 1.8; }
+.tp-extra a:not(.tp-btn) { color: #7a5800; }
+.tp-fares-h { font-family: 'Playfair Display', serif; font-size: 32px; color: #1b1e24; margin: 0 0 6px; }
+.tp-fares-more { color: var(--tp-text-muted, #4a505a); font-size: 15px; margin: 18px 0 0; }
+.tp-fares-more a { color: #7a5800; }
 @media (max-width: 768px) { .tp-fares-h { font-size: 26px; } }
 </style>
 
@@ -718,7 +719,7 @@ layout: default
       <article>
         <div class="tp-content-block">
           <h2>Route Overview & Road Conditions</h2>
-          <p>Traveling from <strong>{{ page.from_location }}</strong> to <strong>{{ page.to_location }}</strong> is one of the most requested routes for our guests exploring Kerala. Covering a total driving distance of approximately <strong style="color:var(--tp-gold);">{{ page.distance_km }} kilometers</strong>, the journey typically takes around <strong style="color:var(--tp-gold);">{{ page.travel_time }}</strong> depending on traffic and weather conditions.</p>
+          <p>Traveling from <strong>{{ page.from_location }}</strong> to <strong>{{ page.to_location }}</strong> is one of the most requested routes for our guests exploring Kerala. Covering a total driving distance of approximately <strong style="color:#7a5800;">{{ page.distance_km }} kilometers</strong>, the journey typically takes around <strong style="color:#7a5800;">{{ page.travel_time }}</strong> depending on traffic and weather conditions.</p>
           <p>When planning this trip, understanding the topography is essential. The route primarily consists of <strong>{{ page.route_terrain }}</strong>. Our verified, experienced chauffeurs are deeply familiar with these specific road conditions, ensuring that your ride is not only swift but incredibly safe and comfortable.</p>
           <p>For the optimal travel experience, we highly recommend departing around <strong>{{ page.best_time_to_start }}</strong>. Traveling during this window helps bypass peak city congestion and offers the most pleasant scenic views along the way.</p>
         </div>
@@ -786,7 +787,7 @@ layout: default
   <section class="tp-section">
     <div class="tp-container-inner">
       <div style="text-align: center; max-width: 700px; margin: 0 auto;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 36px; color: #fff; margin-top: 0; margin-bottom: 15px;">Our Premium Fleet</h2>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 36px; color: #1b1e24; margin-top: 0; margin-bottom: 15px;">Our Premium Fleet</h2>
         <p style="color: var(--tp-text-muted); font-size: 16px;">Select the perfect vehicle for your {{ page.from_location }} to {{ page.to_location }} journey. From executive sedans for solo travelers to luxury VIP coaches for large families.</p>
       </div>
 
@@ -842,7 +843,7 @@ layout: default
   <section class="tp-section" style="background: linear-gradient(to bottom, var(--tp-bg-dark), var(--tp-bg-surface)); border-top: 1px solid var(--tp-border);">
     <div class="tp-container-inner">
       <div style="text-align: center; max-width: 800px; margin: 0 auto;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 32px; color: #fff; margin-top: 0; margin-bottom: 15px;">The Tour With Anand Difference</h2>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 32px; color: #1b1e24; margin-top: 0; margin-bottom: 15px;">The Tour With Anand Difference</h2>
         <p style="color: var(--tp-text-muted); font-size: 16px;">With over 15 years of excellence in Kerala tourism and transport, we do not just provide rides; we deliver peace of mind. We are the preferred transport partner for international travelers.</p>
       </div>
       
@@ -876,13 +877,13 @@ layout: default
     <div class="tp-container-inner">
       
       <div class="tp-return-box">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 32px; color: #fff; margin-top: 0; margin-bottom: 15px;">Need a Return Transfer?</h2>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 32px; color: #1b1e24; margin-top: 0; margin-bottom: 15px;">Need a Return Transfer?</h2>
         <p style="font-size: 16px; color: var(--tp-text-light); margin-bottom: 30px; max-width: 600px; margin-inline: auto;">Complete your itinerary by booking your reverse journey in advance. Secure a premium cab from <strong>{{ page.to_location }} back to {{ page.from_location }}</strong>.</p>
         <a href="{{ tp_ret_wa }}" class="tp-btn tp-btn-primary" target="_blank" rel="noopener" data-loc="return_journey" data-route="{{ page.to_location }} return">Book Return Journey</a>
       </div>
 
       <div style="text-align: center; margin-top: 60px;">
-        <h3 style="font-family: 'Playfair Display', serif; font-size: 24px; color: #fff; margin-top: 0; margin-bottom: 10px;">Extend Your Kerala Experience</h3>
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 24px; color: #1b1e24; margin-top: 0; margin-bottom: 10px;">Extend Your Kerala Experience</h3>
         <p style="color: var(--tp-text-muted); margin-bottom: 20px;">Many travelers booking this route also explore our highly-rated onward destinations.</p>
         <a href="{{ page.internal_link_url }}" class="tp-btn tp-btn-outline">Explore: {{ page.internal_link_text }}</a>
       </div>
@@ -893,7 +894,7 @@ layout: default
   <!-- FAQ Section -->
   <section class="tp-section" style="padding-bottom: 120px; border-bottom: none;">
     <div class="tp-container-inner">
-      <h2 style="font-family: 'Playfair Display', serif; font-size: 36px; color: #fff; text-align: center; margin-top: 0; margin-bottom: 40px;">Frequently Asked Questions</h2>
+      <h2 style="font-family: 'Playfair Display', serif; font-size: 36px; color: #1b1e24; text-align: center; margin-top: 0; margin-bottom: 40px;">Frequently Asked Questions</h2>
       
       <div style="max-width: 800px; margin: 0 auto;">
         {%- for f in tp_x.faqs %}

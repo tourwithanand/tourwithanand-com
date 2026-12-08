@@ -73,7 +73,7 @@ keywords: "is kerala safe for tourists, kerala safety tips, is kerala safe for s
 max-width: 800px;
 margin: 120px auto 80px;
 padding: 0 30px;
-background: #0a0b0e;
+background: #ffffff;
 }
 .blog-header {
 text-align: center;
@@ -81,12 +81,12 @@ margin-bottom: 50px;
 }
 .blog-title {
 font-size: 48px;
-color: #ffcc00;
+color: #7a5800;
 line-height: 1.2;
 margin-bottom: 20px;
 }
 .blog-meta {
-color: #888;
+color: #4a505a;
 font-size: 14px;
 text-transform: uppercase;
 letter-spacing: 2px;
@@ -97,27 +97,27 @@ height: auto;
 border-radius: 12px;
 margin-bottom: 40px;
 border: 1px solid rgba(255, 204, 0, 0.2);
-box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+box-shadow: 0 15px 30px rgba(0,0,0,0.132);
 }
 .blog-content {
 text-align: left;
 }
 .blog-content h2 {
 font-size: 28px;
-color: #fff;
+color: #1b1e24;
 margin: 50px 0 20px;
-border-bottom: 1px solid rgba(255,255,255,0.1);
+border-bottom: 1px solid rgba(0,0,0,0.17);
 padding-bottom: 10px;
 }
 .blog-content h3 {
 font-size: 22px;
-color: #e0e0e0;
+color: #1b1e24;
 margin: 30px 0 15px;
 }
 .blog-content p {
 font-size: 17px;
 line-height: 1.9;
-color: #a0a4ab;
+color: #4a505a;
 margin-bottom: 25px;
 }
 .blog-content ul {
@@ -127,24 +127,24 @@ padding-left: 20px;
 .blog-content li {
 font-size: 17px;
 line-height: 1.9;
-color: #a0a4ab;
+color: #4a505a;
 margin-bottom: 10px;
 }
 .blog-content strong {
-color: #ffcc00;
+color: #7a5800;
 }
 .blog-quote {
 border-left: 4px solid #ffcc00;
 padding: 20px 30px;
-background: #15181e;
+background: #fbf9f4;
 font-style: italic;
 font-size: 19px;
-color: #dcdcdc;
+color: #1b1e24;
 margin: 40px 0;
 border-radius: 0 8px 8px 0;
 }
 .blog-cta-box {
-background: #15181e;
+background: #fbf9f4;
 border: 1px solid rgba(255, 204, 0, 0.3);
 border-radius: 12px;
 padding: 40px;
@@ -152,7 +152,7 @@ text-align: center;
 margin-top: 60px;
 }
 .blog-cta-box h3 {
-color: #ffcc00;
+color: #7a5800;
 margin-top: 0;
 }
 .blog-cta-buttons {

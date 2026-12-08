@@ -54,44 +54,44 @@ chat_card_text: "Landing at Bangalore and heading to Hampi? Send me your dates a
 </script>
 
 <style>
-.blog-article { max-width: 800px; margin: 120px auto 80px; padding: 0 30px; background: #0a0b0e; box-sizing: border-box; }
+.blog-article { max-width: 800px; margin: 120px auto 80px; padding: 0 30px; background: #ffffff; box-sizing: border-box; }
 .blog-header { text-align: center; margin-bottom: 40px; }
-.blog-title { font-size: 46px; color: #ffcc00; line-height: 1.2; margin-bottom: 18px; }
-.blog-meta { color: #888; font-size: 14px; text-transform: uppercase; letter-spacing: 2px; }
-.blog-intro { color: #c4c8cf; font-size: 19px; line-height: 1.8; margin: 0 0 30px; }
-.blog-hero-image { width: 100%; height: auto; border-radius: 12px; margin-bottom: 40px; border: 1px solid rgba(255, 204, 0, 0.2); box-shadow: 0 15px 30px rgba(0,0,0,0.6); display: block; }
+.blog-title { font-size: 46px; color: #7a5800; line-height: 1.2; margin-bottom: 18px; }
+.blog-meta { color: #4a505a; font-size: 14px; text-transform: uppercase; letter-spacing: 2px; }
+.blog-intro { color: #1b1e24; font-size: 19px; line-height: 1.8; margin: 0 0 30px; }
+.blog-hero-image { width: 100%; height: auto; border-radius: 12px; margin-bottom: 40px; border: 1px solid rgba(255, 204, 0, 0.2); box-shadow: 0 15px 30px rgba(0,0,0,0.132); display: block; }
 .blog-content { text-align: left; }
-.blog-content h2 { font-size: 28px; color: #fff; margin: 50px 0 20px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
-.blog-content h3 { font-size: 21px; color: #e0e0e0; margin: 30px 0 12px; }
-.blog-content p { font-size: 17px; line-height: 1.9; color: #a0a4ab; margin-bottom: 22px; }
+.blog-content h2 { font-size: 28px; color: #1b1e24; margin: 50px 0 20px; border-bottom: 1px solid rgba(0,0,0,0.17); padding-bottom: 10px; }
+.blog-content h3 { font-size: 21px; color: #1b1e24; margin: 30px 0 12px; }
+.blog-content p { font-size: 17px; line-height: 1.9; color: #4a505a; margin-bottom: 22px; }
 .blog-content ul, .blog-content ol { margin-bottom: 28px; padding-left: 22px; }
-.blog-content li { font-size: 17px; line-height: 1.85; color: #a0a4ab; margin-bottom: 10px; }
-.blog-content strong { color: #ffcc00; }
-.blog-content a { color: #ffcc00; text-decoration: underline; text-underline-offset: 3px; }
+.blog-content li { font-size: 17px; line-height: 1.85; color: #4a505a; margin-bottom: 10px; }
+.blog-content strong { color: #7a5800; }
+.blog-content a { color: #7a5800; text-decoration: underline; text-underline-offset: 3px; }
 .blog-content a.luxury-btn, .blog-cta-box a.luxury-btn { color: #0a0b0e; text-decoration: none; display: inline-block; }
-.blog-toc { background: #15181e; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 22px 26px; margin: 0 0 40px; }
-.blog-toc p { color: #fff; font-weight: 600; margin: 0 0 10px; font-size: 16px; }
+.blog-toc { background: #fbf9f4; border: 1px solid rgba(0,0,0,0.136); border-radius: 12px; padding: 22px 26px; margin: 0 0 40px; }
+.blog-toc p { color: #1b1e24; font-weight: 600; margin: 0 0 10px; font-size: 16px; }
 .blog-toc ol { margin: 0; padding-left: 20px; }
-.blog-toc li { font-size: 15.5px; margin-bottom: 6px; color: #a0a4ab; }
-.blog-toc a { color: #ffcc00; text-decoration: none; }
+.blog-toc li { font-size: 15.5px; margin-bottom: 6px; color: #4a505a; }
+.blog-toc a { color: #7a5800; text-decoration: none; }
 .blog-toc a:hover { text-decoration: underline; }
-.blog-table-wrap { overflow-x: auto; margin: 0 0 30px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.08); }
+.blog-table-wrap { overflow-x: auto; margin: 0 0 30px; border-radius: 10px; border: 1px solid rgba(0,0,0,0.136); }
 .blog-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-.blog-table th { background: #15181e; color: #ffcc00; text-align: left; padding: 12px 14px; }
-.blog-table td { color: #c4c8cf; padding: 12px 14px; border-top: 1px solid rgba(255,255,255,0.06); vertical-align: top; }
-.blog-table td:first-child { color: #fff; font-weight: 600; }
-.blog-quote { border-left: 4px solid #ffcc00; padding: 20px 28px; background: #15181e; font-style: italic; font-size: 18px; color: #dcdcdc; margin: 36px 0; border-radius: 0 8px 8px 0; }
+.blog-table th { background: #fbf9f4; color: #7a5800; text-align: left; padding: 12px 14px; }
+.blog-table td { color: #1b1e24; padding: 12px 14px; border-top: 1px solid rgba(0,0,0,0.102); vertical-align: top; }
+.blog-table td:first-child { color: #1b1e24; font-weight: 600; }
+.blog-quote { border-left: 4px solid #ffcc00; padding: 20px 28px; background: #fbf9f4; font-style: italic; font-size: 18px; color: #1b1e24; margin: 36px 0; border-radius: 0 8px 8px 0; }
 .blog-checklist { list-style: none; padding-left: 0 !important; }
 .blog-checklist li { padding-left: 30px; position: relative; }
-.blog-checklist li::before { content: '✓'; position: absolute; left: 4px; color: #ffcc00; font-weight: 700; }
-.blog-inline-cta { background: linear-gradient(135deg, #1d1a10, #15181e 70%); border: 1px solid rgba(255,204,0,0.45); border-radius: 12px; padding: 22px 26px; margin: 34px 0; }
-.blog-inline-cta p { margin: 0 0 14px; color: #e3e6ea; }
-.blog-faq details { background: #15181e; border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 0 18px; margin-bottom: 10px; }
-.blog-faq summary { cursor: pointer; color: #fff; font-size: 17px; padding: 16px 0; font-weight: 600; }
+.blog-checklist li::before { content: '✓'; position: absolute; left: 4px; color: #7a5800; font-weight: 700; }
+.blog-inline-cta { background: linear-gradient(135deg, #fbf9f4, #fbf9f4 70%); border: 1px solid rgba(255,204,0,0.45); border-radius: 12px; padding: 22px 26px; margin: 34px 0; }
+.blog-inline-cta p { margin: 0 0 14px; color: #1b1e24; }
+.blog-faq details { background: #fbf9f4; border: 1px solid rgba(0,0,0,0.102); border-radius: 10px; padding: 0 18px; margin-bottom: 10px; }
+.blog-faq summary { cursor: pointer; color: #1b1e24; font-size: 17px; padding: 16px 0; font-weight: 600; }
 .blog-faq details p { margin: 0 0 16px; }
-.blog-cta-box { background: #15181e; border: 1px solid rgba(255, 204, 0, 0.3); border-radius: 12px; padding: 40px; text-align: center; margin-top: 60px; }
-.blog-cta-box h3 { color: #ffcc00; margin-top: 0; }
-.blog-cta-box p { color: #a0a4ab; }
+.blog-cta-box { background: #fbf9f4; border: 1px solid rgba(255, 204, 0, 0.3); border-radius: 12px; padding: 40px; text-align: center; margin-top: 60px; }
+.blog-cta-box h3 { color: #7a5800; margin-top: 0; }
+.blog-cta-box p { color: #4a505a; }
 .blog-cta-buttons { display: flex; justify-content: center; gap: 16px; margin-top: 22px; flex-wrap: wrap; }
 @media (max-width: 768px) {
   .blog-article { margin-top: 100px; padding: 0 20px; }
@@ -193,7 +193,7 @@ chat_card_text: "Landing at Bangalore and heading to Hampi? Send me your dates a
 <details><summary>Is the price fixed per package?</summary><p>No. We plan each trip with you, so the number of days and stops depend on your plan. Send the details on WhatsApp and we quote the car fare for your route. We are direct providers, with no middleman, no commission and no hidden charges.</p></details>
 </div>
 
-<p style="font-size:14px;color:#888;">Sources: <a href="https://hampi.in/bangalore-to-hampi-by-road" rel="noopener">hampi.in</a>, <a href="https://www.roughguides.com/india/getting-around/bangalore-to-hampi/" rel="noopener">Rough Guides</a>, <a href="https://www.savaari.com/blog/bangalore/bangalore-to-hampi/" rel="noopener">Savaari</a>.</p>
+<p style="font-size:14px;color:#4a505a;">Sources: <a href="https://hampi.in/bangalore-to-hampi-by-road" rel="noopener">hampi.in</a>, <a href="https://www.roughguides.com/india/getting-around/bangalore-to-hampi/" rel="noopener">Rough Guides</a>, <a href="https://www.savaari.com/blog/bangalore/bangalore-to-hampi/" rel="noopener">Savaari</a>.</p>
 
 </div>
 
