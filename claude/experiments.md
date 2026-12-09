@@ -42,3 +42,5 @@
 - 9 Dec: PR #92 new page /kerala-tours-from-italy/. Target: "kerala tours from italy", "south india tour from italy". Before: page did not exist (0 impr), enquiries 0. Score from 30 Dec.
 
 - 2026-12-09 (evening) PR #94 /taxi/kochi-airport-to-alleppey/: title/description + route_extras (quick answer, sections, 6 FAQs, links). Target: "kochi airport to alleppey taxi", "cochin airport to alleppey distance". Before (GSC 28d): no impressions for Alleppey queries; page enquiries not in top list. Score 21 days after merge.
+
+- 2026-12-09 PRs #95/#96: Sabarimala hub + 6 guides + 3 pickup pages. Targets: 'ernakulam to pamba taxi', 'kochi to nilakkal taxi', 'aluva to pamba taxi', 'irumudi kettu near cochin airport', 'sabarimala dolly charges', 'sabarimala aravana india post', 'transport from cochin airport to sabarimala'. Before: none of these pages existed; existing Sabarimala pages 7d: guide how-to-book 146 impr pos 8.1, 0 clicks. Score 21 days after merge; season ends mid-Jan so also check 5 Jan.
