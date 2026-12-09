@@ -95,3 +95,4 @@ Buying links, fake reviews, keyword stuffing, copied text, thin duplicate pages,
 - [x] 8 Dec midday: custom South India tour with private driver guide (PR #89, waiting for merge). Next Part B: Italy country page or UNESCO sites by road; then UK / USA page upgrades.
 
 - [x] 9 Dec: Tempo rentals page rent section + 12 seater / size help + FAQs (PR #91). Thu 10 Dec new content: not Tempo Kochi again - use Tempo Trivandrum or Part B.
+- [x] 9 Dec evening: Alleppey route page upgrade (PR #94)

@@ -322,3 +322,8 @@ Update: Anand confirmed indexing requested for /kerala-tours-from-italy/ (9 Dec)
 Extra (9 Dec, live chat): PR #93 Tripadvisor review on /about-us/ (approved by Anand). Anand said 'merge 93'; merged (squash). Next: Request indexing for https://tourwithanand.com/about-us/ . Foreign-lead backlog: UNESCO sites by road, Munnar page, Kerala from Bangalore, solo/women safety, how a private driver tour works, UK/USA upgrades, Tamil Nadu temple routes. Open: raise runs to 5/day? exact registered name spelling.
 
 Update: Anand confirmed indexing requested for /about-us/ (9 Dec). Do not repeat.
+
+## 2026-12-09 (Wed) - EVENING run - Taxi Kochi (Alleppey route page, improve)
+Earlier today: morning Tempo Kochi (#91), midday Part B Italy (#92), #93 about-us; all merged. 0 SEO PRs waiting at start (#79 ads tag open).
+Done: PR #94 https://github.com/tourwithanand/tourwithanand-com/pull/94 - /taxi/kochi-airport-to-alleppey/: title (85 km, 2.5 hours), description with USP, quick answer, 4 sections, 6 FAQs, 7 links via route_extras.yml. Waiting for 'merge 94'; then Request indexing for https://tourwithanand.com/taxi/kochi-airport-to-alleppey/ .
+Note: no fares written in text (fare table from _data). No Jekyll build; YAML parsed.
