@@ -307,3 +307,5 @@ Done: PR #91 https://github.com/tourwithanand/tourwithanand-com/pull/91 - /tempo
 Check: python-liquid render (rubygems blocked, no Jekyll build); JSON-LD parsed; 390px screenshot.
 Open questions: are "years of accident-free experience" and "valid interstate permits" (older text on rentals page) correct?
 Midday today: Part B (Italy page or UNESCO sites by road). Evening: Alleppey taxi route page (planned improve) or Trivandrum taxi.
+
+Update: Anand said 'Merge 91'; merged (squash, 229c96f) 9 Dec, Pages deployment succeeded. Next: Request indexing for https://tourwithanand.com/tempo-traveller-rentals-kochi-kerala/ . Experiment score from 30 Dec.
