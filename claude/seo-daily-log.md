@@ -341,3 +341,5 @@ Update: Anand said "Merge 95"; merged (squash, dbd3b27) 9 Dec. Next: Request ind
 Update: Anand said "Merge 97"; merged (squash) 9 Dec: guides now link to the 3 pickup pages. No new indexing needed.
 
 Update: Anand confirmed indexing requested for the Alleppey page and the 7 Sabarimala guides (9 Dec). Do not repeat.
+
+Update: Anand said "Merge 98"; merged 9 Dec: Cowboy Dorms wording fixed site-wide ("other business"). No indexing needed.
