@@ -134,6 +134,9 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <h2 id="more">More Sabarimala Guides</h2>
 <ul>
 <li><a href="/blog/sabarimala-pilgrim-guide-kochi-airport/">Sabarimala pilgrim guide from Kochi Airport (start here)</a></li>
+<li><a href="/sabarimala-taxi-ernakulam-to-pamba/">Sabarimala taxi from Ernakulam and Kochi city</a></li>
+<li><a href="/sabarimala-taxi-aluva-to-pamba/">Sabarimala taxi from Aluva railway station</a></li>
+<li><a href="/sabarimala-taxi-kochi-to-nilakkal/">Kochi to Nilakkal taxi and Tempo Traveller</a></li>
 <li><a href="/blog/how-to-book-sabarimala-direct/">How to book Sabarimala darshan direct: Virtual Queue and spot booking</a></li>
 <li><a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">Nilakkal to Pamba: where your taxi or Tempo Traveller drops and picks up</a></li>
 <li><a href="/blog/sabarimala-late-night-arrival-kochi-airport/">Late-night or early-morning arrival at Kochi Airport for Sabarimala</a></li>
