@@ -33,3 +33,12 @@
 - Facts used (site page + task facts): 12/17/26 seater + Force Urbania, 24-hour pickup, direct provider, no middleman, no hidden charges. No fares.
 - Search Console 7d: Kochi tempo queries low ("tempo traveller in kochi" 4 impr, pos ~70).
 - Status: DRAFT sent to Anand, not published.
+
+## 2026-12-09 (Wed) - Taxi from Trivandrum airport (Kovalam / Varkala)
+- Topic: Trivandrum airport taxi to the beaches (Kovalam, Varkala, Poovar), 24-hour advance booking.
+- Link: https://tourwithanand.com/trivandrum-airport-taxi/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-waterfall-road.webp (real Ertiga photo, no people, 600x800). 4:5 JPEG crop at social/2026-12-09-ertiga-road-4x5.jpg on seo-memory. Caption does not claim the photo was taken at Trivandrum.
+- Not used: images/trivandrum-airport-taxi-welcome*.webp (AI cartoon, not a real photo).
+- Facts used: Kovalam about 15 km / 30 min, Varkala about 45 km / 1 hr 15 min, Poovar about 30 km / 1 hr (site page), Trivandrum 24 hours with advance booking, direct provider / no middleman / no hidden charges. No fares: airport_fares.yml and sabarimala_fares.yml have no Trivandrum routes (the site page shows day rates, not used).
+- Connectors: facebook_organic, instagram, searchconsole connected. Search Console pull ran in background and had not returned when drafting; topic chosen from weekday plan. Past posts not read; last 4 posts were Munnar, arrival help, Alleppey, Kochi tempo.
+- Status: DRAFT sent to Anand, not published.
