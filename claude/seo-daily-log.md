@@ -320,3 +320,5 @@ Update: Anand said 'merge 92'; merged (squash, 0d067c5) 9 Dec. Next: Request ind
 Update: Anand confirmed indexing requested for /kerala-tours-from-italy/ (9 Dec). Do not repeat this task.
 
 Extra (9 Dec, live chat): PR #93 Tripadvisor review on /about-us/ (approved by Anand). Anand said 'merge 93'; merged (squash). Next: Request indexing for https://tourwithanand.com/about-us/ . Foreign-lead backlog: UNESCO sites by road, Munnar page, Kerala from Bangalore, solo/women safety, how a private driver tour works, UK/USA upgrades, Tamil Nadu temple routes. Open: raise runs to 5/day? exact registered name spelling.
+
+Update: Anand confirmed indexing requested for /about-us/ (9 Dec). Do not repeat.
