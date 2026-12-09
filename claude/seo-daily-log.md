@@ -327,3 +327,5 @@ Update: Anand confirmed indexing requested for /about-us/ (9 Dec). Do not repeat
 Earlier today: morning Tempo Kochi (#91), midday Part B Italy (#92), #93 about-us; all merged. 0 SEO PRs waiting at start (#79 ads tag open).
 Done: PR #94 https://github.com/tourwithanand/tourwithanand-com/pull/94 - /taxi/kochi-airport-to-alleppey/: title (85 km, 2.5 hours), description with USP, quick answer, 4 sections, 6 FAQs, 7 links via route_extras.yml. Waiting for 'merge 94'; then Request indexing for https://tourwithanand.com/taxi/kochi-airport-to-alleppey/ .
 Note: no fares written in text (fare table from _data). No Jekyll build; YAML parsed.
+
+Update: Anand said "Merge 94"; merged (squash, 4b0c9e5) 9 Dec. Next: Request indexing for https://tourwithanand.com/taxi/kochi-airport-to-alleppey/ . Experiment score from 30 Dec.
