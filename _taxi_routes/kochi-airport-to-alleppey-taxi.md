@@ -17,7 +17,8 @@ top_attractions: "Must-do activities include an overnight stay in a luxury house
 internal_link_text: "comfortable Kochi Airport to Thekkady forest cab transfer"
 internal_link_url: "/taxi/kochi-airport-to-thekkady/"
 seo_keywords: "kochi airport to alleppey taxi, cab for alleppey houseboat, kochi to alappuzha drop, private driver for kerala backwaters, kochi to alleppey taxi fare, ertiga taxi alleppey"
-title: "Kochi Airport to Alleppey Taxi Service | Tour With Anand"
-description: "Transition smoothly from your flight directly to the Venice of the East. We guarantee timely arrivals so you never miss your houseboat departure."
+title: "Kochi Airport to Alleppey Taxi: 85 km, 2.5 Hours | Tour With Anand"
+description: "Cochin Airport to Alleppey (Alappuzha): about 85 km, 2 to 2.5 hours by road. Direct provider, no middleman, no hidden charges. 24-hour pickup. Fare on WhatsApp."
+last_modified_at: 2026-12-09
 permalink: /taxi/kochi-airport-to-alleppey/
 ---
