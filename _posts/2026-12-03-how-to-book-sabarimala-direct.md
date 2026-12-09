@@ -238,7 +238,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <p>New to the trip? Start with our <a href="/blog/sabarimala-pilgrim-guide-kochi-airport/">Sabarimala pilgrim guide from Kochi Airport</a>, and see <a href="/blog/cochin-airport-to-sabarimala-transport-options/">taxi, bus or Tempo Traveller from Cochin Airport</a> and <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">Nilakkal to Pamba drop and pickup points</a>.</p>
 
 <h3>Rest before you start: Cowboy Dorms</h3>
-<p>Landing in the early morning, or the night before your yatra? Our sister business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a budget-friendly AC dormitory about <strong>4 km from Kochi Airport</strong>. It can host up to 24 devotees to rest, bathe and fresh up, and there is a calm space for Guruswamis to prepare the <strong>Irumudi Kettu</strong>. <a href="http://cowboydorms.com/" target="_blank" rel="noopener">See Cowboy Dorms</a>.</p>
+<p>Landing in the early morning, or the night before your yatra? Our other business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a budget-friendly AC dormitory about <strong>4 km from Kochi Airport</strong>. It can host up to 24 devotees to rest, bathe and fresh up, and there is a calm space for Guruswamis to prepare the <strong>Irumudi Kettu</strong>. <a href="http://cowboydorms.com/" target="_blank" rel="noopener">See Cowboy Dorms</a>.</p>
 
 <h2 id="help">How Anand Can Help</h2>
 <p><strong>To get a fare quickly, send on WhatsApp:</strong> number of pilgrims, bags, your date, flight and arrival time, and whether you need the return pickup.</p>

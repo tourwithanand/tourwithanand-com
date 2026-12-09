@@ -59,7 +59,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
     {
       "@type": "Question",
       "name": "Where can I rest near Kochi Airport before Sabarimala?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Cowboy Dorms, our sister business, is an AC dormitory about 4 km from the airport and can host up to 24 pilgrims. Check availability on WhatsApp." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Cowboy Dorms, our other business, is an AC dormitory about 4 km from the airport and can host up to 24 pilgrims. Check availability on WhatsApp." }
     },
     {
       "@type": "Question",
@@ -96,7 +96,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <h3>Option 1: Drive straight to Pamba</h3>
 <p>If you land at night and want an early darshan, your driver can start soon after you collect your bags. The road trip is about 180 km and takes 4 to 5 hours. The temple is reported to be open for darshan from 3 am to 1 pm and from 3 pm to 11 pm. Your Virtual Queue slot or spot booking decides when you can enter, so check your pass first.</p>
 <h3>Option 2: Rest near the airport, then start</h3>
-<p>Many pilgrims prefer a few hours of rest and a bath before a long hill drive. Our sister business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is an AC dormitory about 4 km from Kochi Airport and can host up to 24 pilgrims. It also has a calm space for Guruswamis to prepare the Irumudi Kettu. Message us your arrival time and group size to check availability.</p>
+<p>Many pilgrims prefer a few hours of rest and a bath before a long hill drive. Our other business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is an AC dormitory about 4 km from Kochi Airport and can host up to 24 pilgrims. It also has a calm space for Guruswamis to prepare the Irumudi Kettu. Message us your arrival time and group size to check availability.</p>
 
 <h2 id="before">Before You Fly: Short Checklist</h2>
 <ul class="blog-checklist">
@@ -132,7 +132,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <div class="blog-faq">
 <details><summary>Is Kochi Airport taxi available at night?</summary><p>Yes. Our airport taxi service is available 24 hours a day. Send your flight number so the driver is waiting when you land.</p></details>
 <details><summary>Can I go to Sabarimala right after landing?</summary><p>Yes, the drive to Pamba is about 4 to 5 hours. Many pilgrims first rest for a few hours, because the hill road and the trek are tiring. Your darshan slot decides when you can enter.</p></details>
-<details><summary>Where can I rest near Kochi Airport before Sabarimala?</summary><p>Cowboy Dorms, our sister business, is an AC dormitory about 4 km from the airport and can host up to 24 pilgrims. Check availability on WhatsApp.</p></details>
+<details><summary>Where can I rest near Kochi Airport before Sabarimala?</summary><p>Cowboy Dorms, our other business, is an AC dormitory about 4 km from the airport and can host up to 24 pilgrims. Check availability on WhatsApp.</p></details>
 <details><summary>Do you charge extra for night pickups?</summary><p>No surge pricing. The fare is confirmed on WhatsApp before you book and includes tolls and regular parking.</p></details>
 </div>
 

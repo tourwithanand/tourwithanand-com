@@ -64,7 +64,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
     {
       "@type": "Question",
       "name": "Can I get irumudi kettu help near Cochin Airport?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Our sister business Cowboy Dorms, about 4 km from the airport, has a calm space for Guruswamis to prepare the Irumudi Kettu. Message us your date and group size first." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Our other business Cowboy Dorms, about 4 km from the airport, has a calm space for Guruswamis to prepare the Irumudi Kettu. Message us your date and group size first." }
     },
     {
       "@type": "Question",
@@ -125,7 +125,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <p>Our own fares: <a href="/sabarimala-taxi-kochi-airport/#rates">Sabarimala taxi and Tempo Traveller fares</a>. The fare includes fuel, driver allowance, tolls and regular parking.</p>
 
 <h2 id="stay">Rest and Irumudi Kettu Near the Airport</h2>
-<p>Landing in the early morning, or the night before your yatra? Our sister business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is an AC dormitory about 4 km from Kochi Airport. It can host up to 24 pilgrims to rest and fresh up, and it has a calm space where Guruswamis can prepare the Irumudi Kettu. Read more in <a href="/blog/irumudi-kettu-near-kochi-airport/">Irumudi Kettu near Kochi Airport</a>.</p>
+<p>Landing in the early morning, or the night before your yatra? Our other business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is an AC dormitory about 4 km from Kochi Airport. It can host up to 24 pilgrims to rest and fresh up, and it has a calm space where Guruswamis can prepare the Irumudi Kettu. Read more in <a href="/blog/irumudi-kettu-near-kochi-airport/">Irumudi Kettu near Kochi Airport</a>.</p>
 
 <h2 id="onroute">On the Mountain: Dolly and Aravana</h2>
 <p>Two things pilgrims often ask about are the <strong>dolly</strong> (a chair carried by workers on the trekking path) and the <strong>aravana</strong> prasadam. Neither is a Tour With Anand service, but you should know the basics before you go. Read <a href="/blog/sabarimala-dolly-service-pamba/">Dolly service at Pamba</a> and <a href="/blog/sabarimala-aravana-prasadam-india-post/">Aravana and prasadam: counters and India Post delivery</a>.</p>
@@ -164,7 +164,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <details><summary>Which airport is nearest to Sabarimala?</summary><p>Most pilgrims use Kochi (Cochin) International Airport, about 180 km from Pamba by road, which is 4 to 5 hours. Pilgrims also use Trivandrum airport. If you need a Trivandrum pickup, ask us on WhatsApp and we will confirm.</p></details>
 <details><summary>How can I go from Cochin Airport to Sabarimala?</summary><p>By pre-booked private taxi or Tempo Traveller, a prepaid taxi from the airport, or a KSRTC bus. A private vehicle goes door to door and the driver can wait during darshan.</p></details>
 <details><summary>How much is a taxi from Kochi Airport to Sabarimala?</summary><p>Our Sabarimala fares are fixed and shown on our Sabarimala taxi page. A one-way drop to Pamba and a 24-hour round trip are available, and the fare is confirmed on WhatsApp before you book. Tolls and regular parking are included.</p></details>
-<details><summary>Can I get irumudi kettu help near Cochin Airport?</summary><p>Our sister business Cowboy Dorms, about 4 km from the airport, has a calm space for Guruswamis to prepare the Irumudi Kettu. Message us your date and group size first.</p></details>
+<details><summary>Can I get irumudi kettu help near Cochin Airport?</summary><p>Our other business Cowboy Dorms, about 4 km from the airport, has a calm space for Guruswamis to prepare the Irumudi Kettu. Message us your date and group size first.</p></details>
 <details><summary>Does Tour With Anand charge hidden fees?</summary><p>No. We are direct providers with no middleman, no commission and no hidden charges. The fare we agree is the fare you pay.</p></details>
 </div>
 

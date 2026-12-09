@@ -202,7 +202,7 @@ chat_card_text: "Planning Kanyakumari with a group from Trivandrum Airport? Send
 <li>Extra stops such as Padmanabhapuram Palace or Suchindram.</li>
 </ol>
 <p>We confirm the fare on WhatsApp before you book. The Trivandrum service runs 24 hours a day on the same number as Kochi.</p>
-<p>Flying into Kochi instead? See <a href="/tempo-traveller-kochi-airport/">Tempo Traveller from Kochi Airport</a>. If your group needs a bed near Cochin Airport before an early flight, our sister business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near the airport.</p>
+<p>Flying into Kochi instead? See <a href="/tempo-traveller-kochi-airport/">Tempo Traveller from Kochi Airport</a>. If your group needs a bed near Cochin Airport before an early flight, our other business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near the airport.</p>
 
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="blog-faq">

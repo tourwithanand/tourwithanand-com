@@ -49,7 +49,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
     {
       "@type": "Question",
       "name": "Is there an irumudi kettu facility near Cochin Airport?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Our sister business Cowboy Dorms, about 4 km from Kochi Airport, has a calm space where Guruswamis can prepare the Irumudi Kettu before travelling to Sabarimala. Message us your date and group size to confirm." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Our other business Cowboy Dorms, about 4 km from Kochi Airport, has a calm space where Guruswamis can prepare the Irumudi Kettu before travelling to Sabarimala. Message us your date and group size to confirm." }
     },
     {
       "@type": "Question",
@@ -78,7 +78,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <h1 class="blog-title">Irumudi Kettu Near Kochi Airport: Where to Prepare Before Sabarimala</h1>
 </header>
 
-<p class="blog-intro"><strong>Short answer:</strong> if you fly into Kochi and want a quiet place to prepare your Irumudi Kettu before travelling to Sabarimala, our sister business <strong>Cowboy Dorms</strong>, about 4 km from Kochi Airport, has a dedicated space where Guruswamis can prepare it. You can then travel to Nilakkal or Pamba with Tour With Anand.</p>
+<p class="blog-intro"><strong>Short answer:</strong> if you fly into Kochi and want a quiet place to prepare your Irumudi Kettu before travelling to Sabarimala, our other business <strong>Cowboy Dorms</strong>, about 4 km from Kochi Airport, has a dedicated space where Guruswamis can prepare it. You can then travel to Nilakkal or Pamba with Tour With Anand.</p>
 
 <nav class="blog-toc" aria-label="Contents">
 <p>In this guide</p>
@@ -128,7 +128,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="blog-faq">
-<details><summary>Is there an irumudi kettu facility near Cochin Airport?</summary><p>Our sister business Cowboy Dorms, about 4 km from Kochi Airport, has a calm space where Guruswamis can prepare the Irumudi Kettu before travelling to Sabarimala. Message us your date and group size to confirm.</p></details>
+<details><summary>Is there an irumudi kettu facility near Cochin Airport?</summary><p>Our other business Cowboy Dorms, about 4 km from Kochi Airport, has a calm space where Guruswamis can prepare the Irumudi Kettu before travelling to Sabarimala. Message us your date and group size to confirm.</p></details>
 <details><summary>How many pilgrims can stay at Cowboy Dorms?</summary><p>Up to 24 pilgrims in the AC dormitory. Availability depends on the date, so check on WhatsApp.</p></details>
 <details><summary>Can you take us to Sabarimala after we prepare the Irumudi Kettu?</summary><p>Yes. Your driver can take you from the dorm or the airport to Nilakkal or Pamba, and the return pickup can be arranged for your darshan date.</p></details>
 <details><summary>Do you sell the items for the Irumudi Kettu?</summary><p>We do not list or sell the items on this page. Ask your Guruswami or local shops for the traditional items, and ask us if you need help finding a shop near the airport.</p></details>

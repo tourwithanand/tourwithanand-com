@@ -101,7 +101,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 <li>Plan for about 4 to 5 hours on the road to Pamba, more in busy-season traffic.</li>
 <li>Tell us your darshan date for the return pickup, and see <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">where your vehicle drops and picks up</a>.</li>
 </ul>
-<p>Flying in instead? See <a href="/sabarimala-taxi-kochi-airport/">Sabarimala taxi from Kochi Airport</a>. Staying one night before the yatra? See <a href="/blog/irumudi-kettu-near-kochi-airport/">Irumudi Kettu near Kochi Airport</a> for our sister business Cowboy Dorms near the airport.</p>
+<p>Flying in instead? See <a href="/sabarimala-taxi-kochi-airport/">Sabarimala taxi from Kochi Airport</a>. Staying one night before the yatra? See <a href="/blog/irumudi-kettu-near-kochi-airport/">Irumudi Kettu near Kochi Airport</a> for our other business Cowboy Dorms near the airport.</p>
 
 <div class="blog-note"><p><strong>Season dates</strong> (checked {{ sbf.season_checked | date: "%-d %B %Y" }}): {{ sbf.season_dates }}. Dates and rules can change, so confirm on the official portal, sabarimalaonline.org.</p></div>
 
