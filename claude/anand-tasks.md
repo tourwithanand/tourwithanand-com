@@ -109,3 +109,5 @@ Partner link request (WhatsApp to hotels/homestays you drop guests at):
 3. Bing Places listing (draft above under 5 Dec)
 Questions asked 9 Dec: "years of accident-free experience" and "interstate permits" on the rentals page - correct?
 Still open (not re-asked today): Trivandrum one-way fares; Trivandrum airport photos.
+
+- 9 Dec: Tripadvisor review (Akhil Kumar, Jan 2025) approved for site use. Next run: add short quote + Tripadvisor link to /about-us/ and a Munnar/tour page; ask exact registered name spelling for schema legalName.
