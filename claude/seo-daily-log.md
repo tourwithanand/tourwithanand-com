@@ -331,3 +331,5 @@ Note: no fares written in text (fare table from _data). No Jekyll build; YAML pa
 Update: Anand said "Merge 94"; merged (squash, 4b0c9e5) 9 Dec. Next: Request indexing for https://tourwithanand.com/taxi/kochi-airport-to-alleppey/ . Experiment score from 30 Dec.
 
 Extra (9 Dec, live chat): Anand asked for all Sabarimala keyword pages and blogs at once. PR #95 https://github.com/tourwithanand/tourwithanand-com/pull/95 (7 guides) and PR #96 https://github.com/tourwithanand/tourwithanand-com/pull/96 (3 pickup pages) opened. Waiting for 'merge 95' and 'merge 96'; then Request indexing for the new URLs.
+
+Update: Anand said "Merge 96"; merged (squash, 4117e46) 9 Dec. Next: Request indexing for /sabarimala-taxi-ernakulam-to-pamba/, /sabarimala-taxi-aluva-to-pamba/, /sabarimala-taxi-kochi-to-nilakkal/ . PR #95 still waiting.
