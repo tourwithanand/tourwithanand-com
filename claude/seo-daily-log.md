@@ -286,3 +286,24 @@ Note: /taxi/kochi-airport-to-sabarimala-pamba/ points its canonical to the main 
 Open question (a later morning report): older claims on this blog - 15 years experience, Brahmin family, drivers speak Hindi/Tamil/English/Malayalam, buses available - still correct? Not in facts.md; not repeated in new text.
 
 Update: Anand said "Merge 90" (live); merged (squash, ad282e5) 8 Dec evening, Pages build succeeded. Next: Request indexing for https://tourwithanand.com/blog/kochi-airport-to-sabarimala-pilgrimage-taxi/ . Experiment score from 29 Dec.
+
+## 2026-12-09 (Wed) - MORNING run - improve day (Tempo Kochi)
+Data: seo-data export of 8 Dec (29 Nov-5 Dec vs 22-28 Nov). 0 SEO PRs waiting at start (#79 ads tag PR open).
+
+| Segment | Impr (this/last) | Clicks | Best position |
+|---|---|---|---|
+| Taxi Kochi | 141 / 85 | 0 / 0 | amrita distance 8.1 |
+| Tempo Kochi | 5 / 0 | 0 / 0 | tempo traveller rent in kochi ~45 (28d) |
+| Taxi Trivandrum | 26 / 30 | 0 / 0 | airport taxi trivandrum 53.5 |
+| Tempo Trivandrum | 18 / 16 | 0 / 0 (page: 1 click) | 12 seater 10 |
+| Foreign tour pages | 71 / 53 | 1 / 0 | kerala-tours-from-uk 5.5 (6 impr); top target country UK 20 impr/28d, US 19 |
+
+Organic Search enquiries: 8 vs 23; organic sessions 22. All events: WA 87/95, call 11/18, form_start 23/33.
+Top queries: erumeli spot booking 69 (8.4), cochin airport taxi 18 (76), honeymoon kochi 15, munnar taxi fare 10, munnar taxi 9.
+Top pages by clicks: / 8, then amrita, tempo TVM, is-kerala-safe, aarupadai-veedu (Kochi) 1 each. Impr with 0 clicks: sabarimala booking guide 146 (8.1), /taxi/kochi-airport/ 83, TVM arrival guide 69, uber guide 54 (7.5).
+8-20: erumeli spot booking, amrita distance (2), trivandrum tempo traveller, tempo on rent trivandrum.
+Experiments: none due (first 17 Dec).
+Done: PR #91 https://github.com/tourwithanand/tourwithanand-com/pull/91 - /tempo-traveller-rentals-kochi-kerala/: short answer + USP, rent guide with Sabarimala tempo fares from _data, size + quote checklist, 4 FAQs, Service/FAQPage/BreadcrumbList, tracked WhatsApp prefill, llms.txt. Waiting for 'merge 91'.
+Check: python-liquid render (rubygems blocked, no Jekyll build); JSON-LD parsed; 390px screenshot.
+Open questions: are "years of accident-free experience" and "valid interstate permits" (older text on rentals page) correct?
+Midday today: Part B (Italy page or UNESCO sites by road). Evening: Alleppey taxi route page (planned improve) or Trivandrum taxi.

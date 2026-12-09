@@ -102,3 +102,10 @@ Partner link request (WhatsApp to hotels/homestays you drop guests at):
 8 Dec evening (Anand, verbatim "Done"): DONE - read as Request indexing for https://tourwithanand.com/blog/kochi-airport-to-sabarimala-pilgrimage-taxi/ (PR #90). Do NOT ask again. Still open: older claims on that guide (15 years, Brahmin family, 4 languages, buses) - not answered.
 
 8 Dec: older claims question ANSWERED (all correct, see facts.md). Closed.
+
+## Given 9 Dec (waiting for confirmation)
+1. Reply 'merge 91', then Request indexing for https://tourwithanand.com/tempo-traveller-rentals-kochi-kerala/
+2. Ask 3 recent guests for a Tripadvisor review (message in report; link in facts.md)
+3. Bing Places listing (draft above under 5 Dec)
+Questions asked 9 Dec: "years of accident-free experience" and "interstate permits" on the rentals page - correct?
+Still open (not re-asked today): Trivandrum one-way fares; Trivandrum airport photos.
