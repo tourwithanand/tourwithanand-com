@@ -314,3 +314,5 @@ Update: Anand said 'Merge 91'; merged (squash, 229c96f) 9 Dec, Pages deployment 
 Earlier today: morning Tempo Kochi (#91 merged). 0 SEO PRs waiting at start (#79 ads tag PR open).
 Done: PR #92 https://github.com/tourwithanand/tourwithanand-com/pull/92 - /kerala-tours-from-italy/ (new data entry + page), Italy links in footer, tour layout, /private-driver-kerala/, custom-tour guide, llms.txt. Waiting for 'merge 92'; then Request indexing for https://tourwithanand.com/kerala-tours-from-italy/ .
 Note: Flights wording cautious (connect once, check schedules). No Jekyll build; YAML parsed.
+
+Update: Anand said 'merge 92'; merged (squash, 0d067c5) 9 Dec. Next: Request indexing for https://tourwithanand.com/kerala-tours-from-italy/ . Experiment score from 30 Dec.
