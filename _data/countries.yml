@@ -370,3 +370,47 @@ france:
       a: "Our drivers speak English. Anand plans every trip with you in English on WhatsApp or a video call, and your itinerary and price are confirmed in writing before you travel."
     - q: "Can I pay in euros?"
       a: "We quote in Indian rupees and agree the payment method with you on WhatsApp when you book. The quote is fixed and all-inclusive, so the amount does not change during your trip."
+
+italy:
+  slug: italy
+  name: Italy
+  short: Italy
+  people: Italian travellers
+  country_schema: Italy
+  title: "Kerala Tours from Italy | Private Driver"
+  description: "Planning Kerala or South India from Italy? Flights to Kochi, best time to go, time difference and a private driver from Kochi Airport. Direct provider, no commission."
+  h1: Kerala Tours from Italy
+  intro: "Leave the Italian winter for backwaters, misty tea hills and spice gardens. Tour With Anand is a direct provider, with no middleman, no commission and no hidden charges. We meet Italian travellers at Kochi Airport and plan a private car-and-driver trip with you, in English, at your pace. Ask for a quote on WhatsApp."
+  flights: "From Rome, Milan, Venice or Naples, flights to Kochi usually connect once, for example through a Gulf hub such as Doha or Abu Dhabi, or through a major Indian city. Check current schedules with your airline, because routes change. Plan on a long journey, and note that some connections land in Kochi very early in the morning, when a pre-booked driver matters most. Landing in Bangalore or Chennai instead? We also arrange pickups there for custom tours to Hampi and the temples of Tamil Nadu."
+  season: "November to March is the most popular time: dry, sunny and warm in Kerala while Italy is cold, and good for the Christmas and New Year holidays. April and May are hot on the coast but pleasant in the Munnar hills. June to September is the monsoon, green and quiet, and the traditional season for Ayurveda."
+  time: "India is 4½ hours ahead of Italy in winter (CET) and 3½ hours ahead in summer (CEST). A WhatsApp message you send in the afternoon in Italy reaches us in the evening in Kerala, so you usually hear back the same day."
+  stay: "Many travellers from Europe stay two to three weeks. A first trip often combines Fort Kochi, Munnar, Thekkady and a night on an Alleppey houseboat, with some beach days. If you want more, we can plan a custom South India route with a private driver that adds Hampi or the temples of Tamil Nadu. The number of days depends on you, and we plan the route together."
+  points:
+    - "Direct provider: no middleman, no commission and no hidden charges."
+    - "Long journey from Italy? Your driver tracks your flight and waits for you at arrivals."
+    - "Your plan and price are confirmed in writing on WhatsApp, in clear English, before you fly."
+    - "A local guide can be arranged on request, at a separate extra charge."
+  packages:
+    - url: /south-india-tours/7-day-kerala-culture-heritage/
+      name: "7-Day Complete Kerala Cultural Immersion"
+      note: "Kochi, Thrissur, Kathakali and Kumarakom"
+    - url: /south-india-tours/4-day-kerala-backwaters-tour/
+      name: "4-Day Kerala Backwaters & Heritage Tour"
+      note: "Fort Kochi and an Alleppey houseboat"
+    - url: /south-india-tours/7-day-kerala-wildlife/
+      name: "7-Day Kerala Nature & Wildlife Expedition"
+      note: "Athirappilly, Munnar and Thekkady"
+    - url: /south-india-tours/5-day-coastal-escape/
+      name: "5-Day South Kerala Coastal Escape"
+      note: "Backwaters and the southern beaches"
+  faqs:
+    - q: "Is there a direct flight from Italy to Kochi?"
+      a: "Flights from Italy to Kochi usually connect once, for example through a Gulf hub such as Doha or Abu Dhabi, or through a major Indian city. Check current schedules with your airline, because routes change."
+    - q: "When is the best time to visit Kerala from Italy?"
+      a: "November to March is the most popular time, with dry, warm weather in Kerala during the Italian winter. The June to September monsoon is quieter and greener and is the traditional season for Ayurveda."
+    - q: "Do your drivers speak Italian?"
+      a: "No. We work in English. Anand plans the trip with you in English on WhatsApp or a video call, and your plan and price are confirmed in writing before you travel."
+    - q: "Can you also arrange Hampi or Tamil Nadu temples?"
+      a: "Yes. We plan custom South India tours with a private driver, with pickups at Bangalore (for Hampi) and Chennai (for Tamil Nadu temples) as well as Kochi. The route and number of days are planned with you. Ask for a quote on WhatsApp."
+    - q: "Can you arrange a guide?"
+      a: "Yes, a guide can be arranged on request, mostly English-speaking, at a separate extra charge. The driver fare does not include the guide."

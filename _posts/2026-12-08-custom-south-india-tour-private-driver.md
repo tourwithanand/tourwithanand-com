@@ -260,7 +260,7 @@ chat_card_text: "Planning your own South India trip? Send me your dates and plac
 </ul>
 
 <h2 id="more">Useful Pages</h2>
-<p>See our <a href="/south-india-tours/">South India tours</a> and <a href="/private-driver-kerala/">private driver service</a>. If you are travelling from abroad, we have pages for the <a href="/kerala-tours-from-uk/">UK</a>, <a href="/kerala-tours-from-usa/">USA</a>, <a href="/kerala-tours-from-canada/">Canada</a>, <a href="/kerala-tours-from-germany/">Germany</a>, <a href="/kerala-tours-from-france/">France</a>, <a href="/kerala-tours-from-australia/">Australia</a>, <a href="/kerala-tours-from-singapore/">Singapore</a> and <a href="/kerala-tours-from-malaysia/">Malaysia</a>. Larger groups can read about <a href="/tempo-traveller-rentals-kochi-kerala/">Tempo Traveller hire</a>. We confirm the vehicle for your start airport when we quote.</p>
+<p>See our <a href="/south-india-tours/">South India tours</a> and <a href="/private-driver-kerala/">private driver service</a>. If you are travelling from abroad, we have pages for the <a href="/kerala-tours-from-uk/">UK</a>, <a href="/kerala-tours-from-usa/">USA</a>, <a href="/kerala-tours-from-canada/">Canada</a>, <a href="/kerala-tours-from-germany/">Germany</a>, <a href="/kerala-tours-from-france/">France</a>, <a href="/kerala-tours-from-italy/">Italy</a>, <a href="/kerala-tours-from-australia/">Australia</a>, <a href="/kerala-tours-from-singapore/">Singapore</a> and <a href="/kerala-tours-from-malaysia/">Malaysia</a>. Larger groups can read about <a href="/tempo-traveller-rentals-kochi-kerala/">Tempo Traveller hire</a>. We confirm the vehicle for your start airport when we quote.</p>
 
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="blog-faq">
