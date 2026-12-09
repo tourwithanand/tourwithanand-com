@@ -316,3 +316,5 @@ Done: PR #92 https://github.com/tourwithanand/tourwithanand-com/pull/92 - /keral
 Note: Flights wording cautious (connect once, check schedules). No Jekyll build; YAML parsed.
 
 Update: Anand said 'merge 92'; merged (squash, 0d067c5) 9 Dec. Next: Request indexing for https://tourwithanand.com/kerala-tours-from-italy/ . Experiment score from 30 Dec.
+
+Update: Anand confirmed indexing requested for /kerala-tours-from-italy/ (9 Dec). Do not repeat this task.
