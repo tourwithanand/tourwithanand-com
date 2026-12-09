@@ -335,3 +335,5 @@ Extra (9 Dec, live chat): Anand asked for all Sabarimala keyword pages and blogs
 Update: Anand said "Merge 96"; merged (squash, 4117e46) 9 Dec. Next: Request indexing for /sabarimala-taxi-ernakulam-to-pamba/, /sabarimala-taxi-aluva-to-pamba/, /sabarimala-taxi-kochi-to-nilakkal/ . PR #95 still waiting.
 
 Update: Anand confirmed indexing requested for the 3 pickup pages (Ernakulam, Aluva, Kochi-to-Nilakkal) on 9 Dec. Do not repeat. PR #95 still waiting.
+
+Update: Anand said "Merge 95"; merged (squash, dbd3b27) 9 Dec. Next: Request indexing for the hub and guides (7 URLs under /blog/). Follow-up PR links guides to pickup pages.
