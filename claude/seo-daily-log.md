@@ -337,3 +337,5 @@ Update: Anand said "Merge 96"; merged (squash, 4117e46) 9 Dec. Next: Request ind
 Update: Anand confirmed indexing requested for the 3 pickup pages (Ernakulam, Aluva, Kochi-to-Nilakkal) on 9 Dec. Do not repeat. PR #95 still waiting.
 
 Update: Anand said "Merge 95"; merged (squash, dbd3b27) 9 Dec. Next: Request indexing for the hub and guides (7 URLs under /blog/). Follow-up PR links guides to pickup pages.
+
+Update: Anand said "Merge 97"; merged (squash) 9 Dec: guides now link to the 3 pickup pages. No new indexing needed.
