@@ -38,3 +38,5 @@
 - 2026-12-08 (evening) PR #90 /blog/kochi-airport-to-sabarimala-pilgrimage-taxi/: short answer, nearest-airport section, quote checklist, 2 FAQs, new title/description. Targets and before (28d export of 29 Nov-5 Dec): "cochin airport to sabarimala distance" pos 11 / 2 impr; "kochi airport to sabarimala distance" 18 / 2; "sabarimala nearest airport" 22.5 / 2; "kochi to sabarimala" 24 / 3; page 7d 10 impr / pos 27.7 / 0 clicks; page 28d enquiries 1 Event_Whatsapp + 1 call. Score 21 days after merge (overlaps #56/#57 scoring on 22 Dec - cannot fully separate).
 
 - 2026-12-09 PR #91: /tempo-traveller-rentals-kochi-kerala/ title/description, short answer, rent guide, 4 FAQs, schema, WhatsApp prefill. Targets and before (28d export of 29 Nov-5 Dec): "tempo traveller in kochi" pos 64.5 / 2 impr; "tempo traveller rent in kochi" 45 / 1; page 7d 5 impr / pos 50.8 / 1 click. Page 28d leads: Event_Whatsapp 32, whatsapp_click 16, call 8 (organic: 2). Score 21 days after merge.
+
+- 9 Dec: PR #92 new page /kerala-tours-from-italy/. Target: "kerala tours from italy", "south india tour from italy". Before: page did not exist (0 impr), enquiries 0. Score from 30 Dec.

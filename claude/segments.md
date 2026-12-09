@@ -14,3 +14,4 @@
 - 8 Dec midday (Part B): PR #89 custom-tour/guide page. Social task idea: "plan your own South India route" post once #89 is live.
 - 8 Dec evening (Taxi Kochi): PR #90 Sabarimala airport guide upgrade (open). Next Kochi taxi: Alleppey route page (9 Dec), "Ernakulam to Pamba" section on the main Sabarimala page.
 - 9 Dec morning (Tempo Kochi): PR #91 rentals page upgrade (open). Thu 10 Dec new content: move to Tempo Trivandrum or Part B (Tempo Kochi done 9 Dec). Today midday: Part B; evening: Alleppey taxi route page.
+- 9 Dec midday (Part B): PR #92 Italy country page (open). Next Part B: UNESCO sites by road guide, UK/USA page upgrades.
