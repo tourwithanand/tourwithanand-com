@@ -213,7 +213,7 @@ chat_card_text: "Want a fixed-fare taxi waiting when you land at Kochi? Send me 
 
 <h2 id="late">Late-Night and Early-Morning Arrivals</h2>
 <p>CIAL says prepaid taxis run round the clock. If you are tired, travelling with children or arriving in the middle of the night, a driver who already knows your flight number saves time. We track your flight and wait for the actual landing time. Read more in our <a href="/blog/kerala-travel-tips-international-travelers/">Kerala travel tips for international visitors</a>.</p>
-<p>Domestic flights use Terminal 1 and international flights use Terminal 3. If you want a bed near the airport before an early flight, our sister business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near Cochin Airport. Check availability with them directly.</p>
+<p>Domestic flights use Terminal 1 and international flights use Terminal 3. If you want a bed near the airport before an early flight, our other business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near Cochin Airport. Check availability with them directly.</p>
 <p>Flying into the south instead? Read our <a href="/blog/trivandrum-airport-arrival-guide/">Trivandrum Airport arrival guide</a>.</p>
 
 <h2 id="faq">Frequently Asked Questions</h2>

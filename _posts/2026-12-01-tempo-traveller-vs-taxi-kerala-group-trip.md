@@ -264,7 +264,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 
 <h2 id="airport">If Your Group Is Arriving by Air</h2>
 <p>At Kochi (Cochin) Airport, domestic flights use Terminal 1 and international flights use Terminal 3. If relatives are arriving on both, tell us each flight number and time. We track the flight and the driver waits for the actual landing time.</p>
-<p>If some of your group lands the night before the trip, our sister business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near Cochin Airport. Check availability with them directly.</p>
+<p>If some of your group lands the night before the trip, our other business <a href="http://cowboydorms.com/" target="_blank" rel="noopener">Cowboy Dorms</a> is a 24-bed AC dorm hostel near Cochin Airport. Check availability with them directly.</p>
 <p>Starting your trip in the south? See our <a href="/tempo-traveller-trivandrum-airport/">Tempo Traveller from Trivandrum Airport</a>, or read <a href="/blog/trivandrum-airport-to-kanyakumari-tempo-traveller/">Trivandrum Airport to Kanyakumari by Tempo Traveller</a>.</p>
 
 <h2 id="quote">What to Send for a Group Quote</h2>
