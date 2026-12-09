@@ -1,10 +1,17 @@
 ---
 layout: default
-title: Tempo Traveller Rentals in Kochi & Airport Transfers
-last_modified_at: 2026-12-06
-description: "Book a 12 to 26-seater Tempo Traveller or Force Urbania from Kochi Airport. Transparent pricing, dual AC, and interstate permits for group tours, weddings, and Sabarimala pilgrimages."
+title: "Tempo Traveller Rent in Kochi: 12 to 26 Seater & Urbania"
+last_modified_at: 2026-12-09
+description: "Tempo Traveller rent in Kochi and Ernakulam: 12 to 26 seater and Force Urbania. Direct provider, no commission, no hidden charges. Get a quote on WhatsApp."
+wa_text: "Hi Anand, I need a Tempo Traveller in Kochi. People: , bags: , dates: , pickup point or flight: , places: "
 chat_card_text: "Planning a group trip in Kerala? Tell me how many people and your dates on WhatsApp, and I'll send the Tempo Traveller fare."
 ---
+{%- assign sb = site.data.sabarimala_fares -%}
+{%- for v in sb.vehicles -%}
+{%- if v.key == "tempo12" -%}{%- capture tt12 -%}{%- include inr.html n=v.round_trip -%}{%- endcapture -%}{%- assign tt12 = tt12 | strip -%}{%- endif -%}
+{%- if v.key == "tempo17" -%}{%- capture tt17 -%}{%- include inr.html n=v.round_trip -%}{%- endcapture -%}{%- assign tt17 = tt17 | strip -%}{%- endif -%}
+{%- if v.key == "tempo26" -%}{%- capture tt26 -%}{%- include inr.html n=v.round_trip -%}{%- endcapture -%}{%- assign tt26 = tt26 | strip -%}{%- endif -%}
+{%- endfor %}
 
 <!-- RESPONSIVE IMAGE BANNER -->
 <section class="premium-image-banner">
@@ -20,7 +27,11 @@ chat_card_text: "Planning a group trip in Kerala? Tell me how many people and yo
 
 <!-- SEO INTRODUCTION -->
 <div class="document-text-block text-center-intro">
-<h1 class="seo-page-title">Premium Tempo Traveller Rentals from Kochi Airport</h1>
+<h1 class="seo-page-title">Premium Tempo Traveller Rentals in Kochi &amp; from Kochi Airport</h1>
+<div class="ttr-answer">
+<p><strong>Short answer:</strong> rent a 12 to 26 seater Tempo Traveller or Force Urbania with driver in Kochi, Ernakulam or at Kochi Airport. Direct provider: no middleman, no commission, no hidden charges. Sabarimala round trip, 12 seater: {{ tt12 }}. Other trips are quoted on WhatsApp.</p>
+<p class="ttr-answer-cta"><a class="luxury-btn" data-loc="quick_answer" href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Tempo%20Traveller%20in%20Kochi.%20People%3A%20%2C%20bags%3A%20%2C%20dates%3A%20%2C%20pickup%20point%20or%20flight%3A%20%2C%20places%3A%20" target="_blank" rel="noopener">Get a Tempo quote on WhatsApp</a></p>
+</div>
 <p>Planning a family holiday, corporate event, or a spiritual pilgrimage? <strong>Tour With Anand</strong> offers top-tier Tempo Traveller rentals directly from Cochin International Airport (COK) and Ernakulam city. We specialize in providing spotless, well-maintained vehicles that ensure your entire group travels together in unmatched comfort and safety.</p>
 </div>
 
@@ -94,6 +105,39 @@ chat_card_text: "Planning a group trip in Kerala? Tell me how many people and yo
 </div>
 </div>
 
+<!-- RENT, SIZE AND QUOTE GUIDE -->
+<div class="document-text-block">
+<h2>Tempo Traveller Rent in Kochi: How the Fare Is Worked Out</h2>
+<p>The rent depends on three things: the seat size, the distance and the number of days. We give you one clear price before you confirm, and our quotes typically include fuel, driver bata, tolls and parking.</p>
+<p>One trip has a published fixed fare: the <a href="/sabarimala-taxi-kochi-airport/">Sabarimala round trip</a> from Kochi Airport, Kochi city, Aluva or Ernakulam railway stations, completed within 24 hours.</p>
+<div class="route-table-wrapper">
+<table class="luxury-table">
+<thead><tr><th>Vehicle</th><th>Sabarimala round trip</th></tr></thead>
+<tbody>
+<tr><td>12 seater Tempo Traveller</td><td>{{ tt12 }}</td></tr>
+<tr><td>17 seater Tempo Traveller</td><td>{{ tt17 }}</td></tr>
+<tr><td>26 seater Tempo Traveller</td><td>{{ tt26 }}</td></tr>
+</tbody>
+</table>
+</div>
+<p>{{ site.data.sabarimala_fares.included }} Drop and pickup points differ by vehicle size: see the <a href="/tempo-traveller/kochi-to-sabarimala-pamba/">Tempo Traveller to Pamba page</a> before you book.</p>
+</div>
+
+<div class="document-text-block">
+<h2>Which Size Should You Book?</h2>
+<p>Count the people first, then the bags. A group that just fits the seats on a day trip may want the next size up after an international flight with large suitcases. For a small group, one or two cars from our <a href="/taxi/kochi-airport/">Kochi Airport taxi</a> service can also work. Tell us your numbers and we will suggest the size.</p>
+<h2>What to Send Us for a Quick Quote</h2>
+<ul class="ttr-list">
+<li>Number of adults and children</li>
+<li>Number of large and small bags</li>
+<li>Travel dates and number of days</li>
+<li>Pickup point: hotel, home, railway station, or your flight number and arrival time</li>
+<li>Places you want to visit, and where the trip ends</li>
+</ul>
+<p><a class="luxury-btn" data-loc="what_to_send" href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Tempo%20Traveller%20in%20Kochi.%20People%3A%20%2C%20bags%3A%20%2C%20dates%3A%20%2C%20pickup%20point%20or%20flight%3A%20%2C%20places%3A%20" target="_blank" rel="noopener">Send these details on WhatsApp</a></p>
+<p>Pickup pages: <a href="/tempo-traveller-kochi-airport/">Tempo Traveller from Kochi Airport</a> &middot; <a href="/tempo-traveller-ernakulam/">Ernakulam</a> &middot; <a href="/tempo-traveller-aluva/">Aluva</a>. Popular routes: <a href="/tempo-traveller/kochi-to-munnar/">Kochi to Munnar</a> &middot; <a href="/tempo-traveller/kochi-to-alleppey/">Kochi to Alleppey</a> &middot; <a href="/tempo-traveller/kochi-to-thekkady/">Kochi to Thekkady</a>.</p>
+</div>
+
 <!-- SEO FAQ SECTION (8 Items) -->
 <div class="document-text-block faq-section-inner">
 <h2>Frequently Asked Questions</h2>
@@ -132,6 +176,22 @@ chat_card_text: "Planning a group trip in Kerala? Tell me how many people and yo
 <h3>8. Do you organize Sabarimala pilgrimage trips?</h3>
 <p>Yes, we offer specialized itineraries for Sabarimala and other major South Indian temple tours, ensuring comfortable transit for elderly passengers and large families.</p>
 </div>
+<div class="faq-item">
+<h3>9. What is the Tempo Traveller rent in Kochi?</h3>
+<p>It depends on the seat size, the distance and the number of days, so we quote for your trip before you confirm. As a fixed example, the 24-hour Sabarimala round trip is {{ tt12 }} for a 12 seater, {{ tt17 }} for a 17 seater and {{ tt26 }} for a 26 seater.</p>
+</div>
+<div class="faq-item">
+<h3>10. Can you pick us up in Ernakulam, Aluva or at our hotel?</h3>
+<p>Yes. We provide Tempo Travellers from Cochin International Airport, Ernakulam city and Aluva. Send your pickup point and time on WhatsApp.</p>
+</div>
+<div class="faq-item">
+<h3>11. Are you a direct provider or an agent?</h3>
+<p>We are direct providers: no middleman, no commission and no hidden charges. You message us, and we confirm the vehicle and the fare.</p>
+</div>
+<div class="faq-item">
+<h3>12. Which Tempo Traveller size should we choose?</h3>
+<p>Choose by people and luggage together. If every seat is taken and you have large suitcases, ask us about the next size up. We have 12, 17 and 26 seaters and the Force Urbania.</p>
+</div>
 </div>
 </div>
 
@@ -139,7 +199,7 @@ chat_card_text: "Planning a group trip in Kerala? Tell me how many people and yo
 <div class="document-text-block">
 <div class="cta-block">
 <p>Secure a pristine Tempo Traveller for your travel dates today.</p>
-<a href="https://wa.me/919400620615" class="luxury-btn">Check Availability on WhatsApp</a>
+<a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20Tempo%20Traveller%20in%20Kochi.%20People%3A%20%2C%20bags%3A%20%2C%20dates%3A%20%2C%20pickup%20point%20or%20flight%3A%20%2C%20places%3A%20" class="luxury-btn" data-loc="cta_bottom" target="_blank" rel="noopener">Check Availability on WhatsApp</a>
 </div>
 </div>
 
@@ -168,6 +228,12 @@ display: block;
 object-fit: contain;
 border-bottom: 1px solid rgba(255,204,0,0.1);
 }
+
+/* Short answer + list */
+.ttr-answer { max-width: 800px; margin: 0 auto 24px; background: #fbf9f4; border: 1px solid rgba(255,204,0,0.4); border-radius: 10px; padding: 18px 20px; }
+.text-center-intro .ttr-answer p { font-size: 16px; line-height: 1.6; margin: 0; }
+.ttr-answer .ttr-answer-cta { margin-top: 14px !important; }
+.ttr-list { color: #4a505a; font-size: 16px; line-height: 1.9; padding-left: 20px; margin-bottom: 24px; }
 
 /* Content Layout */
 .document-content-section { padding: 60px 0 80px; background: #ffffff; width: 100vw; }
@@ -215,7 +281,7 @@ border-bottom: 1px solid rgba(255,204,0,0.1);
 @media (max-width: 768px) {
 .premium-image-banner { padding-top: 60px; }
 
-.document-content-section { padding: 40px 0; }
+.document-content-section { padding: 20px 0 40px; }
 .seo-page-title { font-size: 32px; }
 .text-center-intro p { font-size: 16px; }
 
@@ -225,3 +291,150 @@ border-bottom: 1px solid rgba(255,204,0,0.1);
 .cta-block p { font-size: 20px; }
 }
 </style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Tempo Traveller rental with driver",
+  "name": "Tempo Traveller rent in Kochi",
+  "description": "12 to 26 seater Tempo Traveller and Force Urbania with driver in Kochi, Ernakulam and at Kochi Airport. Direct provider: no middleman, no commission, no hidden charges.",
+  "areaServed": [
+    "Kochi",
+    "Ernakulam",
+    "Aluva",
+    "Kerala"
+  ],
+  "url": "https://tourwithanand.com/tempo-traveller-rentals-kochi-kerala/",
+  "provider": {
+    "@type": "TaxiService",
+    "name": "Tour With Anand",
+    "telephone": "+91-94006-20615",
+    "url": "https://tourwithanand.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many passengers can your Tempo Travellers accommodate?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We offer multiple configurations ranging from 12-seater, 14-seater, and 17-seater standard models, up to ultra-luxury Force Urbania and 26-seater mini coaches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide pickup directly from Kochi Airport (COK)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we operate 24/7. Your chauffeur will be waiting at the arrival terminal with a placard, regardless of whether your flight lands during the day or late at night."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there enough space for luggage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. Our premium Tempo Travellers come with dedicated rear luggage space as well as secure roof carriers to easily accommodate heavy suitcases and bags."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the vehicles air-conditioned?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, all our Tempo Travellers feature powerful, well-maintained dual AC systems with individual vents for passenger comfort."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we hire a vehicle for outstation trips?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We carry valid interstate permits, allowing seamless group travel from Kochi to outstation destinations like Ooty, Kodaikanal, Madurai, and Coorg."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are your drivers experienced in hill station driving?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Safety is our top priority. Our chauffeurs have years of accident-free experience navigating the challenging, winding roads of Munnar and Wayanad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there any hidden charges in your pricing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We believe in complete transparency. Our quotes typically include fuel, driver bata, tolls, and parking, so you know the exact final cost upfront."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you organize Sabarimala pilgrimage trips?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer specialized itineraries for Sabarimala and other major South Indian temple tours, ensuring comfortable transit for elderly passengers and large families."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Tempo Traveller rent in Kochi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the seat size, the distance and the number of days, so we quote for your trip before you confirm. As a fixed example, the 24-hour Sabarimala round trip is {{ tt12 }} for a 12 seater, {{ tt17 }} for a 17 seater and {{ tt26 }} for a 26 seater."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you pick us up in Ernakulam, Aluva or at our hotel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We provide Tempo Travellers from Cochin International Airport, Ernakulam city and Aluva. Send your pickup point and time on WhatsApp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you a direct provider or an agent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We are direct providers: no middleman, no commission and no hidden charges. You message us, and we confirm the vehicle and the fare."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which Tempo Traveller size should we choose?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose by people and luggage together. If every seat is taken and you have large suitcases, ask us about the next size up. We have 12, 17 and 26 seaters and the Force Urbania."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://tourwithanand.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tempo Traveller rent in Kochi",
+      "item": "https://tourwithanand.com/tempo-traveller-rentals-kochi-kerala/"
+    }
+  ]
+}
+</script>
