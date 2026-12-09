@@ -41,4 +41,4 @@
 - Not used: images/trivandrum-airport-taxi-welcome*.webp (AI cartoon, not a real photo).
 - Facts used: Kovalam about 15 km / 30 min, Varkala about 45 km / 1 hr 15 min, Poovar about 30 km / 1 hr (site page), Trivandrum 24 hours with advance booking, direct provider / no middleman / no hidden charges. No fares: airport_fares.yml and sabarimala_fares.yml have no Trivandrum routes (the site page shows day rates, not used).
 - Connectors: facebook_organic, instagram, searchconsole connected. Search Console pull ran in background and had not returned when drafting; topic chosen from weekday plan. Past posts not read; last 4 posts were Munnar, arrival help, Alleppey, Kochi tempo.
-- Status: DRAFT sent to Anand, not published.
+- Status: Anand replied "Post" 9 Dec. PUBLISHED both. Instagram media id 18435696196150925 (4:5 JPEG from seo-memory raw URL, alt text added). Facebook text post id 1562241970716306_1701942265277584 (text only, no photo).
