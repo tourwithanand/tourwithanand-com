@@ -372,3 +372,5 @@ Done: PR #104 https://github.com/tourwithanand/tourwithanand-com/pull/104 - guid
 Checked: UNESCO list (9 South India listings), Gingee via UN India; JSON-LD; links; 390px. No Jekyll build.
 Note: the UNESCO map image has two pins numbered 9 (cosmetic; fix when the map is remade). Chennai guide FAQ now mentions Gingee.
 Evening: Part A improve (not Tempo Trivandrum).
+
+Update: Anand said "Merge 104"; merged (squash, 1c78fd9) 10 Dec. Next: Request indexing for https://tourwithanand.com/blog/unesco-world-heritage-sites-south-india-by-road/ . Experiment score from 31 Dec.
