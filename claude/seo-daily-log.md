@@ -363,3 +363,5 @@ Experiments: none due (first 17 Dec).
 Done: PR #99 https://github.com/tourwithanand/tourwithanand-com/pull/99 - guide /blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/ + links (TVM tempo page, TVM taxi page, arrival guide, llms.txt). Waiting for 'merge 99'.
 Open question: Trivandrum one-way fares (Kovalam, Varkala, Kanyakumari).
 Midday today: Part B (UNESCO sites in South India by road; check whc.unesco.org). Evening: improve a Part A page (e.g. uber guide / TVM arrival guide title - 0 clicks, or tempo Ernakulam pos 16.8).
+
+Update: Anand said "Merge 99"; merged (squash, 6deabf0) 10 Dec, Pages build succeeded. Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/ . Experiment score from 31 Dec.
