@@ -365,3 +365,10 @@ Open question: Trivandrum one-way fares (Kovalam, Varkala, Kanyakumari).
 Midday today: Part B (UNESCO sites in South India by road; check whc.unesco.org). Evening: improve a Part A page (e.g. uber guide / TVM arrival guide title - 0 clicks, or tempo Ernakulam pos 16.8).
 
 Update: Anand said "Merge 99"; merged (squash, 6deabf0) 10 Dec, Pages build succeeded. Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/ . Experiment score from 31 Dec.
+
+## 2026-12-10 (Thu) - MIDDAY run - Part B (UNESCO sites by road, new content)
+Earlier today: morning Tempo Trivandrum (#99 merged); women ad landing page #100-#103 merged. 0 SEO PRs waiting at start (#79 ads tag open).
+Done: PR #104 https://github.com/tourwithanand/tourwithanand-com/pull/104 - guide /blog/unesco-world-heritage-sites-south-india-by-road/ + links. Waiting for 'merge 104'; then Request indexing for that URL.
+Checked: UNESCO list (9 South India listings), Gingee via UN India; JSON-LD; links; 390px. No Jekyll build.
+Note: the UNESCO map image has two pins numbered 9 (cosmetic; fix when the map is remade). Chennai guide FAQ now mentions Gingee.
+Evening: Part A improve (not Tempo Trivandrum).

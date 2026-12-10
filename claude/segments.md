@@ -18,3 +18,4 @@
 - 9 Dec evening (Taxi Kochi): PR #94 Alleppey route page (open). Next Kochi taxi: Kumarakom or Fort Kochi route page, "Ernakulam to Pamba" section; Trivandrum taxi page on 11 Dec.
 
 - 10 Dec morning (Tempo Trivandrum): PR #99 Kovalam/Poovar group guide. Midday: Part B (UNESCO by road). Evening: Part A improve (not Tempo Trivandrum). Social idea: group airport pickup for Kovalam/Poovar once #99 is live.
+- 10 Dec midday (Part B): PR #104 UNESCO sites by road. Next Part B: UK/USA page upgrades. Social idea: 'Bangalore or Chennai? Which airport for which UNESCO sites' once #104 is live.

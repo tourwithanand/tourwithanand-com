@@ -98,3 +98,5 @@ Buying links, fake reviews, keyword stuffing, copied text, thin duplicate pages,
 - [x] 9 Dec evening: Alleppey route page upgrade (PR #94)
 
 - [x] Thu 10 Dec new content: Tempo Trivandrum - Kovalam and Poovar group guide (PR #99)
+
+- [x] 10 Dec midday: UNESCO sites in South India by road (PR #104). Next Part B: UK / USA country page upgrades, Tamil Nadu temple routes.
