@@ -111,3 +111,9 @@ Questions asked 9 Dec: "years of accident-free experience" and "interstate permi
 Still open (not re-asked today): Trivandrum one-way fares; Trivandrum airport photos.
 
 - 9 Dec: Tripadvisor review (Akhil Kumar, Jan 2025) approved for site use. Next run: add short quote + Tripadvisor link to /about-us/ and a Munnar/tour page; ask exact registered name spelling for schema legalName.
+
+## Given 10 Dec (waiting for confirmation)
+1. Reply 'merge 99', then Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/ and https://tourwithanand.com/tempo-traveller-rentals-kochi-kerala/
+2. Send the partner link request (draft above, 5 Dec) to 3 hotels/homestays
+3. Ask 3 recent guests for a Tripadvisor review
+Question asked 10 Dec: Trivandrum one-way fares (Kovalam, Varkala, Kanyakumari).

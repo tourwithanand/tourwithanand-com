@@ -343,3 +343,23 @@ Update: Anand said "Merge 97"; merged (squash) 9 Dec: guides now link to the 3 p
 Update: Anand confirmed indexing requested for the Alleppey page and the 7 Sabarimala guides (9 Dec). Do not repeat.
 
 Update: Anand said "Merge 98"; merged 9 Dec: Cowboy Dorms wording fixed site-wide ("other business"). No indexing needed.
+
+## 2026-12-10 (Thu) - MORNING run - new content (Tempo Trivandrum)
+Data: export of 9 Dec (30 Nov-6 Dec vs 23-29 Nov). 0 SEO PRs waiting at start (#79 ads tag PR open).
+
+| Segment | Impr (this/last) | Clicks | Best position |
+|---|---|---|---|
+| Taxi Kochi | 139 / 98 | 0 / 0 | amrita distance 5.1 |
+| Tempo Kochi | 7 / 0 | 0 / 0 | /tempo-traveller-ernakulam/ page 16.8 |
+| Taxi Trivandrum | 34 / 31 | 0 / 0 | airport taxi trivandrum 66.2 |
+| Tempo Trivandrum | 26 / 14 | 0 / 0 (page: 1 click) | 12 seater 10 |
+| Foreign tour pages | 78 / 61 | 2 / 0 | /kerala-tours-from-uk/ 6.2 (was 73); top target country UK 21 impr/28d, US 20 |
+
+Organic Search enquiries: 6 vs 22 (WA 5 vs 17, call 1 vs 3); organic sessions 23. All events: WA 83/99, call 16/16, form_start 21/33.
+Top queries: erumeli spot booking 69 (8.4), cochin airport taxi 16 (76), honeymoon kochi 15, munnar taxi 10, munnar taxi fare 10 (36.8).
+Top pages by clicks: / 10, sabarimala booking guide 2, then amrita, tempo TVM, is-kerala-safe 1. Impr with 0 clicks: /taxi/kochi-airport/ 84, uber guide 79 (7.7), TVM arrival guide 76 (18.8).
+8-20: erumeli spot booking, tempo TVM queries (3), vandiperiyar spot booking, amrita distance.
+Experiments: none due (first 17 Dec).
+Done: PR #99 https://github.com/tourwithanand/tourwithanand-com/pull/99 - guide /blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/ + links (TVM tempo page, TVM taxi page, arrival guide, llms.txt). Waiting for 'merge 99'.
+Open question: Trivandrum one-way fares (Kovalam, Varkala, Kanyakumari).
+Midday today: Part B (UNESCO sites in South India by road; check whc.unesco.org). Evening: improve a Part A page (e.g. uber guide / TVM arrival guide title - 0 clicks, or tempo Ernakulam pos 16.8).

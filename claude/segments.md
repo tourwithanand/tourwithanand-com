@@ -16,3 +16,5 @@
 - 9 Dec morning (Tempo Kochi): PR #91 rentals page upgrade (open). Thu 10 Dec new content: move to Tempo Trivandrum or Part B (Tempo Kochi done 9 Dec). Today midday: Part B; evening: Alleppey taxi route page.
 - 9 Dec midday (Part B): PR #92 Italy country page (open). Next Part B: UNESCO sites by road guide, UK/USA page upgrades.
 - 9 Dec evening (Taxi Kochi): PR #94 Alleppey route page (open). Next Kochi taxi: Kumarakom or Fort Kochi route page, "Ernakulam to Pamba" section; Trivandrum taxi page on 11 Dec.
+
+- 10 Dec morning (Tempo Trivandrum): PR #99 Kovalam/Poovar group guide. Midday: Part B (UNESCO by road). Evening: Part A improve (not Tempo Trivandrum). Social idea: group airport pickup for Kovalam/Poovar once #99 is live.
