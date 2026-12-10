@@ -117,3 +117,5 @@ Still open (not re-asked today): Trivandrum one-way fares; Trivandrum airport ph
 2. Send the partner link request (draft above, 5 Dec) to 3 hotels/homestays
 3. Ask 3 recent guests for a Tripadvisor review
 Question asked 10 Dec: Trivandrum one-way fares (Kovalam, Varkala, Kanyakumari).
+
+10 Dec (Anand, verbatim "I just indexed"): DONE - Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/. Do NOT ask again. (Rentals page indexing not separately confirmed.) Still open: 3 hotel link requests, 3 review requests, Trivandrum one-way fares.
