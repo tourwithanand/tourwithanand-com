@@ -49,7 +49,7 @@
 - Photo: https://tourwithanand.com/images/fleet/tempo-traveller-side.webp (real Tempo Traveller, no people, 1200x546). 1.91:1 JPEG crop at social/2026-12-10-tempo-side-191x100.jpg on seo-memory. Caption does not claim it was taken in Trivandrum.
 - Facts used (guide + task facts): Kovalam about 15 km / 30 min, Poovar about 30 km / 1 hr, Poovar beach reached only by boat (Kerala Tourism, as cited in guide), 12/17/26 seater + Force Urbania, 24 hours with advance booking. No fares (no Trivandrum routes in the fare files).
 - Past posts read (Instagram, 14 days): group tempo vs cars, Munnar, Alleppey, TVM taxi.
-- Status: DRAFT sent to Anand, not published.
+- Status: Anand replied "Post" 10 Dec. PUBLISHED both. Instagram media id 18114251168217415. Facebook photo post id 1562241970716306_1703108508494293 (with photo).
 
 Instagram caption:
 Whole group landing at Trivandrum? Take one ride to the beach together. 🌴
