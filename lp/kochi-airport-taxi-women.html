@@ -20,7 +20,7 @@ lp_wa_intro: "Hi Anand, I need a Kochi Airport taxi. I am a woman traveller."
     <img class="lp-hero-img" src="/images/kochi-airport-taxi-banner-anand-innova-1000.webp" alt="Anand with an Innova Crysta ready for a Kochi Airport pickup" width="1000" height="499" fetchpriority="high">
   </picture>
   <div class="lp-wrap lp-hero-body">
-    <p class="lp-eyebrow">Cochin International Airport (COK) · 24/7</p>
+    <p class="lp-eyebrow">Cochin Airport (COK) · Private taxi · 24/7</p>
     <h1>A safe, pre-booked Kochi Airport taxi for women travellers</h1>
     <p class="lp-sub">Travelling alone, with friends or with family? Your driver is booked in advance and waits at arrivals with a name board. Flight tracked, courteous English-speaking driver, clean AC car.</p>
     <div class="lp-ctas">
@@ -29,7 +29,7 @@ lp_wa_intro: "Hi Anand, I need a Kochi Airport taxi. I am a woman traveller."
     </div>
     <p class="lp-note">Send your flight and drop place. Anand replies with your confirmed car and quote before you travel.</p>
     <ul class="lp-chips">
-      <li>Pre-booked, no roadside hailing</li><li>Flight tracking</li><li>Meet &amp; greet at arrivals</li><li>Day or night, 24/7</li>
+      <li>Private car, no sharing</li><li>Flight tracking</li><li>Meet &amp; greet at arrivals</li><li>Pets welcome</li><li>Tolls &amp; parking included</li>
     </ul>
   </div>
 </header>
@@ -62,12 +62,23 @@ lp_wa_intro: "Hi Anand, I need a Kochi Airport taxi. I am a woman traveller."
 </div></section>
 
 <section class="lp-s"><div class="lp-wrap">
-  <h2>Why women travellers book with us</h2>
+  <h2>Travel with peace of mind</h2>
   <ul class="lp-steps">
-    <li><b>•</b> Your car and driver are confirmed on WhatsApp before you land, so you never look for a taxi at night.</li>
-    <li><b>•</b> Door-to-door transfer to your hotel or home, including late-night and early-morning flights.</li>
-    <li><b>•</b> Share your booking details with family before you travel.</li>
+    <li><b>Pre-booked, never hailed.</b> Your car and driver are confirmed on WhatsApp before you land, so you never look for a taxi at night.</li>
+    <li><b>Private car only.</b> No sharing, no extra pickups. Just you, your family or friends.</li>
+    <li><b>Met at arrivals.</b> Your driver waits with a name board and tracks your flight, so late landings are not a problem.</li>
+    <li><b>Day or night, 24/7.</b> Late-night and early-morning flights are normal for us.</li>
+    <li><b>Door to door.</b> Straight to your hotel, home or station, with tolls and parking included in your quote.</li>
+    <li><b>Easy to share.</b> Send your booking details to family before you travel.</li>
+    <li><b>Clean AC cars and a courteous, English-speaking driver.</b></li>
   </ul>
+  <p class="lp-note" style="margin-top:10px"><a href="{{ wa_hero }}" data-loc="why_cta" style="color:#12753a;font-weight:700">Book on WhatsApp now</a></p>
+</div></section>
+
+<section class="lp-s"><div class="lp-wrap">
+  <h2>Travelling with your pet?</h2>
+  <p>Pets are welcome. Tell us your pet's size when you book, and we will arrange a car with enough space and plan a comfortable ride. Carry a travel crate or blanket if you can.</p>
+  <p><a href="https://wa.me/919400620615?text={{ 'Hi Anand, I am a woman traveller and I am travelling with a pet from Kochi Airport.' | uri_escape }}" data-loc="pet" data-car="pet" style="color:#12753a;font-weight:700">Ask about travelling with a pet</a></p>
 </div></section>
 
 <section class="lp-s"><div class="lp-wrap">
@@ -81,11 +92,14 @@ lp_wa_intro: "Hi Anand, I need a Kochi Airport taxi. I am a woman traveller."
 
 <section class="lp-s" id="book"><div class="lp-wrap">
   <h2>Request your pickup</h2>
+  <p class="lp-note">Reply on WhatsApp within minutes with your confirmed car and quote.</p>
   <form class="lp-form" onsubmit="return twaLpSubmit(event)">
     <label for="n">Your name</label><input id="n" name="name" data-label="Name" autocomplete="name" required>
     <label for="p">Mobile / WhatsApp number</label><input id="p" name="phone" data-label="Phone" type="tel" inputmode="tel" autocomplete="tel" required>
     <label for="f">Arrival date and flight (optional)</label><input id="f" name="flight" data-label="Arrival (date, flight)" placeholder="e.g. 14 Dec, 6E 123 at 9:40 pm">
     <label for="d">Where should we take you?</label><input id="d" name="drop" data-label="Drop place" placeholder="Hotel, town or address" required>
+    <label for="w">Who is travelling?</label>
+    <select id="w" name="who" data-label="Travelling"><option>Solo woman</option><option>Women group / friends</option><option>Family</option><option>With a pet</option></select>
     <label for="x">Passengers</label>
     <select id="x" name="pax" data-label="Passengers"><option>1–3</option><option>4–6</option><option>7 or more</option></select>
     <label for="c">Preferred car</label>
@@ -125,6 +139,9 @@ lp_wa_intro: "Hi Anand, I need a Kochi Airport taxi. I am a woman traveller."
 
 <section class="lp-s"><div class="lp-wrap">
   <h2>Quick answers</h2>
+  <details><summary>Is it safe to book as a woman travelling alone?</summary><p>Your booking is confirmed in advance on WhatsApp with your car and driver details, and your driver meets you at arrivals. Share the details with family before you travel.</p></details>
+  <details><summary>Can I bring my pet?</summary><p>Yes. Tell us the size of your pet when you book so we can send a suitable car.</p></details>
+  <details><summary>Is the car private?</summary><p>Yes. It is your own private taxi, with no sharing and no other passengers.</p></details>
   <details><summary>What if my flight is late?</summary><p>We track your flight, so your driver adjusts to the real landing time.</p></details>
   <details><summary>Are tolls and parking included?</summary><p>Yes. Tolls and airport parking are covered in your confirmed quote.</p></details>
   <details><summary>Can I go straight to Munnar, Alleppey or Thekkady?</summary><p>Yes. Tell us the destination and your quote is confirmed on WhatsApp.</p></details>
