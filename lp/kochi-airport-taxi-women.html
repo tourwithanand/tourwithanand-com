@@ -14,14 +14,36 @@ lp_wa_intro: "Hi Anand, I need a Kochi Airport taxi. I am a woman traveller."
   <a class="lp-top-call" href="tel:+919400620615" data-loc="header">Call +91 94006 20615</a>
 </div></div>
 
+<style>
+.lpw-banner{position:relative;background:#f7f5f0}
+.lpw-banner img{display:block;width:100%;height:auto;max-height:380px;object-fit:cover;object-position:50% 15%}
+.lpw-text{padding:18px 18px 0;max-width:1040px;margin:0 auto}
+.lpw-text h1{margin:0 0 6px}
+.lpw-tag{margin:0;color:#5b6270;font-weight:600;font-size:15px}
+@media(min-width:768px){
+.lpw-banner img{max-height:none;height:440px;object-position:50% 50%}
+.lpw-banner:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,40,.62) 0%,rgba(20,20,40,.35) 40%,rgba(20,20,40,0) 62%);pointer-events:none}
+.lpw-text{z-index:1;position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;padding:0 18px;pointer-events:none}
+.lpw-text>*{max-width:46%}
+.lpw-text h1{color:#fff;font-size:44px;text-shadow:0 2px 12px rgba(0,0,0,.55)}
+.lpw-text .lp-eyebrow{color:#ffe08a;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.lpw-tag{color:#fff;font-size:18px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+}
+</style>
 <header class="lp-hero">
-  <picture>
-    <source media="(max-width: 767px)" srcset="/images/kochi-airport-taxi-banner-anand-innova-800.webp" width="800" height="399">
-    <img class="lp-hero-img" src="/images/kochi-airport-taxi-banner-anand-innova-1000.webp" alt="Anand with an Innova Crysta ready for a Kochi Airport pickup" width="1000" height="499" fetchpriority="high">
-  </picture>
+  <div class="lpw-banner">
+    <picture>
+      <source media="(max-width: 767px)" srcset="/images/lp-women-kochi-airport-banner-mobile-800.webp" width="800" height="800">
+      <source media="(max-width: 1100px)" srcset="/images/lp-women-kochi-airport-banner-900.webp" width="900" height="450">
+      <img src="/images/lp-women-kochi-airport-banner-1400.webp" alt="Anand with two women guests beside a white Innova at Kochi Airport arrivals at dusk" width="1400" height="700" fetchpriority="high">
+    </picture>
+    <div class="lpw-text">
+      <p class="lp-eyebrow">Cochin Airport (COK) · Private taxi · 24/7</p>
+      <h1>Safe Kochi Airport taxi for women travellers</h1>
+      <p class="lpw-tag">Pre-booked. Private. Driver waiting at arrivals.</p>
+    </div>
+  </div>
   <div class="lp-wrap lp-hero-body">
-    <p class="lp-eyebrow">Cochin Airport (COK) · Private taxi · 24/7</p>
-    <h1>A safe, pre-booked Kochi Airport taxi for women travellers</h1>
     <p class="lp-sub">Travelling alone, with friends or with family? Your driver is booked in advance and waits at arrivals with a name board. Flight tracked, courteous English-speaking driver, clean AC car.</p>
     <div class="lp-ctas">
       <a class="lp-btn lp-btn-wa" href="{{ wa_hero }}" data-loc="hero">WhatsApp Anand now</a>
