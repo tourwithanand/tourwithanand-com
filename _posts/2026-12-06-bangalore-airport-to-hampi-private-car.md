@@ -2,7 +2,7 @@
 layout: default
 title: "Bangalore Airport to Hampi by Private Car: How to Plan the Trip"
 date: 2026-12-06 12:00:00 +0530
-last_modified_at: 2026-12-07 13:30:00 +0530
+last_modified_at: 2026-12-10 12:30:00 +0530
 description: "Landing in Bangalore and going to Hampi? Distance, drive time, route, where to stay, best season and what to send for a private car with driver quote."
 permalink: /blog/bangalore-airport-to-hampi-private-car/
 image: "/images/unesco-world-heritage-sites-south-india-map.webp"
@@ -170,7 +170,7 @@ chat_card_text: "Landing at Bangalore and heading to Hampi? Send me your dates a
 <li><strong>Idea 1:</strong> Bangalore airport, Hampi, return to Bangalore.</li>
 <li><strong>Idea 2:</strong> Bangalore airport, Hampi, then on to Tamil Nadu or Kerala, with a driver all the way.</li>
 </ul>
-<p>A guide can be arranged on request, mostly English-speaking for foreign travellers. The guide charge is separate from the car fare. For the wider picture, see our <a href="/south-india-tours/">South India tours</a> and <a href="/private-driver-kerala/">private driver service</a>. Travellers from the UK can read <a href="/kerala-tours-from-uk/">Kerala tours from the UK</a>, and the USA page is <a href="/kerala-tours-from-usa/">Kerala tours from the USA</a>. Planning Tamil Nadu temples too? Read <a href="/blog/chennai-airport-tamil-nadu-temple-tour-private-car/">Chennai airport to Tamil Nadu temples</a>.</p>
+<p>A guide can be arranged on request, mostly English-speaking for foreign travellers. The guide charge is separate from the car fare. For the wider picture, see our <a href="/south-india-tours/">South India tours</a> and <a href="/private-driver-kerala/">private driver service</a>. Travellers from the UK can read <a href="/kerala-tours-from-uk/">Kerala tours from the UK</a>, and the USA page is <a href="/kerala-tours-from-usa/">Kerala tours from the USA</a>. For other listed places, see <a href="/blog/unesco-world-heritage-sites-south-india-by-road/">UNESCO sites in South India by road</a>. Planning Tamil Nadu temples too? Read <a href="/blog/chennai-airport-tamil-nadu-temple-tour-private-car/">Chennai airport to Tamil Nadu temples</a>.</p>
 
 <h2 id="quote">What to Send for a Quote</h2>
 <ol>
