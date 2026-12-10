@@ -42,3 +42,33 @@
 - Facts used: Kovalam about 15 km / 30 min, Varkala about 45 km / 1 hr 15 min, Poovar about 30 km / 1 hr (site page), Trivandrum 24 hours with advance booking, direct provider / no middleman / no hidden charges. No fares: airport_fares.yml and sabarimala_fares.yml have no Trivandrum routes (the site page shows day rates, not used).
 - Connectors: facebook_organic, instagram, searchconsole connected. Search Console pull ran in background and had not returned when drafting; topic chosen from weekday plan. Past posts not read; last 4 posts were Munnar, arrival help, Alleppey, Kochi tempo.
 - Status: Anand replied "Post" 9 Dec. PUBLISHED both. Instagram media id 18435696196150925 (4:5 JPEG from seo-memory raw URL, alt text added). Facebook text post id 1562241970716306_1701942265277584 (text only, no photo).
+
+## 2026-12-10 (Thu) - Tempo Traveller from Trivandrum airport (Kovalam / Poovar groups)
+- Topic: promotes today's new guide (merged #99). Search Console 7d: "tempo traveller in trivandrum" 9 impr (pos ~18), "trivandrum tempo traveller" 6, "on rent in trivandrum" 5.
+- Link: https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/
+- Photo: https://tourwithanand.com/images/fleet/tempo-traveller-side.webp (real Tempo Traveller, no people, 1200x546). 1.91:1 JPEG crop at social/2026-12-10-tempo-side-191x100.jpg on seo-memory. Caption does not claim it was taken in Trivandrum.
+- Facts used (guide + task facts): Kovalam about 15 km / 30 min, Poovar about 30 km / 1 hr, Poovar beach reached only by boat (Kerala Tourism, as cited in guide), 12/17/26 seater + Force Urbania, 24 hours with advance booking. No fares (no Trivandrum routes in the fare files).
+- Past posts read (Instagram, 14 days): group tempo vs cars, Munnar, Alleppey, TVM taxi.
+- Status: DRAFT sent to Anand, not published.
+
+Instagram caption:
+Whole group landing at Trivandrum? Take one ride to the beach together. 🌴
+
+Kovalam is about 15 km (around 30 minutes). Poovar is about 30 km (around 1 hour). Tempo Traveller in 12, 17 and 26 seats, plus Force Urbania.
+
+Staying at a Poovar resort? Some are reached only by boat, so ask which jetty to use.
+
+Group guide: link in bio.
+
+#TempoTraveller #TrivandrumAirport #Kovalam #Poovar #KeralaTravel
+
+Facebook post:
+Flying into Trivandrum with family or friends? Keep everyone and their bags together in one Tempo Traveller.
+
+Kovalam is about 15 km from the airport (around 30 minutes). Poovar is about 30 km (around 1 hour). We have 12, 17 and 26 seaters, plus Force Urbania. Our Trivandrum service runs 24 hours with advance booking.
+
+Tip: some Poovar places are reached only by boat, so ask your resort which jetty to use.
+
+Group guide: https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/
+
+Send your group size, bags and flight time on WhatsApp: +91 94006 20615
