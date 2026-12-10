@@ -374,3 +374,8 @@ Note: the UNESCO map image has two pins numbered 9 (cosmetic; fix when the map i
 Evening: Part A improve (not Tempo Trivandrum).
 
 Update: Anand said "Merge 104"; merged (squash, 1c78fd9) 10 Dec. Next: Request indexing for https://tourwithanand.com/blog/unesco-world-heritage-sites-south-india-by-road/ . Experiment score from 31 Dec.
+
+## 2026-12-10 (Thu) - EVENING run - Taxi Trivandrum (arrival guide, improve)
+Earlier today: morning Tempo Trivandrum (#99), midday Part B (#104), both merged. 0 SEO PRs waiting at start (#79 ads tag open).
+Done: PR #105 https://github.com/tourwithanand/tourwithanand-com/pull/105 - /blog/trivandrum-airport-arrival-guide/: title/description, USP + top WhatsApp button, station/bus stand/airport drop section, 2 FAQs. Waiting for 'merge 105'; then Request indexing for that URL.
+Next (11 Dec improve): uber guide /blog/uber-ola-taxi-kochi-airport/ (106 impr, pos 7.9, 0 clicks) - title/description.
