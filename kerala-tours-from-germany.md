@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-11
 layout: country_page
 country: germany
 title: "Kerala Tours from Germany | Private Driver"

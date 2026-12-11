@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-11
 layout: country_page
 country: uk
 title: Kerala Tours from the UK | Private Driver
