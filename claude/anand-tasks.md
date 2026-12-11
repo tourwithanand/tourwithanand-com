@@ -133,3 +133,5 @@ Same message works for kalari schools, cooking-class hosts and safari lodges (ch
 11 Dec (Anand): "Merge 106" done; duplicate pages confirmed (task 2 done). Open: Request indexing for #106 URLs; partner message; houseboat booking question.
 
 11 Dec (Anand, "All three merged and indexed given url"): DONE - Request indexing for /south-india-tours/, /private-driver-kerala/, /kerala-tours-from-uk/, /blog/trivandrum-airport-arrival-guide/. Do NOT ask again. (/blog/unesco-world-heritage-sites-south-india-by-road/ was in the morning list - not separately confirmed.) Open: houseboat question, partner message, review requests, Bing Places.
+
+11 Dec (Anand, "indexing done"): DONE - Request indexing for https://tourwithanand.com/blog/ooty-toy-train-by-private-car/ (PR #109). Do NOT ask again.
