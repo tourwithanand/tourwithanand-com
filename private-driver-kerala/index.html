@@ -3,8 +3,8 @@ layout: default
 title: "Private Driver in Kerala & South India | Car with Driver – Tour With Anand"
 description: "Hire a private car with an English-speaking driver in Kerala and South India. Kochi Airport pickup, custom itineraries, one fixed all-inclusive price. Personally arranged by Anand."
 permalink: /private-driver-kerala/
-last_modified_at: 2026-12-08
-wa_text: "Hello Anand, I would like a private car with driver in Kerala."
+last_modified_at: 2026-12-11
+wa_text: "Hello Anand, I would like a private car with driver. Travellers: __ , bags: __ , dates: __ , arrival airport and flight: __ , places: __ ."
 chat_card_text: "Need a private driver for Kerala or South India? Tell me your dates and places on WhatsApp and I'll send a plan and one fixed price."
 ---
 {% assign wa_link = "https://wa.me/919400620615?text=" | append: page.wa_text | uri_escape %}
@@ -18,7 +18,7 @@ chat_card_text: "Need a private driver for Kerala or South India? Tell me your d
       "@id": "{{ site.url }}{{ page.url }}#service",
       "name": "Private car with driver in Kerala and South India",
       "serviceType": "Private chauffeur / car with driver",
-      "description": {{ page.description | jsonify }},
+      "description": {{ page.description | append: " Direct provider: no middleman, no commission, no hidden charges." | jsonify }},
       "url": "{{ site.url }}{{ page.url }}",
       "areaServed": [ { "@type": "State", "name": "Kerala" }, { "@type": "State", "name": "Tamil Nadu" }, { "@type": "State", "name": "Karnataka" } ],
       "provider": {
@@ -40,10 +40,10 @@ chat_card_text: "Need a private driver for Kerala or South India? Tell me your d
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Do your drivers speak English?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our drivers speak English, and Anand plans every trip with you in English on WhatsApp or a video call." } },
-        { "@type": "Question", "name": "What is included in the price?", "acceptedAnswer": { "@type": "Answer", "text": "Your quote is one fixed, all-inclusive price for the car and driver, with tolls, parking and driver allowance included. Exact fares depend on your route, dates, vehicle and group size." } },
+        { "@type": "Question", "name": "What is included in the price?", "acceptedAnswer": { "@type": "Answer", "text": "Your quote is one fixed price for the car and driver, including everything you ask us to include, such as tolls, parking and driver allowance. A guide is a separate extra charge. Exact fares depend on your route, dates, vehicle and group size." } },
         { "@type": "Question", "name": "Can you pick me up at Kochi Airport?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We track your flight and your driver waits at the arrivals exit with your name on a board, 24/7, with no extra charge if your flight is delayed." } },
         { "@type": "Question", "name": "Can I see the car and driver before I book?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Video call us on Google Meet or WhatsApp to see the car and talk to the driver before you confirm." } },
-        { "@type": "Question", "name": "Do you drive outside Kerala?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We plan custom trips across South India, including Tamil Nadu and Karnataka, starting from Kochi or Trivandrum." } }
+        { "@type": "Question", "name": "Do you drive outside Kerala?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We plan custom trips across South India, including Tamil Nadu and Karnataka. Tours can start at Kochi or Trivandrum, and we can also pick you up at Chennai, Bangalore, Madurai, Trichy or Calicut airport." } }
       ]
     }
   ]
@@ -56,7 +56,7 @@ chat_card_text: "Need a private driver for Kerala or South India? Tell me your d
       <nav class="ct-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Private Driver</span></nav>
       <span class="ct-eyebrow">Your private chauffeur in South India</span>
       <h1>Private Driver in Kerala &amp; South India</h1>
-      <p class="ct-intro">Your own car and English-speaking driver for as many days as you need. Anand plans the route with you, your driver meets you at the airport, and you travel at your pace for one fixed, all-inclusive price.</p>
+      <p class="ct-intro">Your own car and English-speaking driver for as many days as you need. Anand plans the route with you, your driver meets you at the airport, and you travel at your pace for one fixed, all-inclusive price. We are direct providers: no middleman, no commission, no hidden charges.</p>
       <div class="ct-ctas">
         <a href="{{ wa_link }}" class="luxury-btn" data-track="whatsapp_click" data-src="private_driver_hero">Get a Quote on WhatsApp</a>
         <a href="tel:+919400620615" class="luxury-btn-outline" data-track="call_click" data-src="private_driver_hero">Call +91 94006 20615</a>
@@ -80,7 +80,7 @@ chat_card_text: "Need a private driver for Kerala or South India? Tell me your d
     <h2>What You Get</h2>
     <ul class="ct-why">
       <li><strong>Your own car and driver.</strong> Not a shared tour or a bus: the car waits for you, and the day follows your plan.</li>
-      <li><strong>One fixed price.</strong> Tolls, parking and driver allowance are included in your quote, so there are no surprises in rupees.</li>
+      <li><strong>One fixed price.</strong> Tell us what to include (tolls, parking, driver allowance and so on) and it is in your written quote, so there are no surprises in rupees.</li>
       <li><strong>A personal welcome.</strong> Your driver is at the arrivals exit before you land, with your name on a board. Anand personally looks after every guest.</li>
       <li><strong>Meet your driver first.</strong> Video call us on Google Meet or WhatsApp, see the car and talk to the driver before you confirm.</li>
       <li><strong>One point of contact.</strong> Anand answers your questions on WhatsApp from your first message to your final drop.</li>
@@ -95,6 +95,8 @@ chat_card_text: "Need a private driver for Kerala or South India? Tell me your d
       <li><strong>Confirm and relax.</strong> We track your flight, meet you at the airport and drive you through your trip.</li>
     </ol>
   </section>
+
+  {% include tour-trust.html wa=wa_link src="private_driver_trust" %}
 
   <section class="ct-section">
     <h2>Where We Drive</h2>
@@ -123,10 +125,10 @@ chat_card_text: "Need a private driver for Kerala or South India? Tell me your d
     <h2>Questions</h2>
     <div class="ct-faq">
       <details open><summary>Do your drivers speak English?</summary><p>Yes. Our drivers speak English, and Anand plans every trip with you in English on WhatsApp or a video call.</p></details>
-      <details><summary>What is included in the price?</summary><p>Your quote is one fixed, all-inclusive price for the car and driver, with tolls, parking and driver allowance included. Exact fares depend on your route, dates, vehicle and group size.</p></details>
+      <details><summary>What is included in the price?</summary><p>Your quote is one fixed price for the car and driver, including everything you ask us to include, such as tolls, parking and driver allowance. A guide is a separate extra charge. Exact fares depend on your route, dates, vehicle and group size.</p></details>
       <details><summary>Can you pick me up at Kochi Airport?</summary><p>Yes. We track your flight and your driver waits at the arrivals exit with your name on a board, 24/7, with no extra charge if your flight is delayed. See our <a href="/taxi/kochi-airport/">Kochi Airport taxi</a> page.</p></details>
       <details><summary>Can I see the car and driver before I book?</summary><p>Yes. Video call us on Google Meet or WhatsApp to see the car and talk to the driver before you confirm.</p></details>
-      <details><summary>Do you drive outside Kerala?</summary><p>Yes. We plan custom trips across South India, including Tamil Nadu and Karnataka, starting from Kochi or Trivandrum.</p></details>
+      <details><summary>Do you drive outside Kerala?</summary><p>Yes. We plan custom trips across South India, including Tamil Nadu and Karnataka. Tours can start at Kochi or Trivandrum, and we can also pick you up at Chennai, Bangalore, Madurai, Trichy or Calicut airport.</p></details>
     </div>
   </section>
 
