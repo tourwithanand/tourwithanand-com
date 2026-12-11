@@ -1,5 +1,9 @@
 ---
-layout: taxi_page
+layout: redirect
+# Duplicate of the page below (owner confirmed 11 Dec 2026)
+redirect_to: /taxi/kochi-airport-to-holiday-inn-kochi/
+canonical_url: https://tourwithanand.com/taxi/kochi-airport-to-holiday-inn-kochi/
+sitemap: false
 from_slug: "kochi-airport"
 from_location: "Kochi Airport"
 to_slug: "holiday-inn-cochin"

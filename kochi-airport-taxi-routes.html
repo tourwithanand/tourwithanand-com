@@ -32,7 +32,7 @@ chat_card_text: "Don't see your destination? Tell me where you're going on Whats
       <h2>All taxi routes, A&ndash;Z</h2>
       <p class="centered-subtext">Every route page includes the distance, travel time, suggested vehicle and a one-tap WhatsApp quote.</p>
       <ul class="rh-list">
-        {% assign all_routes = site.taxi_routes | sort: "to_location" %}
+        {% assign all_routes = site.taxi_routes | where_exp: "r", "r.redirect_to == nil" | sort: "to_location" %}
         {% for r in all_routes %}
         <li><a href="{{ r.url }}">{{ r.from_location }} to {{ r.to_location }}</a><span class="rh-meta">{{ r.distance_km }} km &middot; {{ r.travel_time }}</span></li>
         {% endfor %}

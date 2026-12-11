@@ -633,7 +633,7 @@ seo_keywords: "kochi airport taxi, cochin airport taxi, kochi airport taxi servi
     </div>
     <label for="ap-more-routes" class="ap-more-btn twa-m-hide"><span class="ap-more-open">See all routes (23)</span><span class="ap-more-close">Show fewer routes</span></label>
 
-    {% assign kochi_routes = site.taxi_routes | where: "from_slug", "kochi-airport" %}
+    {% assign kochi_routes = site.taxi_routes | where: "from_slug", "kochi-airport" | where_exp: "r", "r.redirect_to == nil" %}
     <details class="ap-routes twa-m-hide">
       <summary>View all {{ kochi_routes.size | minus: apf.route_table_hide.size }} Kochi Airport taxi routes (hotels, hospitals, temples &amp; more)</summary>
       <div class="ap-table-wrap">
