@@ -20,3 +20,4 @@
 - 10 Dec morning (Tempo Trivandrum): PR #99 Kovalam/Poovar group guide. Midday: Part B (UNESCO by road). Evening: Part A improve (not Tempo Trivandrum). Social idea: group airport pickup for Kovalam/Poovar once #99 is live.
 - 10 Dec midday (Part B): PR #104 UNESCO sites by road. Next Part B: UK/USA page upgrades. Social idea: 'Bangalore or Chennai? Which airport for which UNESCO sites' once #104 is live.
 - 10 Dec evening (Taxi Trivandrum): PR #105 arrival guide. Next Kochi taxi (11 Dec): uber guide title (0 clicks at pos 7.9).
+- 11 Dec morning (Part B): PR #106 trust + FAQ blocks on foreign-tour pages (rollout row 2). Midday: Part A improve - uber guide title (pos 7.9, 0 clicks) as planned. Sat 12 Dec new content: houseboat pillar (rollout row 4; ask whether we arrange the houseboat booking), then Nilgiri toy train. Social idea: "What to send us for a South India tour quote".

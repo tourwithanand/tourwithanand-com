@@ -379,3 +379,23 @@ Update: Anand said "Merge 104"; merged (squash, 1c78fd9) 10 Dec. Next: Request i
 Earlier today: morning Tempo Trivandrum (#99), midday Part B (#104), both merged. 0 SEO PRs waiting at start (#79 ads tag open).
 Done: PR #105 https://github.com/tourwithanand/tourwithanand-com/pull/105 - /blog/trivandrum-airport-arrival-guide/: title/description, USP + top WhatsApp button, station/bus stand/airport drop section, 2 FAQs. Waiting for 'merge 105'; then Request indexing for that URL.
 Next (11 Dec improve): uber guide /blog/uber-ola-taxi-kochi-airport/ (106 impr, pos 7.9, 0 clicks) - title/description.
+
+## 2026-12-11 (Fri) - MORNING run - improve day (Part B foreign tours)
+Data: export of 10 Dec (1-7 Dec vs 24-30 Nov). SEO PRs open at start: #105 (plus #79 ads tag).
+
+| Segment | Impr (this/last) | Clicks | Best position |
+|---|---|---|---|
+| Taxi Kochi | 149 / 109 | 0 / 0 | amrita distance 4.5 |
+| Tempo Kochi | 8 / 0 | 0 / 0 | /tempo-traveller-ernakulam/ page 16.8 |
+| Taxi Trivandrum | 34 / 27 | 0 / 0 | airport taxi trivandrum 66.2 |
+| Tempo Trivandrum | 31 / 8 | 0 / 0 (page: 1 click) | 12 seater 10.5 |
+| Foreign tour pages | 73 / n.a. | 3 | UK page 6.8; target countries 28d: UK 22, US 21, UAE 10, AU 8 |
+
+Organic Search enquiries: 4 vs 23 (WA 3 vs 18, call 1 vs 3); organic sessions 26. All events: WA 89/95, call 19/16, form_start 18/29. Paid + Referral make up most.
+Top queries: erumeli spot booking 69 (8.4), honeymoon kochi 17, cochin airport taxi 16, kochi airport taxi 11, munnar taxi fare 10.
+Top pages by clicks: / 10, sabarimala booking guide 2, then amrita, tempo TVM, is-kerala-safe 1. Impr with 0 clicks: uber guide 106 (7.9), /taxi/kochi-airport/ 89, TVM arrival guide 74.
+8-20: erumeli spot booking, tempo TVM queries, vandiperiyar spot booking, amrita hospital distance.
+Experiments: none due (first 17 Dec). Learnings: nothing new.
+Done: PR #106 https://github.com/tourwithanand/tourwithanand-com/pull/106 - foreign-tour pages. Rollout tracker row 2 = In progress, row 18 = Done. consolidation-candidates.md created (3 duplicate pairs, asked Anand). Check: python-liquid render, JSON-LD, links, 390px. No Jekyll build.
+Observation to watch: organic enquiries fell 23 -> 4 week on week (mostly /, /taxi/kochi-airport/ in 28d) while organic sessions are ~26; the previous week may be unusual - check next week.
+Open questions: houseboat booking arranged by us? Trivandrum one-way fares (open).

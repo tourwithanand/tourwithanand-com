@@ -119,3 +119,13 @@ Still open (not re-asked today): Trivandrum one-way fares; Trivandrum airport ph
 Question asked 10 Dec: Trivandrum one-way fares (Kovalam, Varkala, Kanyakumari).
 
 10 Dec (Anand, verbatim "I just indexed"): DONE - Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/. Do NOT ask again. (Rentals page indexing not separately confirmed.) Still open: 3 hotel link requests, 3 review requests, Trivandrum one-way fares.
+
+## Given 11 Dec (waiting for confirmation)
+1. Reply 'merge 106', then Request indexing for https://tourwithanand.com/south-india-tours/ , /private-driver-kerala/ , /kerala-tours-from-uk/ , /kerala-tours-from-usa/ ; also still open: /blog/unesco-world-heritage-sites-south-india-by-road/ and (after 'merge 105') /blog/trivandrum-airport-arrival-guide/
+2. Reply 'yes redirect' for the 3 duplicate route pages (consolidation-candidates.md)
+3. Send the Ayurveda centre partner message (below) to one centre you know near Kumarakom or Kovalam
+Question: do you drive guests to a houseboat jetty (Alleppey/Kumarakom) - do you also arrange the houseboat booking? (needed for the houseboat pillar, 12 Dec)
+
+### Partner outreach draft (rollout tracker, 11 Dec) - Anand sends, Claude never contacts anyone
+"Hello, this is Anand from Tour With Anand, Kochi (airport taxi and private tours). Some of our guests ask about Ayurveda treatments. Would you like to work together? We can bring guests to your centre and mention you on our website tourwithanand.com. Could you tell me your treatments, your certification, and how you would like bookings? Thank you."
+Same message works for kalari schools, cooking-class hosts and safari lodges (change the activity).
