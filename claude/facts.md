@@ -56,3 +56,4 @@
 - 9 Dec (Anand, verbatim "no issue Tour with anand can mention - stark is company registered name"): "Stark Travels" is the registered company name behind Tour With Anand. The Tripadvisor review by Akhil Kumar (Jan 2025, Munnar, booked via Stark Travels) may be mentioned/quoted on the site with a Tripadvisor link (short quote, credit "Tripadvisor review, Jan 2025"). Registered name may be used in "about"/legal-name facts (e.g. schema legalName) - confirm exact spelling ("Stark Travels") before adding.
 
 - 9 Dec 2026 (Anand): Cowboy Dorms is NOT a "sister business". It is another business/entity of Anand. Always say "our other business" (never "sister"). Fixed on the site in PR #98.
+- 11 Dec (Anand, verbatim "Yes they are duplicate"): forte-kochi = fort-kochi, ernakulam-south-railway = ernakulam-junction, holiday-inn-cochin = holiday-inn-kochi. Redirect approved (PR #107). Ernakulam South distance 30 vs 35 km not answered; kept page says 30.

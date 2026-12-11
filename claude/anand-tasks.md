@@ -129,3 +129,5 @@ Question: do you drive guests to a houseboat jetty (Alleppey/Kumarakom) - do you
 ### Partner outreach draft (rollout tracker, 11 Dec) - Anand sends, Claude never contacts anyone
 "Hello, this is Anand from Tour With Anand, Kochi (airport taxi and private tours). Some of our guests ask about Ayurveda treatments. Would you like to work together? We can bring guests to your centre and mention you on our website tourwithanand.com. Could you tell me your treatments, your certification, and how you would like bookings? Thank you."
 Same message works for kalari schools, cooking-class hosts and safari lodges (change the activity).
+
+11 Dec (Anand): "Merge 106" done; duplicate pages confirmed (task 2 done). Open: Request indexing for #106 URLs; partner message; houseboat booking question.
