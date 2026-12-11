@@ -12,6 +12,12 @@ with open("_data/routes.csv", mode='r', encoding='utf-8') as f:
     for row in reader:
         filename = f"{output_dir}/{row['from_slug']}-to-{row['to_slug']}-taxi.md"
         
+        # Keep pages that were turned into redirects (duplicates)
+        if os.path.exists(filename):
+            with open(filename, encoding="utf-8") as existing:
+                if "redirect_to:" in existing.read():
+                    continue
+
         with open(filename, "w", encoding="utf-8") as out:
             out.write("---\n")
             out.write("layout: taxi_page\n") 
