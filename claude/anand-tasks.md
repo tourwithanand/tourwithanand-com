@@ -131,3 +131,5 @@ Question: do you drive guests to a houseboat jetty (Alleppey/Kumarakom) - do you
 Same message works for kalari schools, cooking-class hosts and safari lodges (change the activity).
 
 11 Dec (Anand): "Merge 106" done; duplicate pages confirmed (task 2 done). Open: Request indexing for #106 URLs; partner message; houseboat booking question.
+
+11 Dec (Anand, "All three merged and indexed given url"): DONE - Request indexing for /south-india-tours/, /private-driver-kerala/, /kerala-tours-from-uk/, /blog/trivandrum-airport-arrival-guide/. Do NOT ask again. (/blog/unesco-world-heritage-sites-south-india-by-road/ was in the morning list - not separately confirmed.) Open: houseboat question, partner message, review requests, Bing Places.
