@@ -411,3 +411,5 @@ Done: PR #109 https://github.com/tourwithanand/tourwithanand-com/pull/109 - guid
 Checked: JSON-LD, internal links, 390px. No Jekyll build (rubygems blocked). Train times re-check by 1 Mar 2027 (holiday specials end).
 Open: confirm driver can meet guests at the other station; we say we do not sell train tickets.
 Evening: Part A improve - uber guide title (pos 7.9, 0 clicks). Do not touch Ooty/UNESCO pages again today.
+
+Update 11 Dec: Anand said "Merge 109" - merged (squash, e379ec9), Pages build and IndexNow ping succeeded. Experiment #109 score from 1 Jan 2027. Next: Request indexing for https://tourwithanand.com/blog/ooty-toy-train-by-private-car/ . 0 SEO PRs waiting.
