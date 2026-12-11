@@ -51,3 +51,5 @@
 - 2026-12-10 (evening) PR #105: /blog/trivandrum-airport-arrival-guide/ title/description, station section, top CTA, 2 FAQs. Target: station/Thampanoor distance queries, "taxi to trivandrum airport". Before (1-7 Dec): page 74 impr / pos 18.3 / 0 clicks; "taxi to trivandrum airport" 28d 2 impr pos 12; "trivandrum airport to railway station distance" 1 impr pos 27; no enquiries listed for page. Score 21 days after merge.
 
 - 2026-12-11 PR #106: trust/quote block, USP, FAQ + schema, arrival-airport links on 10 country pages, /south-india-tours/, /private-driver-kerala/. Target: country queries ("kerala tours from uk/usa/germany") and enquiries on these pages. Before (1-7 Dec): Part B pages ~73 impr / 3 clicks per week; /south-india-tours/ 5 impr pos 6.6; UK 5 impr pos 6.8; USA 5 / 29.8; Germany 5 / 26.2 / 1 click; private-driver 3 / 19.7; no Organic Search enquiries on them in 28d. Score 21 days after merge.
+
+- 2026-12-11 PR #107: redirected forte-kochi, ernakulam-south-railway, holiday-inn-cochin pages to the kept pages (0 impr before, as were targets). Score 1 Jan 2027: do the kept pages get impressions?

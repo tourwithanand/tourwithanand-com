@@ -402,3 +402,5 @@ Open questions: houseboat booking arranged by us? Trivandrum one-way fares (open
 
 Update: Anand said "Merge 105"; merged (squash, b62f375). Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-arrival-guide/ . Experiment score 21 days after merge.
 Update 11 Dec (live chat): "Merge 106" - merged (squash, f4716b9), Pages build succeeded. Rollout row 2 = Done. Anand confirmed the 3 duplicate pairs; PR #107 opened (redirects), waiting for 'merge 107'. Experiment #106 score from 1 Jan 2027.
+
+Update 11 Dec: "Merge 107" - merged (squash, 60926a3), Pages build succeeded. 3 duplicate pages now redirect. 0 SEO PRs waiting.
