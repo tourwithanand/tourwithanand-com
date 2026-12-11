@@ -80,7 +80,7 @@ Send your group size, bags and flight time on WhatsApp: +91 94006 20615
 - Facts used: 24-hour pickup, Pamba drive 4 to 5 hours, round trip from Rs 7,500 sedan (sabarimala_fares.yml), return pickup 5 hours notice, darshan slot at sabarimalaonline.org.
 - Past Instagram posts read: no Sabarimala-only post in 14 days. Search Console 7d (arrived after sending): "erumeli spot booking time" 52 impr pos 8.7, idea for a later Friday post; draft unchanged.
 - Note for site runs: sabarimala_fares.yml says operator "Stark Holidays", facts.md says "Stark Travels" - confirm with Anand before changing.
-- Status: DRAFT sent to Anand, not published.
+- Status: Anand replied "Post" 11 Dec. PUBLISHED both. Instagram media id 17897957544617888. Facebook photo post id 1562241970716306_1704303435041467.
 
 Instagram caption:
 Landing in Kochi at night for Sabarimala? 🙏
