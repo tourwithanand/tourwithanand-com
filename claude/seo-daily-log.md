@@ -413,3 +413,9 @@ Open: confirm driver can meet guests at the other station; we say we do not sell
 Evening: Part A improve - uber guide title (pos 7.9, 0 clicks). Do not touch Ooty/UNESCO pages again today.
 
 Update 11 Dec: Anand said "Merge 109" - merged (squash, e379ec9), Pages build and IndexNow ping succeeded. Experiment #109 score from 1 Jan 2027. Next: Request indexing for https://tourwithanand.com/blog/ooty-toy-train-by-private-car/ . 0 SEO PRs waiting.
+
+## 2026-12-11 (Fri) - EVENING run - Taxi Kochi (Uber/Ola guide, improve)
+Earlier today: morning Part B (#106, #107), midday Part B indirect (#109), all merged. 0 SEO PRs waiting at start (#79 ads tag open).
+Done: PR #110 https://github.com/tourwithanand/tourwithanand-com/pull/110. Waiting for 'merge 110'; then Request indexing for https://tourwithanand.com/blog/uber-ola-taxi-kochi-airport/
+Checked: JSON-LD, python-liquid render, 390px. No Jekyll build. Uber city page read 11 Dec; Uber airport + CIAL pages did not load (wording unchanged, re-check later).
+Note for a later run: the "vs App-Based Cabs" block on /taxi/kochi-airport/ has claims about Ola/Uber (cancellations, hygiene, extra tolls) and "100% guaranteed pickup" with no source in facts.md - ask Anand before rewording.
