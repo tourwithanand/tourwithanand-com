@@ -399,3 +399,5 @@ Experiments: none due (first 17 Dec). Learnings: nothing new.
 Done: PR #106 https://github.com/tourwithanand/tourwithanand-com/pull/106 - foreign-tour pages. Rollout tracker row 2 = In progress, row 18 = Done. consolidation-candidates.md created (3 duplicate pairs, asked Anand). Check: python-liquid render, JSON-LD, links, 390px. No Jekyll build.
 Observation to watch: organic enquiries fell 23 -> 4 week on week (mostly /, /taxi/kochi-airport/ in 28d) while organic sessions are ~26; the previous week may be unusual - check next week.
 Open questions: houseboat booking arranged by us? Trivandrum one-way fares (open).
+
+Update: Anand said "Merge 105"; merged (squash, b62f375). Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-arrival-guide/ . Experiment score 21 days after merge.
