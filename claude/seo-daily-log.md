@@ -404,3 +404,10 @@ Update: Anand said "Merge 105"; merged (squash, b62f375). Next: Request indexing
 Update 11 Dec (live chat): "Merge 106" - merged (squash, f4716b9), Pages build succeeded. Rollout row 2 = Done. Anand confirmed the 3 duplicate pairs; PR #107 opened (redirects), waiting for 'merge 107'. Experiment #106 score from 1 Jan 2027.
 
 Update 11 Dec: "Merge 107" - merged (squash, 60926a3), Pages build succeeded. 3 duplicate pages now redirect. 0 SEO PRs waiting.
+
+## 2026-12-11 (Fri) - MIDDAY run - Part B indirect search (Nilgiri toy train, new content)
+Earlier today: morning Part B foreign-tour pages (#106, #107 merged). 0 SEO PRs waiting at start (#79 ads tag open).
+Done: PR #109 https://github.com/tourwithanand/tourwithanand-com/pull/109 - guide /blog/ooty-toy-train-by-private-car/ + Ooty taxi route box, UNESCO guide link, llms.txt. Rollout row 5 = In progress (pillar drafted; 2 supporting posts left). Waiting for 'merge 109'.
+Checked: JSON-LD, internal links, 390px. No Jekyll build (rubygems blocked). Train times re-check by 1 Mar 2027 (holiday specials end).
+Open: confirm driver can meet guests at the other station; we say we do not sell train tickets.
+Evening: Part A improve - uber guide title (pos 7.9, 0 clicks). Do not touch Ooty/UNESCO pages again today.

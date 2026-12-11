@@ -53,3 +53,5 @@
 - 2026-12-11 PR #106: trust/quote block, USP, FAQ + schema, arrival-airport links on 10 country pages, /south-india-tours/, /private-driver-kerala/. Target: country queries ("kerala tours from uk/usa/germany") and enquiries on these pages. Before (1-7 Dec): Part B pages ~73 impr / 3 clicks per week; /south-india-tours/ 5 impr pos 6.6; UK 5 impr pos 6.8; USA 5 / 29.8; Germany 5 / 26.2 / 1 click; private-driver 3 / 19.7; no Organic Search enquiries on them in 28d. Score 21 days after merge.
 
 - 2026-12-11 PR #107: redirected forte-kochi, ernakulam-south-railway, holiday-inn-cochin pages to the kept pages (0 impr before, as were targets). Score 1 Jan 2027: do the kept pages get impressions?
+
+- 2026-12-11 (midday) PR #109: new guide /blog/ooty-toy-train-by-private-car/ + box on /taxi/kochi-airport-to-ooty/. Target: "ooty toy train", "mettupalayam to ooty toy train", "kochi to ooty by car". Before (28d export of 10 Dec): guide did not exist; no Ooty/toy-train queries in query_page_28d; enquiries 0. Score 21 days after merge. Re-check train times by 1 Mar 2027.
