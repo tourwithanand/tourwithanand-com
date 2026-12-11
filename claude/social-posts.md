@@ -78,7 +78,7 @@ Send your group size, bags and flight time on WhatsApp: +91 94006 20615
 - Link: https://tourwithanand.com/blog/sabarimala-late-night-arrival-kochi-airport/
 - Photo: https://tourwithanand.com/images/sabarimala-guests-selfie-ertiga-kochi-airport.webp (real, 900x675, guests visible; already on the site, Anand OK'd publishing 7 Dec). JPEG 4:3 copy at social/2026-12-11-sabarimala-selfie-4x3.jpg on seo-memory.
 - Facts used: 24-hour pickup, Pamba drive 4 to 5 hours, round trip from Rs 7,500 sedan (sabarimala_fares.yml), return pickup 5 hours notice, darshan slot at sabarimalaonline.org.
-- Past Instagram posts read: no Sabarimala-only post in 14 days. Search Console pull still running at drafting time.
+- Past Instagram posts read: no Sabarimala-only post in 14 days. Search Console 7d (arrived after sending): "erumeli spot booking time" 52 impr pos 8.7, idea for a later Friday post; draft unchanged.
 - Note for site runs: sabarimala_fares.yml says operator "Stark Holidays", facts.md says "Stark Travels" - confirm with Anand before changing.
 - Status: DRAFT sent to Anand, not published.
 
