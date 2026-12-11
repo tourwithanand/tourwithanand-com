@@ -165,3 +165,14 @@ alleppey:
       a: "Our airport taxi is available 24 hours, so we can pick you up at any time. Houseboats usually do not take guests at night, so most travellers sleep at a hotel first and board the next morning. Ask your houseboat operator for its check-in time."
     - q: "Can I combine Alleppey with Munnar or Thekkady?"
       a: "Yes. One car with a driver can cover Kochi Airport, Alleppey, Munnar, Thekkady and a drop back to the airport. Message us your dates and we will suggest a plan."
+
+ooty:
+  quick_heading: "Kochi Airport to Ooty: can I add the toy train?"
+  quick_answer: "Yes. The Nilgiri toy train runs between Mettupalayam and Ooty, and Mettupalayam is on the road from Kochi. You ride the train while the car takes your luggage up and meets you. The morning train leaves early, so plan a night near Mettupalayam. We are direct providers: no middleman, no commission, no hidden charges."
+  wa_text: "Hi Anand, I need a taxi from Kochi Airport to Ooty. People: __ Bags: __ Date and flight: __ Toy train ride wanted: __"
+  cta: "Ask about Ooty and the toy train on WhatsApp"
+  links:
+    - text: "Ooty toy train by private car: train times and planning"
+      url: "/blog/ooty-toy-train-by-private-car/"
+    - text: "UNESCO sites in South India by road"
+      url: "/blog/unesco-world-heritage-sites-south-india-by-road/"
