@@ -72,3 +72,34 @@ Tip: some Poovar places are reached only by boat, so ask your resort which jetty
 Group guide: https://tourwithanand.com/blog/trivandrum-airport-to-kovalam-poovar-tempo-traveller/
 
 Send your group size, bags and flight time on WhatsApp: +91 94006 20615
+
+## 2026-12-11 (Fri) - Sabarimala from Kochi airport (late-night arrivals)
+- Topic: night arrival at Kochi for Sabarimala; promotes the 9 Dec guide.
+- Link: https://tourwithanand.com/blog/sabarimala-late-night-arrival-kochi-airport/
+- Photo: https://tourwithanand.com/images/sabarimala-guests-selfie-ertiga-kochi-airport.webp (real, 900x675, guests visible; already on the site, Anand OK'd publishing 7 Dec). JPEG 4:3 copy at social/2026-12-11-sabarimala-selfie-4x3.jpg on seo-memory.
+- Facts used: 24-hour pickup, Pamba drive 4 to 5 hours, round trip from Rs 7,500 sedan (sabarimala_fares.yml), return pickup 5 hours notice, darshan slot at sabarimalaonline.org.
+- Past Instagram posts read: no Sabarimala-only post in 14 days. Search Console pull still running at drafting time.
+- Note for site runs: sabarimala_fares.yml says operator "Stark Holidays", facts.md says "Stark Travels" - confirm with Anand before changing.
+- Status: DRAFT sent to Anand, not published.
+
+Instagram caption:
+Landing in Kochi at night for Sabarimala? 🙏
+
+We pick you up at the airport 24 hours a day. The drive to Pamba takes about 4 to 5 hours, so you can start right away or rest first.
+
+Round trip to Pamba from Rs 7,500 (sedan). Book your darshan slot before you fly.
+
+Night arrival guide: link in bio.
+
+#Sabarimala #SwamiyeSaranamAyyappa #KochiAirport #SabarimalaYatra #KeralaPilgrimage
+
+Facebook post:
+Flying into Kochi late at night for Sabarimala? Our airport taxi runs 24 hours.
+
+The drive to Pamba takes about 4 to 5 hours. You can leave soon after landing, or rest first and start in the morning. A round trip to Pamba starts from Rs 7,500 (sedan).
+
+Before you fly, book your darshan slot at sabarimalaonline.org. For your return pickup, please tell us at least 5 hours ahead.
+
+Night arrival guide: https://tourwithanand.com/blog/sabarimala-late-night-arrival-kochi-airport/
+
+Send your flight number and number of pilgrims on WhatsApp: +91 94006 20615
