@@ -2,7 +2,7 @@
 layout: default
 title: "UNESCO World Heritage Sites in South India by Road"
 date: 2026-12-10 12:30:00 +0530
-last_modified_at: 2026-12-10 12:30:00 +0530
+last_modified_at: 2026-12-11 12:30:00 +0530
 description: "Hampi, Chola temples, Mahabalipuram and more: nine UNESCO listings in South India, which airport to land at, road distances and private driver planning."
 permalink: /blog/unesco-world-heritage-sites-south-india-by-road/
 image: "/images/unesco-world-heritage-sites-south-india-map.webp"
@@ -224,7 +224,7 @@ chat_card_text: "Want to see UNESCO sites in South India? Send me your arrival a
 
 <h2 id="hills">Western Ghats, Nilgiri Railway and Ramappa</h2>
 <p><strong>Western Ghats:</strong> a natural listing made of 39 separate areas, not one gate or one town. If you are coming to Kerala, tell us which hill places you want and ask us how they fit. See our <a href="/private-driver-kerala/">private driver in Kerala</a> page.</p>
-<p><strong>Nilgiri Mountain Railway:</strong> a mountain line of about 46 km between Mettupalayam and Ooty (Udhagamandalam), using a rack-and-pinion system for the climb. Check train days and book your seats yourself, then send us the timing so we can plan the car around it.</p>
+<p><strong>Nilgiri Mountain Railway:</strong> a mountain line of about 46 km between Mettupalayam and Ooty (Udhagamandalam), using a rack-and-pinion system for the climb. Check train days and book your seats yourself, then send us the timing so we can plan the car around it. See <a href="/blog/ooty-toy-train-by-private-car/">the Ooty toy train by private car</a>.</p>
 <p><strong>Ramappa temple:</strong> in Telangana, about 200 km from Hyderabad and far from the other sites. Hyderabad is not one of our listed pickup airports, so ask us before you plan it.</p>
 
 <h2 id="plan">Planning the Road Trip</h2>
