@@ -141,3 +141,5 @@ Same message works for kalari schools, cooking-class hosts and safari lodges (ch
 2. Send the partner message (Ayurveda centre, 5 Dec/11 Dec draft) to one centre; or ask 3 recent guests for a Tripadvisor review (link in facts.md)
 3. Approve/decline the consolidation candidates (see consolidation-candidates.md) if any remain
 Question: do you also arrange the houseboat booking, or only the car to the jetty? (page 113 says car only)
+
+12 Dec (Anand, verbatim "Indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/ (PR #113). Do NOT ask again. Open: houseboat booking question, partner message, review requests.
