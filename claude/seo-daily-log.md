@@ -430,3 +430,5 @@ Facts: Kerala Tourism pages (houseboat = kettuvallam, facilities, classification
 Checked: JSON-LD, internal links. No Jekyll build.
 Open: do we arrange houseboat bookings? (still unanswered; page says we do not). Rollout row 4 status in the sheet not updated (set to In progress by hand; 2 supporting posts left: below-sea-level Kuttanad farming stop, ferry/boat rides).
 Midday: Part B (Chennai/Bangalore side, e.g. temple-route pillar row 7 outline). Evening: Part A improve (Tempo TVM queries pos 17-20, or amrita page pos 8).
+
+Update 12 Dec (live chat): Anand said "Merge 113" - merged (squash, 42bfb23). Next: Request indexing for https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/ . Experiment #113 score from 2 Jan 2027. 0 SEO PRs waiting.
