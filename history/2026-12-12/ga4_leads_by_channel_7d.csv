@@ -1,0 +1,16 @@
+channel,event,this_week,last_week
+Paid Search,whatsapp_click,60,75
+Paid Search,form_start,19,22
+Paid Search,call_click,15,7
+Referral,whatsapp_click,10,1
+Direct,whatsapp_click,3,3
+AI Assistant,whatsapp_click,2,1
+Cross-network,whatsapp_click,2,1
+Direct,call_click,1,0
+Organic Search,call_click,1,2
+Organic Search,whatsapp_click,1,18
+Organic Social,call_click,1,0
+Organic Social,whatsapp_click,1,0
+Referral,call_click,1,0
+Unassigned,call_click,1,0
+Organic Search,form_start,0,1
