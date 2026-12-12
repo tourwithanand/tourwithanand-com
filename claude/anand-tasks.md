@@ -135,3 +135,9 @@ Same message works for kalari schools, cooking-class hosts and safari lodges (ch
 11 Dec (Anand, "All three merged and indexed given url"): DONE - Request indexing for /south-india-tours/, /private-driver-kerala/, /kerala-tours-from-uk/, /blog/trivandrum-airport-arrival-guide/. Do NOT ask again. (/blog/unesco-world-heritage-sites-south-india-by-road/ was in the morning list - not separately confirmed.) Open: houseboat question, partner message, review requests, Bing Places.
 
 11 Dec (Anand, "indexing done"): DONE - Request indexing for https://tourwithanand.com/blog/ooty-toy-train-by-private-car/ (PR #109). Do NOT ask again.
+
+## Given 12 Dec (waiting for confirmation)
+1. Reply 'merge 113', then Request indexing for https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/
+2. Send the partner message (Ayurveda centre, 5 Dec/11 Dec draft) to one centre; or ask 3 recent guests for a Tripadvisor review (link in facts.md)
+3. Approve/decline the consolidation candidates (see consolidation-candidates.md) if any remain
+Question: do you also arrange the houseboat booking, or only the car to the jetty? (page 113 says car only)

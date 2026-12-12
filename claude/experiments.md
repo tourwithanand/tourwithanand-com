@@ -57,3 +57,5 @@
 - 2026-12-11 (midday) PR #109: new guide /blog/ooty-toy-train-by-private-car/ + box on /taxi/kochi-airport-to-ooty/. Target: "ooty toy train", "mettupalayam to ooty toy train", "kochi to ooty by car". Before (28d export of 10 Dec): guide did not exist; no Ooty/toy-train queries in query_page_28d; enquiries 0. Score 21 days after merge. Re-check train times by 1 Mar 2027.
 
 - 2026-12-11 (evening) PR #110: /blog/uber-ola-taxi-kochi-airport/ title/H1/description, short answer, top WhatsApp button, 3 FAQs; link from /taxi/kochi-airport/; llms.txt. Target: "is ola or uber available in kochi airport", "does kochi have uber". Before (28d export of 11 Dec): page 145 impr / pos 8.3 / 0 clicks; "is ola or uber available in kochi airport" 4 impr pos 6; no organic enquiries listed for page. Score 21 days after merge (#59 score on 24 Dec overlaps).
+
+- 12 Dec 2026 | PR #113 | page /blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/ (new) | target: kochi airport to alleppey houseboat, kerala houseboat transfer | before: no page, 0 impressions, 0 enquiries | score from 2 Jan 2027 (21 days after merge)

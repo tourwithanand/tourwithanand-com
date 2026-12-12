@@ -419,3 +419,14 @@ Earlier today: morning Part B (#106, #107), midday Part B indirect (#109), all m
 Done: PR #110 https://github.com/tourwithanand/tourwithanand-com/pull/110. Waiting for 'merge 110'; then Request indexing for https://tourwithanand.com/blog/uber-ola-taxi-kochi-airport/
 Checked: JSON-LD, python-liquid render, 390px. No Jekyll build. Uber city page read 11 Dec; Uber airport + CIAL pages did not load (wording unchanged, re-check later).
 Note for a later run: the "vs App-Based Cabs" block on /taxi/kochi-airport/ has claims about Ola/Uber (cancellations, hygiene, extra tolls) and "100% guaranteed pickup" with no source in facts.md - ask Anand before rewording.
+
+## 2026-12-12 (Sat) - MORNING run - NEW CONTENT - Taxi Kochi + indirect backlog (houseboat pillar, Rollout row 4)
+Data: export of 11 Dec (2-8 Dec vs 25 Nov-1 Dec). Open SEO PRs at start: 0 (#79 ads tag only).
+Segments impr (this/last): Taxi Kochi 155/127, Tempo Kochi 7/2, Taxi TVM 38/29, Tempo TVM 41/7; clicks all 0. Site total 2 clicks, 393 impr.
+Organic Search enquiries: 3 vs 23 (WA 2 vs 18); organic sessions 22. Paid Search still dominates (WA 59). AI Assistant channel: 3 WA clicks.
+Top pages: sabarimala booking guide 241 impr (2 clicks, pos 8.3), uber guide 145 (0 clicks, pos 8.3; title changed in #110), amrita 81 (1 click).
+Done: PR #113 https://github.com/tourwithanand/tourwithanand-com/pull/113 - guide /blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/ + link from custom-tour guide + llms.txt. Waiting for 'merge 113'; then Request indexing.
+Facts: Kerala Tourism pages (houseboat = kettuvallam, facilities, classification Silver/Gold/Diamond Vessel, KIV number displayed). No boarding times stated (no reliable source). Wording: we provide the car, not the houseboat.
+Checked: JSON-LD, internal links. No Jekyll build.
+Open: do we arrange houseboat bookings? (still unanswered; page says we do not). Rollout row 4 status in the sheet not updated (set to In progress by hand; 2 supporting posts left: below-sea-level Kuttanad farming stop, ferry/boat rides).
+Midday: Part B (Chennai/Bangalore side, e.g. temple-route pillar row 7 outline). Evening: Part A improve (Tempo TVM queries pos 17-20, or amrita page pos 8).

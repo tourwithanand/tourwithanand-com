@@ -23,3 +23,4 @@
 - 11 Dec morning (Part B): PR #106 trust + FAQ blocks on foreign-tour pages (rollout row 2). Midday: Part A improve - uber guide title (pos 7.9, 0 clicks) as planned. Sat 12 Dec new content: houseboat pillar (rollout row 4; ask whether we arrange the houseboat booking), then Nilgiri toy train. Social idea: "What to send us for a South India tour quote".
 - 11 Dec midday (Part B indirect): PR #109 Ooty toy train guide. Sat 12 Dec: houseboat pillar (still needs the booking answer). Social idea once #109 is live: "Ride the Ooty toy train, your bags go by car".
 - 11 Dec evening (Taxi Kochi): PR #110 Uber/Ola guide title/answer. Sat 12 Dec: houseboat pillar.
+- 12 Dec morning (Taxi Kochi + backlog): PR #113 houseboat jetty transfer guide (row 4 In progress). Midday: Part B, not houseboat. Evening: Part A improve (Tempo TVM). Social idea once live: "Houseboat booked? Here is how your airport transfer works".
