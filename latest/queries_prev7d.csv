@@ -1,43 +1,48 @@
 query,clicks,impressions,ctr,position
+erumeli spot booking time,0,17,0,7.5
 cochin airport taxi,0,16,0,76.3
-honeymoon kochi,0,15,0,45.4
-kochi airport cab,0,11,0,78.8
-kochi airport to amrita hospital distance,0,10,0,7.7
-kochi airport taxi,0,9,0,76.7
-cabs in kochi airport,0,7,0,79.9
-cochin airport taxi service,0,7,0,75.9
-kochi airport to munnar taxi,0,7,0,59.4
-kochi airport to munnar taxi fare,0,7,0,47
-amrita hospital to airport distance,0,6,0,6.5
+honeymoon kochi,0,16,0,45.8
+kochi airport to munnar taxi fare,0,9,0,44.9
+cochin airport taxi service,0,8,0,77.2
+kochi airport to amrita hospital distance,0,8,0,7
+kochi airport to munnar taxi,0,8,0,61.5
+trivandrum airport taxi service,0,8,0,78
+amrita hospital to airport distance,0,7,0,6.7
+kochi airport cab,0,7,0,79.6
+kochi airport taxi,0,7,0,78.1
 amrita hospital to kochi airport distance,0,6,0,10.5
+cabs in kochi airport,0,6,0,81
 cochin airport to amrita hospital distance,0,6,0,8.2
 cochin airport to munnar,0,6,0,48.8
-kerala tours,0,6,0,62.5
-trivandrum airport cab services,0,6,0,71.7
-trivandrum airport taxi,0,6,0,83.5
-trivandrum airport taxi service,0,6,0,75.3
-kerala tour package from usa,0,4,0,81
-taxi service from cochin airport to munnar,0,4,0,40
-airport taxi trivandrum,0,3,0,81.7
-kerala tour,0,3,0,70.3
-airport taxi kochi,0,2,0,78
+trivandrum airport cab services,0,6,0,70.2
+trivandrum airport taxi,0,6,0,83.8
+taxi service from cochin airport to munnar,0,5,0,47.8
+kerala tours,0,4,0,45.8
+airport taxi kochi,0,3,0,73.7
+kerala tour package from usa,0,3,0,81.7
+tempo traveller in trivandrum,0,3,0,24.3
+airport taxi trivandrum,0,2,0,53.5
 anand cab service,0,2,0,46.5
 is kerala safe,0,2,0,29
+is ola available in kochi airport,0,2,0,14.5
 kerala and,0,2,0,69.5
+kerala tour,0,2,0,68.5
 kerala tour package,0,2,0,10
 kochi airport to guruvayur temple taxi fare,0,2,0,48
 kochi airport to munnar cab fare,0,2,0,44
 munnar to cochin airport distance,0,2,0,62
 taxi at cochin airport,0,2,0,74
 taxi to trivandrum airport,0,2,0,12
-tempo traveller in trivandrum,0,2,0,28
-trivandrum tempo traveller,0,2,0,16.5
+tempo traveller on rent in trivandrum,0,2,0,14
+tempo traveller trivandrum,0,2,0,17.5
+trivandrum tempo traveller,0,2,0,16
 usa tour packages from kerala,0,2,0,78
+12 seater tempo traveller trivandrum,0,1,0,11
 24 7 ride reviews,0,1,0,42
 6 padai veedu trip,0,1,0,72
 abad plaza to kochi airport distance,0,1,0,9
 airport taxi cochin,0,1,0,73
-airport taxi thiruvananthapuram,0,1,0,84
+aluva to cochin airport uber price,0,1,0,9
 arupadai veedu tour package from bangalore,0,1,0,19
 arupadai veedu trip plan from bangalore,0,1,0,1
 best taxi service in kochi airport,0,1,0,80
@@ -48,11 +53,12 @@ cochin international airport taxi booking,0,1,0,64
 cochin to athirapally,0,1,0,44
 cok airport taxi,0,1,0,75
 distance to airport from my location,0,1,0,9
+distance to amrita hospital,0,1,0,10
 domestic arrival,0,1,0,7
 how safe is kerala,0,1,0,1
 is it safe to travel to kerala now,0,1,0,48
 is kerala safe for tourists,0,1,0,23
-is ola available in kochi airport,0,1,0,23
+kerala airport taxi,0,1,0,63
 kerala airport to sabarimala distance,0,1,0,10
 kerala escorted tours,0,1,0,78
 kerala guided tours,0,1,0,81
@@ -66,17 +72,22 @@ kochi airport to munnar,0,1,0,31
 kochi airport to pamba bus,0,1,0,14
 kochi to munnar taxi fare,0,1,0,3
 kochi to pamba distance,0,1,0,42
+nearest airport to sabarimala temple,0,1,0,63
 pamba near airport,0,1,0,6
 private tour guide kerala,0,1,0,75
 secure kerala,0,1,0,52
+singapore to kerala,0,1,0,46
 taxi cochin airport,0,1,0,77
 taxi kochi airport,0,1,0,70
 tempo traveller for kerala tour,0,1,0,76
-tempo traveller on rent in trivandrum,0,1,0,14
+tempo traveller in kochi,0,1,0,49
 tempo traveller rent in ernakulam,0,1,0,49
-tempo traveller trivandrum,0,1,0,21
-traveller trivandrum,0,1,0,23
+tempo traveller rent in kochi,0,1,0,45
 trivandrum,0,1,0,3
 trivandrum airport taxi booking,0,1,0,78
+trivandrum traveller booking,0,1,0,12
+uber taxi cochin airport,0,1,0,1
+vandiperiyar spot booking,0,1,0,13
+vandiperiyar spot booking sabarimala,0,1,0,10
 é perigoso?,0,1,0,2
 כן,0,1,0,22
