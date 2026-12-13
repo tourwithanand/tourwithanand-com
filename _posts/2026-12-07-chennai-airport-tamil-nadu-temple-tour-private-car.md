@@ -2,7 +2,7 @@
 layout: default
 title: "Chennai Airport to Tamil Nadu Temples by Private Car: Route Ideas"
 date: 2026-12-07 13:30:00 +0530
-last_modified_at: 2026-12-10 12:30:00 +0530
+last_modified_at: 2026-12-13 13:30:00 +0530
 description: "Landing in Chennai for a Tamil Nadu temple tour? UNESCO temples, real distances, route ideas, guide on request and what to send for a private car with driver quote."
 permalink: /blog/chennai-airport-tamil-nadu-temple-tour-private-car/
 image: "/images/top-attractions-tamil-nadu-map.webp"
@@ -164,7 +164,8 @@ chat_card_text: "Landing at Chennai and want Tamil Nadu temples? Send me your da
 <li><strong>Idea 1:</strong> Chennai airport, Mahabalipuram, back to Chennai. A short plan for a first day or two.</li>
 <li><strong>Idea 2:</strong> Chennai airport, Mahabalipuram, Thanjavur and the Chola temples, with the driver all the way.</li>
 <li><strong>Idea 3:</strong> Chennai in and Madurai or Trichy out. We do airport pickups at Chennai, Trichy and Madurai, so you do not need to drive back.</li>
-<li><strong>Idea 4:</strong> Add Hampi or Kerala at the start or end. See our guide on <a href="/blog/bangalore-airport-to-hampi-private-car/">Bangalore airport to Hampi</a>.</li>
+<li><strong>Idea 4:</strong> Add Chettinad, with its merchant mansions and food, between Thanjavur and Madurai. See <a href="/blog/chettinad-mansions-private-car-madurai-trichy/">Chettinad by private car</a>.</li>
+<li><strong>Idea 5:</strong> Add Hampi or Kerala at the start or end. See our guide on <a href="/blog/bangalore-airport-to-hampi-private-car/">Bangalore airport to Hampi</a>.</li>
 </ul>
 
 <h2 id="season">Best Time to Go</h2>
