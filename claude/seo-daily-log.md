@@ -443,3 +443,5 @@ Part B: target-country impressions are small (28d file mostly India); no new lea
 Done: PR #114 https://github.com/tourwithanand/tourwithanand-com/pull/114 - Munnar fare guide. Waiting for 'merge 114'; then Request indexing for https://tourwithanand.com/blog/kochi-airport-to-munnar-taxi-fare-guide/
 Checked: JSON-LD, Liquid shim render, fares vs _data. No Jekyll build. Sunday: no audit.
 Open: houseboat booking question (unanswered).
+
+Update 13 Dec (live chat): Anand said "Merge 114" - merged (squash, 8de8913). Next: Request indexing for https://tourwithanand.com/blog/kochi-airport-to-munnar-taxi-fare-guide/ . Experiment #114 score from 3 Jan 2027. 0 SEO PRs waiting.
