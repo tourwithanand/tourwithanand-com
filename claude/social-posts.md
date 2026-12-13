@@ -103,3 +103,34 @@ Before you fly, book your darshan slot at sabarimalaonline.org. For your return 
 Night arrival guide: https://tourwithanand.com/blog/sabarimala-late-night-arrival-kochi-airport/
 
 Send your flight number and number of pilgrims on WhatsApp: +91 94006 20615
+
+## 2026-12-13 (Sun) - Kerala travel tip: houseboat day (Kochi airport to Alleppey / Kumarakom)
+- Topic: promotes the 12 Dec houseboat jetty guide (#113, merged). Alleppey/Kumarakom queries seen in Search Console ("cochin to alleppey distance"). Gentle Cowboy Dorms mention (Sunday): "sleep one night near the airport first".
+- Link: https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-rear-seats.webp (real Ertiga rear seats, no people, 600x800, not used before). 4:5 JPEG crop at social/2026-12-13-ertiga-rear-seats-4x5.jpg on seo-memory. Could not test the live URL from the cloud shell (network blocked); file is in repo main.
+- Facts used (guide + airport_fares.yml): Alleppey about 85 km / 2-2.5 hr, Kumarakom about 80 km / 2 hr, sedan from Rs 3,500 (Alleppey, Facebook only), boarding times differ by operator, Kerala Tourism KIV number/classification check, we provide the car not the boat. Cowboy Dorms: 24-bed AC dorm near Cochin Airport, "our other business".
+- Past posts read (memory): Munnar 5 Dec, Uber/Ola 6 Dec, Alleppey taxi 7 Dec (route page, different angle), tempo, Trivandrum, Sabarimala.
+- Connectors: searchconsole read OK; instagram/facebook_organic recent posts not read (memory used).
+- Status: DRAFT sent to Anand, not published.
+
+Instagram caption:
+Booked a houseboat in Kerala? Plan the day before you fly. 🛶
+
+Alleppey is about 85 km from Kochi airport (2 to 2.5 hours). Kumarakom is about 80 km (around 2 hours). Boarding times differ by boat, so ask your operator first and leave a buffer after landing.
+
+Late flight? Rest one night close to the airport at our other business, Cowboy Dorms, and board fresh.
+
+Houseboat transfer guide: link in bio.
+
+#KeralaBackwaters #Houseboat #Alleppey #Kumarakom #KochiAirport
+
+Facebook post:
+Booked a Kerala houseboat? Here is a simple plan for your first day.
+
+Alleppey is about 85 km from Kochi airport (2 to 2.5 hours). Kumarakom is about 80 km (around 2 hours). Boarding times differ between operators, so ask yours before you fix your flight, and leave a buffer after landing. We provide the car and driver; you book the boat with your operator or hotel.
+
+Tip: ask to see the houseboat's KIV number and classification certificate. Landing late? Rest one night near the airport at our other business, Cowboy Dorms (https://cowboydorms.com), then board fresh.
+
+Taxi to Alleppey from Rs 3,500 (sedan). Guide: https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/
+
+Send your jetty name and flight time on WhatsApp: +91 94006 20615
