@@ -111,7 +111,7 @@ Send your flight number and number of pilgrims on WhatsApp: +91 94006 20615
 - Facts used (guide + airport_fares.yml): Alleppey about 85 km / 2-2.5 hr, Kumarakom about 80 km / 2 hr, sedan from Rs 3,500 (Alleppey, Facebook only), boarding times differ by operator, Kerala Tourism KIV number/classification check, we provide the car not the boat. Cowboy Dorms: 24-bed AC dorm near Cochin Airport, "our other business".
 - Past posts read (memory): Munnar 5 Dec, Uber/Ola 6 Dec, Alleppey taxi 7 Dec (route page, different angle), tempo, Trivandrum, Sabarimala.
 - Connectors: searchconsole read OK; instagram/facebook_organic recent posts not read (memory used).
-- Status: DRAFT sent to Anand, not published.
+- Status: Anand replied "Post" 13 Dec. PUBLISHED both. Instagram media id 18116510705521614 (4:5 JPEG from seo-memory raw URL). Facebook photo post id 1562241970716306_1706739728131171 (with photo).
 
 Instagram caption:
 Booked a houseboat in Kerala? Plan the day before you fly. 🛶
