@@ -24,3 +24,4 @@
 - 11 Dec midday (Part B indirect): PR #109 Ooty toy train guide. Sat 12 Dec: houseboat pillar (still needs the booking answer). Social idea once #109 is live: "Ride the Ooty toy train, your bags go by car".
 - 11 Dec evening (Taxi Kochi): PR #110 Uber/Ola guide title/answer. Sat 12 Dec: houseboat pillar.
 - 12 Dec morning (Taxi Kochi + backlog): PR #113 houseboat jetty transfer guide (row 4 In progress). Midday: Part B, not houseboat. Evening: Part A improve (Tempo TVM). Social idea once live: "Houseboat booked? Here is how your airport transfer works".
+- 13 Dec morning (Taxi Kochi): PR #114 Munnar fare guide (fares, answer box, FAQs). Midday: Part B (Chennai/Bangalore temple-route outline, rollout row 7). Evening: Part A improve, not Munnar/Amrita/Sabarimala guide (all in scoring); try /kochi-airport-taxi-routes/ (pos 11, 0 clicks).

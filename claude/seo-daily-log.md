@@ -432,3 +432,14 @@ Open: do we arrange houseboat bookings? (still unanswered; page says we do not).
 Midday: Part B (Chennai/Bangalore side, e.g. temple-route pillar row 7 outline). Evening: Part A improve (Tempo TVM queries pos 17-20, or amrita page pos 8).
 
 Update 12 Dec (live chat): Anand said "Merge 113" - merged (squash, 42bfb23). Next: Request indexing for https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/ . Experiment #113 score from 2 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-13 (Sun) - MORNING run - improve day (Taxi Kochi)
+Data: export of 12 Dec (3-9 Dec vs 26 Nov-2 Dec; 3 days old). Open SEO PRs at start: 0 (#79 ads tag only).
+Impr (this/last): Taxi Kochi 158/139, Tempo Kochi 7/2, Taxi TVM 44/26, Tempo TVM 42/7; clicks all 0. Site 2 clicks, 412 impr.
+Organic Search enquiries: 2 vs 21 (WA 1 vs 18); organic sessions 24. Paid Search WA 60, Referral WA 10, AI Assistant 2.
+Top pages: sabarimala booking guide 264 impr (2 clicks, pos 8.6), uber guide 173 (0, pos 8.3), amrita 82 (1), / 9 clicks.
+8-20: erumeli spot booking time (8.4, 69), tempo traveller in trivandrum (16.4), trivandrum tempo traveller (20), amrita distance (8.1).
+Part B: target-country impressions are small (28d file mostly India); no new learning. Experiments due: none (first 17 Dec).
+Done: PR #114 https://github.com/tourwithanand/tourwithanand-com/pull/114 - Munnar fare guide. Waiting for 'merge 114'; then Request indexing for https://tourwithanand.com/blog/kochi-airport-to-munnar-taxi-fare-guide/
+Checked: JSON-LD, Liquid shim render, fares vs _data. No Jekyll build. Sunday: no audit.
+Open: houseboat booking question (unanswered).
