@@ -455,3 +455,5 @@ Checked: JSON-LD, links. No Jekyll build. Evening: Part A improve (/kochi-airpor
 Update 13 Dec (live chat): Anand said "Merge 115" - merged (squash, b6f466d). Next: Request indexing for https://tourwithanand.com/blog/chettinad-mansions-private-car-madurai-trichy/ . Experiment #115 score from 3 Jan 2027. 0 SEO PRs waiting.
 
 Update 13 Dec (live chat): #115 gave 404 - post date 13:30 IST was later than build time (~13:03), Jekyll skipped it. LESSON: never date a post later than the current IST time (use an earlier time). Anand asked to merge again; fix PR #116 (date 12:30) merged. Request indexing after the build shows the page.
+
+Update 13 Dec (live chat): Anand confirmed "Indexed done" - indexing requested for /blog/chettinad-mansions-private-car-madurai-trichy/ (page live after #116). Do not repeat this task.
