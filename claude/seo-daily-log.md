@@ -445,3 +445,9 @@ Checked: JSON-LD, Liquid shim render, fares vs _data. No Jekyll build. Sunday: n
 Open: houseboat booking question (unanswered).
 
 Update 13 Dec (live chat): Anand said "Merge 114" - merged (squash, 8de8913). Next: Request indexing for https://tourwithanand.com/blog/kochi-airport-to-munnar-taxi-fare-guide/ . Experiment #114 score from 3 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-13 (Sun) - MIDDAY run - Part B indirect (Chettinad, Tamil Nadu temple route, rollout row 7)
+Morning: #114 merged. 0 SEO PRs waiting at start (#79 ads tag only).
+Done: PR #115 https://github.com/tourwithanand/tourwithanand-com/pull/115 - guide /blog/chettinad-mansions-private-car-madurai-trichy/ + link from Chennai temple guide + llms.txt. Waiting for 'merge 115'; then Request indexing for the new URL.
+Facts: Chettinad = UNESCO Tentative List (ref 5920, 2014), NOT inscribed (Lonely Planet says state declined to pursue). 88 km / 1.5 h Madurai-Karaikudi (CabBazar). Hours/fees not confirmed, page says ask us. Row 7 = In progress (sheet not edited).
+Checked: JSON-LD, links. No Jekyll build. Evening: Part A improve (/kochi-airport-taxi-routes/ pos 11, 0 clicks).

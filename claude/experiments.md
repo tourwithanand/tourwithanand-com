@@ -60,3 +60,4 @@
 
 - 12 Dec 2026 | PR #113 | page /blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/ (new) | target: kochi airport to alleppey houseboat, kerala houseboat transfer | before: no page, 0 impressions, 0 enquiries | score from 2 Jan 2027 (21 days after merge)
 | 13 Dec | #114 | Munnar fare guide: fare in title/H1/description, answer box + WhatsApp, fares table (from _data), what-to-send, 2 FAQs | 'kochi airport to munnar taxi fare', 'cochin airport to munnar' -> /blog/kochi-airport-to-munnar-taxi-fare-guide/ | 28d: 13 impr pos 48 / 0 clicks; 'cochin airport to munnar' 9 impr pos 50.8; page enquiries ~0 | 3 Jan 2027 | - |
+- 13 Dec 2026 (midday) PR #115: new page /blog/chettinad-mansions-private-car-madurai-trichy/. Target: chettinad tour by car, madurai to chettinad private driver. Before: page new (0 impr, 0 enquiries). Score from 3 Jan 2027.

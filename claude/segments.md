@@ -25,3 +25,4 @@
 - 11 Dec evening (Taxi Kochi): PR #110 Uber/Ola guide title/answer. Sat 12 Dec: houseboat pillar.
 - 12 Dec morning (Taxi Kochi + backlog): PR #113 houseboat jetty transfer guide (row 4 In progress). Midday: Part B, not houseboat. Evening: Part A improve (Tempo TVM). Social idea once live: "Houseboat booked? Here is how your airport transfer works".
 - 13 Dec morning (Taxi Kochi): PR #114 Munnar fare guide (fares, answer box, FAQs). Midday: Part B (Chennai/Bangalore temple-route outline, rollout row 7). Evening: Part A improve, not Munnar/Amrita/Sabarimala guide (all in scoring); try /kochi-airport-taxi-routes/ (pos 11, 0 clicks).
+- 13 Dec midday (Part B indirect): PR #115 Chettinad guide (row 7 In progress; still to do: Madurai/Rameswaram or Thanjavur temple-architecture post). Social idea once live: "Chettinad mansions: not UNESCO yet, still worth a stop".
