@@ -1,8 +1,8 @@
 ---
 layout: default
 title: "Chettinad by Private Car: Mansions, Food and Temples Between Madurai and Trichy"
-date: 2026-12-13 13:30:00 +0530
-last_modified_at: 2026-12-13 13:30:00 +0530
+date: 2026-12-13 12:30:00 +0530
+last_modified_at: 2026-12-13 12:30:00 +0530
 description: "Visiting Chettinad on a Tamil Nadu tour? Mansions, Athangudi tiles, Chettinad food and temples, real distances from Madurai, UNESCO status explained, and how to book a private car with driver."
 permalink: /blog/chettinad-mansions-private-car-madurai-trichy/
 image: "/images/top-attractions-tamil-nadu-map.webp"

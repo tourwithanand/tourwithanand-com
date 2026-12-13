@@ -2,7 +2,7 @@
 layout: default
 title: "Chennai Airport to Tamil Nadu Temples by Private Car: Route Ideas"
 date: 2026-12-07 13:30:00 +0530
-last_modified_at: 2026-12-13 13:30:00 +0530
+last_modified_at: 2026-12-13 12:30:00 +0530
 description: "Landing in Chennai for a Tamil Nadu temple tour? UNESCO temples, real distances, route ideas, guide on request and what to send for a private car with driver quote."
 permalink: /blog/chennai-airport-tamil-nadu-temple-tour-private-car/
 image: "/images/top-attractions-tamil-nadu-map.webp"
