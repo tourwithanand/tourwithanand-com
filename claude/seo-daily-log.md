@@ -457,3 +457,8 @@ Update 13 Dec (live chat): Anand said "Merge 115" - merged (squash, b6f466d). Ne
 Update 13 Dec (live chat): #115 gave 404 - post date 13:30 IST was later than build time (~13:03), Jekyll skipped it. LESSON: never date a post later than the current IST time (use an earlier time). Anand asked to merge again; fix PR #116 (date 12:30) merged. Request indexing after the build shows the page.
 
 Update 13 Dec (live chat): Anand confirmed "Indexed done" - indexing requested for /blog/chettinad-mansions-private-car-madurai-trichy/ (page live after #116). Do not repeat this task.
+
+## 2026-12-13 (Sun) - EVENING run - Taxi Kochi (routes hub, improve)
+Earlier today: #114, #115/#116 merged. 0 SEO PRs waiting at start (#79 ads tag only).
+Done: PR #117 https://github.com/tourwithanand/tourwithanand-com/pull/117 - /kochi-airport-taxi-routes/ answer box, fares, FAQs, links. Waiting for 'merge 117'; then Request indexing for https://tourwithanand.com/kochi-airport-taxi-routes/
+Checked: JSON-LD, internal links, fares vs _data. No Jekyll build.
