@@ -462,3 +462,5 @@ Update 13 Dec (live chat): Anand confirmed "Indexed done" - indexing requested f
 Earlier today: #114, #115/#116 merged. 0 SEO PRs waiting at start (#79 ads tag only).
 Done: PR #117 https://github.com/tourwithanand/tourwithanand-com/pull/117 - /kochi-airport-taxi-routes/ answer box, fares, FAQs, links. Waiting for 'merge 117'; then Request indexing for https://tourwithanand.com/kochi-airport-taxi-routes/
 Checked: JSON-LD, internal links, fares vs _data. No Jekyll build.
+
+Update 13 Dec (live chat): Anand said "Merge 117" - merged (squash, 4fa290b). Next: Request indexing for https://tourwithanand.com/kochi-airport-taxi-routes/ . Experiment #117 score from 3 Jan 2027. 0 SEO PRs waiting.
