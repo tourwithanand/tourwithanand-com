@@ -134,3 +134,6 @@ Tip: ask to see the houseboat's KIV number and classification certificate. Landi
 Taxi to Alleppey from Rs 3,500 (sedan). Guide: https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/
 
 Send your jetty name and flight time on WhatsApp: +91 94006 20615
+
+## 2026-12-13 (Sun) - second scheduled run (about 6:48 pm IST)
+- Skipped: today's Instagram + Facebook posts (houseboat day) were already drafted and published earlier today after Anand replied "Post". No second draft made, to avoid two posts on the same day. Next draft: Mon 14 Dec (Taxi Kochi airport).
