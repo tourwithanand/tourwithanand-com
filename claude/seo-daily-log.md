@@ -475,3 +475,5 @@ Audit: clean (2 duplicate-description route pairs; no broken links/JSON-LD/H1 is
 Done: PR #119 https://github.com/tourwithanand/tourwithanand-com/pull/119 - removed "fixed price"/blanket inclusions wording on tour pages. Waiting for 'merge 119' (and 'merge 118').
 SERP check saved in serp-notes.md. Learning: none yet (first scoring 17 Dec).
 Open: houseboat booking question; VIP meet & greet wording on tour pages.
+
+Update 14 Dec (live chat): Anand said "Merge 118" - merged (squash, f654004). latest/ data files removed from main (data stays on seo-data). Waiting: #119 ('merge 119'), #79 ads tag.
