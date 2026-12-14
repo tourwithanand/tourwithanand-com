@@ -477,3 +477,4 @@ SERP check saved in serp-notes.md. Learning: none yet (first scoring 17 Dec).
 Open: houseboat booking question; VIP meet & greet wording on tour pages.
 
 Update 14 Dec (live chat): Anand said "Merge 118" - merged (squash, f654004). latest/ data files removed from main (data stays on seo-data). Waiting: #119 ('merge 119'), #79 ads tag.
+Update 13-14 Dec: MISTAKE in #117: 11 files from latest/ (seo-data export) were staged by accident and merged to main. Fixed by PR #118 (merged, removes latest/). LESSON: never run `git checkout <branch> -- path` with --work-tree into the repo index; before every commit run `git diff --cached --stat` and check only the intended files. Anand reported "can't see the header" (13 Dec evening) - not caused by #117 CSS as far as code shows; waiting for page/device/screenshot.
