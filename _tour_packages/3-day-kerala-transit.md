@@ -2,7 +2,7 @@
 layout: tour_page
 package_slug: "3-day-kerala-transit"
 title: "3-Day Kochi & Alleppey Houseboat Tour"
-description: "3-day Kerala tour from Kochi Airport: private houseboat night in Alleppey and a half-day in Fort Kochi. Ideal for stopovers. Fixed price."
+description: "3-day Kerala tour from Kochi Airport: private houseboat night in Alleppey and a half-day in Fort Kochi. Ideal for stopovers. Quote on WhatsApp."
 package_name: "3-Day Quick Kerala Backwater Transit"
 duration: "2 Nights / 3 Days"
 destinations: "Kochi - Alleppey - Kochi"
@@ -29,6 +29,6 @@ faq2_q: "Is a 3-day trip worth it?"
 faq2_a: "Absolutely. We optimize the logistics to ensure you experience the houseboat and heritage sites without feeling rushed."
 faq3_q: "Can I upgrade the vehicle?"
 faq3_a: "Yes, you can upgrade from a sedan to an Innova Crysta or Urbania depending on your comfort preferences and luggage size."
-last_modified_at: "2026-11-25"
+last_modified_at: 2026-12-14
 permalink: /south-india-tours/3-day-kerala-transit/
 ---

@@ -2,7 +2,7 @@
 layout: tour_page
 package_slug: "5-day-kerala-family-package"
 title: "5-Day Kerala Family Tour Package from Kochi"
-description: "Private 5-day Kerala family tour: Munnar tea hills, Thekkady and an Alleppey houseboat. Kochi Airport pickup, English-speaking driver, fixed price."
+description: "Private 5-day Kerala family tour: Munnar tea hills, Thekkady and an Alleppey houseboat. Kochi Airport pickup, English-speaking driver, quote on WhatsApp."
 package_name: "5-Day Premium Kerala Family Holiday"
 duration: "4 Nights / 5 Days"
 destinations: "Kochi - Munnar - Thekkady - Alleppey"
@@ -29,6 +29,6 @@ faq2_q: "Are houseboat meals included?"
 faq2_a: "Yes, all meals are traditionally included during your overnight houseboat stay in Alleppey."
 faq3_q: "Can we customize the pickup time from Kochi Airport?"
 faq3_a: "Absolutely. We operate 24/7 and will adjust the itinerary based on your exact flight arrival time."
-last_modified_at: "2026-11-25"
+last_modified_at: 2026-12-14
 permalink: /south-india-tours/5-day-kerala-family-package/
 ---

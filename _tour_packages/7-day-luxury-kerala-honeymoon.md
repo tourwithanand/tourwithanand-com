@@ -2,7 +2,7 @@
 layout: tour_page
 package_slug: "7-day-luxury-kerala-honeymoon"
 title: "7-Day Kerala Honeymoon Package from Kochi"
-description: "7-day Kerala honeymoon by private car: Munnar, Thekkady, Kumarakom lakeside and Marari Beach. Daylight driving, Kochi Airport pickup, fixed price."
+description: "7-day Kerala honeymoon by private car: Munnar, Thekkady, Kumarakom lakeside and Marari Beach. Daylight driving, Kochi Airport pickup, quote on WhatsApp."
 package_name: "7-Day Luxury Kerala Honeymoon"
 duration: "6 Nights / 7 Days"
 destinations: "Kochi - Munnar - Thekkady - Kumarakom - Marari"
@@ -29,6 +29,6 @@ faq2_q: "Is night driving involved in this itinerary?"
 faq2_a: "No, we schedule all transits during daylight hours to ensure your safety and allow you to enjoy the scenic views."
 faq3_q: "What type of vehicle is used for honeymoon packages?"
 faq3_a: "We typically deploy premium luxury sedans (like Etios/Dzire) or a spacious Toyota Innova Crysta for maximum comfort."
-last_modified_at: "2026-11-25"
+last_modified_at: 2026-12-14
 permalink: /south-india-tours/7-day-luxury-kerala-honeymoon/
 ---

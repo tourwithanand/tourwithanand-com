@@ -2,7 +2,7 @@
 layout: tour_page
 package_slug: "7-day-nri-group-tour"
 title: "7-Day Kerala Group Tour for NRI Families"
-description: "7-day Kerala group tour for NRI families in a Tempo Traveller or Urbania: Munnar, Thekkady, Alleppey houseboat. One driver, airport pickup, fixed price."
+description: "7-day Kerala group tour for NRI families in a Tempo Traveller or Urbania: Munnar, Thekkady, Alleppey houseboat. One driver, airport pickup, quote on WhatsApp."
 package_name: "7-Day NRI Large Family Group Tour"
 duration: "6 Nights / 7 Days"
 destinations: "Kochi - Munnar - Thekkady - Alleppey - Kochi"
@@ -29,6 +29,6 @@ faq2_q: "Can the large vehicles navigate the Munnar hills safely?"
 faq2_a: "Absolutely. Our Tempo Travellers and Urbanias are heavy-duty hill-certified vehicles driven by expert mountain chauffeurs."
 faq3_q: "Do we stay on one houseboat or multiple?"
 faq3_a: "For large groups we arrange massive 4 to 6-bedroom premium houseboats so the entire family stays together."
-last_modified_at: "2026-11-25"
+last_modified_at: 2026-12-14
 permalink: /south-india-tours/7-day-nri-group-tour/
 ---
