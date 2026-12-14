@@ -75,7 +75,7 @@ layout: default
         </div>
         <ul class="kt-ticks">
           <li>Personal welcome at Kochi Airport</li>
-          <li>Fixed price: fuel, tolls &amp; parking included</li>
+          <li>Quote includes what you ask for (tolls, parking, driver allowance)</li>
           <li>English-speaking driver</li>
           <li>Itinerary changed to suit you</li>
         </ul>
@@ -156,7 +156,8 @@ layout: default
     <!-- Sidebar -->
     <aside class="kt-aside">
       <div class="kt-sidebar">
-        <h2 class="kt-side-title">What's included</h2>
+        <h2 class="kt-side-title">What your quote can include</h2>
+        <p class="kt-side-note">We quote including whatever you ask us to include. Examples:</p>
         <ul class="kt-inclusions">
           {% assign inclusions_array = page.inclusions | split: ", " %}
           {% for item in inclusions_array %}<li>{{ item }}</li>{% endfor %}
@@ -229,7 +230,7 @@ layout: default
   <section class="kt-section kt-final">
     <div class="kt-container kt-narrow kt-center">
       <h2>Plan this tour with Anand</h2>
-      <p class="kt-sub">Send your dates and number of travellers on WhatsApp. Anand replies personally with a route and a fixed price, and can video call you before you book.</p>
+      <p class="kt-sub">Send your dates and number of travellers on WhatsApp. Anand replies personally with a route and a written quote, and can video call you before you book.</p>
       <div class="kt-ctas kt-ctas-center">
         <a href="{{ wa_link }}" class="kt-btn" target="_blank" rel="noopener" data-track="whatsapp_click" data-src="package_{{ page.package_slug }}_final">Get a Quote on WhatsApp</a>
         <a href="/about-us/" class="kt-btn-outline">Meet Anand, your host</a>
@@ -305,6 +306,7 @@ layout: default
 .kt-sidebar { background: #fbf9f4; border: 1px solid rgba(255,204,0,.2); border-radius: 12px; padding: 30px 26px; box-shadow: 0 20px 40px rgba(0,0,0,0.099); }
 .kt-side-title { font-family: 'Playfair Display', serif; font-size: 23px !important; color: #1b1e24; margin: 0 0 18px !important; text-align: center; }
 .kt-side-sub { font-size: 15px; color: #1b1e24; margin: 6px 0 12px; text-transform: uppercase; letter-spacing: 1px; }
+.kt-side-note { font-size: 13.5px; color: #4a5160; margin: 0 0 12px; }
 .kt-inclusions, .kt-exclusions { list-style: none; padding: 0; margin: 0 0 22px; }
 .kt-inclusions li, .kt-exclusions li { position: relative; padding-left: 24px; margin-bottom: 11px; font-size: 14.5px; line-height: 1.5; color: #1b1e24; }
 .kt-inclusions li::before { content: '✓'; position: absolute; left: 0; color: #12753a; font-weight: 700; }

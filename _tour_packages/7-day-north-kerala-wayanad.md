@@ -2,7 +2,7 @@
 layout: tour_page
 package_slug: "7-day-north-kerala-wayanad"
 title: "7-Day North Kerala & Wayanad Tour"
-description: "7-day North Kerala tour: Calicut, Wayanad, Edakkal Caves, Muthanga and Beypore by private car. Quiet routes, Kochi Airport pickup, fixed price."
+description: "7-day North Kerala tour: Calicut, Wayanad, Edakkal Caves, Muthanga and Beypore by private car. Quiet routes, Kochi Airport pickup, quote on WhatsApp."
 package_name: "7-Day Premium North Kerala & Wayanad Tour"
 duration: "6 Nights / 7 Days"
 destinations: "Kochi - Calicut - Wayanad - Kochi"
@@ -29,6 +29,6 @@ faq2_q: "What is the weather like in Wayanad?"
 faq2_a: "Wayanad is a high-altitude district so the climate remains cool and misty year-round making it a perfect retreat."
 faq3_q: "Are the Edakkal Caves difficult to climb?"
 faq3_a: "The hike to the caves is moderately steep and involves uneven rocks. We advise wearing comfortable trekking shoes and checking your fitness level."
-last_modified_at: "2026-11-25"
+last_modified_at: 2026-12-14
 permalink: /south-india-tours/7-day-north-kerala-wayanad/
 ---

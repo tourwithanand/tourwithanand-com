@@ -2,7 +2,7 @@
 layout: tour_page
 package_slug: "4-day-kerala-backwaters-tour"
 title: "4-Day Kerala Backwaters & Fort Kochi Tour"
-description: "4-day Kerala tour with private driver: Fort Kochi heritage and an overnight Alleppey houseboat. Short drives, Kochi Airport pickup, fixed price."
+description: "4-day Kerala tour with private driver: Fort Kochi heritage and an overnight Alleppey houseboat. Short drives, Kochi Airport pickup, quote on WhatsApp."
 package_name: "4-Day Kerala Backwaters & Heritage Tour"
 duration: "3 Nights / 4 Days"
 destinations: "Kochi - Fort Kochi - Alleppey"
@@ -29,6 +29,6 @@ faq2_q: "Are entrance fees to heritage sites included?"
 faq2_a: "We cover all transport tolls and parking. Entrance fees to specific monuments are usually paid directly at the counter."
 faq3_q: "Is the driver fluent in English?"
 faq3_a: "Yes, we specifically assign verified English-speaking chauffeurs for our international and NRI guests."
-last_modified_at: "2026-11-25"
+last_modified_at: 2026-12-14
 permalink: /south-india-tours/4-day-kerala-backwaters-tour/
 ---
