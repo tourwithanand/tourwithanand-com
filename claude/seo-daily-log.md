@@ -482,3 +482,8 @@ Update 13-14 Dec: MISTAKE in #117: 11 files from latest/ (seo-data export) were 
 Update 14 Dec (live chat): Anand said "Merge 119" - merged (squash). Tour pages now say quote includes what you ask for. No indexing needed (existing pages). 0 SEO PRs waiting (#79 ads tag only).
 
 Update 14 Dec (live chat): Anand confirmed "Requested done" for the 4 URLs listed (see anand-tasks.md). 0 SEO PRs waiting.
+
+## 2026-12-14 (Mon) - MIDDAY run - Part B (Chola temples guide) - memory-only
+Open SEO PRs at start: 0 (#79 ads tag only).
+Planned: Great Living Chola Temples guide (row 7 supporting). WebFetch (UNESCO, Wikipedia) was blocked and search gave links only, so facts could not be verified -> no PR (quality rule). Outline saved in drafts/chola-temples-guide-outline.md with the sources to open next.
+Next: evening = Part A improve (Tempo TVM pos 16-20); Chola guide when a run can fetch sources (try asi.nic.in, trawell).
