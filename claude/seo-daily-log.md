@@ -487,3 +487,9 @@ Update 14 Dec (live chat): Anand confirmed "Requested done" for the 4 URLs liste
 Open SEO PRs at start: 0 (#79 ads tag only).
 Planned: Great Living Chola Temples guide (row 7 supporting). WebFetch (UNESCO, Wikipedia) was blocked and search gave links only, so facts could not be verified -> no PR (quality rule). Outline saved in drafts/chola-temples-guide-outline.md with the sources to open next.
 Next: evening = Part A improve (Tempo TVM pos 16-20); Chola guide when a run can fetch sources (try asi.nic.in, trawell).
+
+## 2026-12-14 (Mon) - EVENING run - Part A improve - memory-only (no PR)
+Open SEO PRs at start: 0 (#79 ads tag only).
+Checked candidates: Amrita page (pos 9.5, "distance" queries; already has answer box, address, FAQs via route_extras, #48) - nothing weak left; Uber/Ola guide (#110, 11 Dec); Varkala guide (2,200 words, buttons, FAQs, 6 days old); Tempo TVM page (#58, #81, #99 all pending score from 21 Dec). No good fact-based item, so no PR (quality rule).
+Chola guide: tried fetching UNESCO + Wikipedia again via web-fetch; both refused (PROVENANCE_REQUIRED, permission unanswered in unattended run). Do NOT retry in scheduled runs; facts must come from WebSearch snippets or Anand. Outline stays in drafts/chola-temples-guide-outline.md.
+Tomorrow (Tue = NEW CONTENT day): next undone Rollout Tracker row / Part B item that needs no blocked fetch; or Part A "Sabarimala booking guide" (pos 8.7, 204 impr) improve if a fresh angle exists.
