@@ -149,3 +149,5 @@ Question: do you also arrange the houseboat booking, or only the car to the jett
 2. Approve/decline: redirect 3 unused fixed-day tour pages (3-day-kerala-transit, 5-day-coastal-escape, 7-day-nri-group-tour) to /south-india-tours/ - reply 'yes redirect tours' or 'keep'
 3. Ask 3 recent guests for a Tripadvisor review (link in facts.md) - draft sent in report
 Questions: houseboat booking (still open); is the 'VIP airport meet & greet' / '24/7 WhatsApp ground support' line on tour pages correct?
+
+14 Dec (Anand, verbatim "Requested done"): DONE - Request indexing for /blog/kochi-airport-to-munnar-taxi-fare-guide/ (#114), /kochi-airport-taxi-routes/ (#117), and read as also /blog/unesco-world-heritage-sites-south-india-by-road/ (#104) and /tempo-traveller-rentals-kochi-kerala/ (#91). Do NOT ask again. Open: 'yes redirect tours' decision, partner message, review requests, houseboat question.

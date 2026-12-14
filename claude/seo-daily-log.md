@@ -480,3 +480,5 @@ Update 14 Dec (live chat): Anand said "Merge 118" - merged (squash, f654004). la
 Update 13-14 Dec: MISTAKE in #117: 11 files from latest/ (seo-data export) were staged by accident and merged to main. Fixed by PR #118 (merged, removes latest/). LESSON: never run `git checkout <branch> -- path` with --work-tree into the repo index; before every commit run `git diff --cached --stat` and check only the intended files. Anand reported "can't see the header" (13 Dec evening) - not caused by #117 CSS as far as code shows; waiting for page/device/screenshot.
 
 Update 14 Dec (live chat): Anand said "Merge 119" - merged (squash). Tour pages now say quote includes what you ask for. No indexing needed (existing pages). 0 SEO PRs waiting (#79 ads tag only).
+
+Update 14 Dec (live chat): Anand confirmed "Requested done" for the 4 URLs listed (see anand-tasks.md). 0 SEO PRs waiting.
