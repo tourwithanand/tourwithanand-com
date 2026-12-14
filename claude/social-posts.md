@@ -137,3 +137,32 @@ Send your jetty name and flight time on WhatsApp: +91 94006 20615
 
 ## 2026-12-13 (Sun) - second scheduled run (about 6:48 pm IST)
 - Skipped: today's Instagram + Facebook posts (houseboat day) were already drafted and published earlier today after Anand replied "Post". No second draft made, to avoid two posts on the same day. Next draft: Mon 14 Dec (Taxi Kochi airport).
+
+## 2026-12-14 (Mon) - Kochi airport to Amrita Hospital taxi
+- Topic: Kochi airport to Amrita Hospital (AIMS), Edappally. Munnar 5 Dec, Alleppey 7 Dec already done; Fort Kochi/Thekkady later. Search Console (13 Dec memory): Amrita page ~90 impressions in 28 days, one of the better pages. Live Search Console pull was slow (background) so topic is from weekday plan + memory.
+- Link: https://tourwithanand.com/taxi/kochi-airport-to-amrita-hospital/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-front-seats.webp (real Ertiga front seats, no people, 800x600, not used before). JPEG 4:3 copy at social/2026-12-14-ertiga-front-seats-4x3.jpg on seo-memory. Live URL not testable from cloud shell (network blocked); file is in repo main.
+- Facts used (route page): about 25 km, about 45 min (35-60 min), 24x7 service, Swift Dzire or Ertiga suggested for family. No fare: Amrita is not in airport_fares.yml, so "fare on WhatsApp before you book".
+- Status: DRAFT sent to Anand, not published.
+
+Instagram caption:
+Coming to Kochi for treatment, or with a family member? 🙏
+
+Amrita Hospital (AIMS) is about 25 km from Kochi airport, around 45 minutes by road. Our taxi runs 24 hours, so a late flight is no problem.
+
+Swift Dzire or Ertiga, whatever fits your family and bags. Ask for your fare before you book.
+
+Route details: link in bio.
+
+#KochiAirport #AmritaHospital #KochiTaxi #MedicalTravel #KeralaTravel
+
+Facebook post:
+Travelling to Amrita Hospital (AIMS) in Kochi? Your taxi can be ready when you land.
+
+The hospital is about 25 km from Kochi airport, around 45 minutes by road (35 to 60 minutes depending on traffic). Our airport taxi runs 24 hours, including late-night flights. Choose a Swift Dzire or an Ertiga if family members are travelling with you and you have extra bags.
+
+We are a direct provider with no middleman. Your fare is confirmed on WhatsApp before you book.
+
+Route details: https://tourwithanand.com/taxi/kochi-airport-to-amrita-hospital/
+
+Send your flight number and number of passengers on WhatsApp: +91 94006 20615
