@@ -464,3 +464,14 @@ Done: PR #117 https://github.com/tourwithanand/tourwithanand-com/pull/117 - /koc
 Checked: JSON-LD, internal links, fares vs _data. No Jekyll build.
 
 Update 13 Dec (live chat): Anand said "Merge 117" - merged (squash, 4fa290b). Next: Request indexing for https://tourwithanand.com/kochi-airport-taxi-routes/ . Experiment #117 score from 3 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-14 (Mon) - MORNING run - Part B (tour pages wording) + Monday audit
+Data: export of 13 Dec (4-10 Dec vs 27 Nov-3 Dec). Open SEO PRs at start: #118 (remove latest/ from main) + #79 (ads tag).
+Impr (this/last): Taxi Kochi 170/140, Tempo Kochi 8/4, Taxi TVM 44/26, Tempo TVM 44/11; clicks all 0. Site 7 clicks, 431 impr.
+Organic Search enquiries 3 vs 13 (WA 2 vs 11, calls 1 vs 2); organic sessions 27. Paid Search WA 56, Referral WA 10, AI Assistant 2.
+Part B target countries (28d impr): USA 23, UK 22, UAE 13, Australia 10, Maldives 5; India 745.
+Top pages: sabarimala booking guide 260 impr (3 clicks, pos 8.7), uber guide 190 (0, pos 8.5), amrita 90 (1), /taxi/kochi-airport/ 84 (0, pos 58.8), tempo TVM 78 (1, pos 14.7).
+Audit: clean (2 duplicate-description route pairs; no broken links/JSON-LD/H1 issues). Consolidation: 7 tour pages with 0 impressions ever, reported.
+Done: PR #119 https://github.com/tourwithanand/tourwithanand-com/pull/119 - removed "fixed price"/blanket inclusions wording on tour pages. Waiting for 'merge 119' (and 'merge 118').
+SERP check saved in serp-notes.md. Learning: none yet (first scoring 17 Dec).
+Open: houseboat booking question; VIP meet & greet wording on tour pages.

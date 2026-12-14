@@ -13,3 +13,9 @@ start with true duplicates. Impressions/clicks for all pages below: 0 / 0.
 Check on Monday 14 Dec: more duplicates; _tour_packages with no impressions.
 
 Also known duplicate pairs (already hidden from the route table in airport_fares.yml; not yet asked): lulu-mall -> lulu-mall-kochi; taj-malabar-resort -> taj-malabar.
+
+## Check 14 Dec 2026 (Monday) - _tour_packages (13 pages; history 27 Nov-13 Dec only, 17 days)
+Pages with 0 impressions and 0 clicks in every export: 3-day-kerala-transit, 4-day-kerala-backwaters-tour, 5-day-coastal-escape, 7-day-kerala-culture-heritage, 7-day-kerala-wildlife, 7-day-north-kerala-wayanad, 7-day-nri-group-tour (all under /south-india-tours/). Each is a fixed-day "package" page, which does not match Anand's "custom tours, no fixed packages" rule. Keep: 7-day-luxury-kerala-honeymoon (35 impr, pos ~56), 5-day-kerala-family-package and 6-day-ayurveda-wellness (1 impr each), and the two aarupadai-veedu pages (they get impressions/clicks).
+Suggestion (needs Anand's yes in chat): top 3 = 3-day-kerala-transit, 5-day-coastal-escape, 7-day-nri-group-tour -> 301 to /south-india-tours/ (or /private-driver-kerala/). Alternative: keep them and relabel as "sample route ideas".
+Status: reported 14 Dec - waiting for Anand.
+Technical audit 14 Dec: 2 pairs of route pages share a meta description (deshadan-backwater-resort / lemon-tree-vembanad; kumily-town / cardamom-county). No broken internal links, no invalid JSON-LD, no multi-H1.

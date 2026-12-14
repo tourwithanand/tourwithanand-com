@@ -143,3 +143,9 @@ Same message works for kalari schools, cooking-class hosts and safari lodges (ch
 Question: do you also arrange the houseboat booking, or only the car to the jetty? (page 113 says car only)
 
 12 Dec (Anand, verbatim "Indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom/ (PR #113). Do NOT ask again. Open: houseboat booking question, partner message, review requests.
+
+## Given 14 Dec (waiting for confirmation)
+1. Reply 'merge 118' (removes the public data files from the site) and 'merge 119'
+2. Approve/decline: redirect 3 unused fixed-day tour pages (3-day-kerala-transit, 5-day-coastal-escape, 7-day-nri-group-tour) to /south-india-tours/ - reply 'yes redirect tours' or 'keep'
+3. Ask 3 recent guests for a Tripadvisor review (link in facts.md) - draft sent in report
+Questions: houseboat booking (still open); is the 'VIP airport meet & greet' / '24/7 WhatsApp ground support' line on tour pages correct?

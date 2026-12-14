@@ -46,3 +46,7 @@ Part B "tamil nadu temple tour from chennai private driver": AAA tripcanvas, Mar
 
 ## 8 Dec - facts for Trivandrum airport -> Varkala guide
 Keralatourism: Varkala beach = Papanasam; cliffs declared national geological monument by GSI; cliff-top footpath with hotels; temple faces the beach; Sivagiri Mutt ~3 km from town, pilgrimage 30 Dec-1 Jan. Wikivoyage: main season 1 Dec-31 Mar, monsoon Jun-mid Sep, non-Hindus not in inner sanctum. Distance: mytransfers 43.6 km/1h09, wikivoyage 50 km/1h15 (site uses 45 km/1h15).
+
+## 14 Dec - weekly check
+Part A "kochi airport taxi": results are Uber airport page, Sixt, welcomepickups, atobtransfer, MakeMyTrip, kiwitaxi, hurryupcabs, cabbazar, mytransfers (aggregators/booking sites, no local direct provider on page 1 list). Our /taxi/kochi-airport/ is pos ~59. Aggregators win on brand; our angle = direct provider, fare table, 24h, WhatsApp.
+Part B "private driver tour south india for foreigners custom itinerary": TourRadar, ToursByLocals, magpie.travel, onthegotours (Beautiful South 14 days), authenticindiatours (tailor-made), powertraveller (India by car & driver 14 days classic south), quickerala. Pattern: sample 14-day routes with maps and day-by-day; we only show labelled sample routes with quote on WhatsApp. Idea: a "sample 10-14 day South India route by car" guide (labelled idea, no price).
