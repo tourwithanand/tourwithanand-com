@@ -515,3 +515,5 @@ Done: PR #121 https://github.com/tourwithanand/tourwithanand-com/pull/121 - /blo
 Facts: ASI page (asi.nic.in/pages/WorldHeritageCholaTemples) fetched via web-fetch agent = worked. Builders/centuries/features from ASI; Thanjavur-Darasuram 34 km (Trawell, single source). UNESCO page still blocked (PROVENANCE_REQUIRED); 1987/2004 taken from existing site table. Sources conflict on Kumbakonam-Darasuram (3 vs 8 km) and hours -> omitted, page says ask us. Row 7 stays In progress (Madurai/Rameswaram post still to do).
 Checked: JSON-LD parsed, internal links, post date 12:30 IST. No Jekyll build.
 Next: evening = Part A improve (Tempo TVM or /taxi/kochi-airport/).
+
+Update 15 Dec (live chat): Anand said "merge 121" - merged (squash, f75642c). Next: Request indexing for https://tourwithanand.com/blog/great-living-chola-temples-thanjavur-private-car/ . Experiment #121 score from 5 Jan 2027. 0 SEO PRs waiting.
