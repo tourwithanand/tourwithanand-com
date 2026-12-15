@@ -506,3 +506,5 @@ Facts source: Kerala Tourism pages (spice-plantations-kumily, faq spice-plantati
 Checked: JSON-LD parsed after Liquid substitution, internal links, post date 05:30 IST (earlier than run). No Jekyll build.
 Open: houseboat booking question; 'yes redirect tours' decision; Ola/Uber wording on /taxi/kochi-airport/ before rewording.
 Next today: midday = Part B (row 7 temple pillar: Madurai/Rameswaram or Thanjavur; try asi.nic.in / keralatourism-style sources via web-fetch); evening = Part A improve (Tempo TVM pos 16-20 or /taxi/kochi-airport/ 81 impr, 0 clicks).
+
+Update 15 Dec (live chat): Anand said "merge all" - merged #120 (squash, 332eb88). #79 (ads tag, not an SEO PR) left open: not named by him. Next: Request indexing for https://tourwithanand.com/blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/ . Experiment #120 score from 5 Jan 2027. 0 SEO PRs waiting.
