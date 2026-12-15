@@ -519,3 +519,8 @@ Next: evening = Part A improve (Tempo TVM or /taxi/kochi-airport/).
 Update 15 Dec (live chat): Anand said "merge 121" - merged (squash, f75642c). Next: Request indexing for https://tourwithanand.com/blog/great-living-chola-temples-thanjavur-private-car/ . Experiment #121 score from 5 Jan 2027. 0 SEO PRs waiting.
 
 Update 15 Dec (live chat): Anand confirmed "indexed" - indexing requested for /blog/great-living-chola-temples-thanjavur-private-car/ . Do not repeat this task.
+
+## 2026-12-15 (Tue) - EVENING run - Taxi Kochi / Sabarimala (improve, title only)
+Open SEO PRs at start: 0.
+Done: PR #122 https://github.com/tourwithanand/tourwithanand-com/pull/122 - /blog/how-to-book-sabarimala-direct/ title+description now lead with "Sabarimala spot booking time (Erumeli, Nilakkal)" (query 69 impr, pos 8.4, 0 clicks). Waiting for 'merge 122'. Existing page, no indexing request needed.
+Checked: front matter only, 1 file. Opening time still stated as not found.
