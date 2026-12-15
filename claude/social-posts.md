@@ -173,7 +173,7 @@ Send your flight number and number of passengers on WhatsApp: +91 94006 20615
 - Photo: https://tourwithanand.com/images/fleet/tempo-traveller-interior-ambient-light.webp (real interior, no people, 900x1200 = 3:4, needs 4:5 crop). 4:5 JPEG crop 900x1125 at social/2026-12-15-tempo-ambient-4x5.jpg on seo-memory.
 - Facts used (Tempo Kochi page + facts.md): 12, 17, 26 seater plus Force Urbania; pickup 24 hours; direct provider, no middleman. No fare (no tempo fare in airport_fares.yml): "quote on WhatsApp".
 - Connectors: searchconsole 7d pull ran in background and had not returned when drafting; topic from weekday plan + memory (Search Console 14 Dec: Tempo Kochi 10 impr/week).
-- Status: DRAFT sent to Anand, not published.
+- Status: Anand replied "Post" 15 Dec. PUBLISHED both. Instagram media id 17963924034328505 (4:5 JPEG from seo-memory raw URL). Facebook photo post id 1562241970716306_1709087794563031.
 
 Instagram caption:
 Landing in Kochi with the whole group? Keep everyone together. 🚐
