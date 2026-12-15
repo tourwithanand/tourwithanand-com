@@ -166,3 +166,31 @@ We are a direct provider with no middleman. Your fare is confirmed on WhatsApp b
 Route details: https://tourwithanand.com/taxi/kochi-airport-to-amrita-hospital/
 
 Send your flight number and number of passengers on WhatsApp: +91 94006 20615
+
+## 2026-12-15 (Tue) - Tempo Traveller Kochi: group landing late, one vehicle
+- Topic: group arriving at Kochi airport, keep everyone together in one Tempo Traveller; 24-hour pickup. Different angle from 8 Dec (luggage 12 vs 17 seater) and photo (evening ambient light interior, not used before).
+- Link: https://tourwithanand.com/tempo-traveller-kochi-airport/
+- Photo: https://tourwithanand.com/images/fleet/tempo-traveller-interior-ambient-light.webp (real interior, no people, 900x1200 = 3:4, needs 4:5 crop). 4:5 JPEG crop 900x1125 at social/2026-12-15-tempo-ambient-4x5.jpg on seo-memory.
+- Facts used (Tempo Kochi page + facts.md): 12, 17, 26 seater plus Force Urbania; pickup 24 hours; direct provider, no middleman. No fare (no tempo fare in airport_fares.yml): "quote on WhatsApp".
+- Connectors: searchconsole 7d pull ran in background and had not returned when drafting; topic from weekday plan + memory (Search Console 14 Dec: Tempo Kochi 10 impr/week).
+- Status: DRAFT sent to Anand, not published.
+
+Instagram caption:
+Landing in Kochi with the whole group? Keep everyone together. 🚐
+
+One Tempo Traveller for the family, the friends or the wedding party. Pick 12, 17 or 26 seats, or a Force Urbania. Pickup is available 24 hours, so a late flight is fine.
+
+We are a direct provider, no middleman. Tell us your group size and we send one clear quote.
+
+Group details: link in bio.
+
+#TempoTraveller #KochiAirport #KeralaTravel #GroupTravel #Kochi
+
+Facebook post:
+Flying into Kochi with a big group? One Tempo Traveller keeps everyone, and all the bags, together.
+
+We have 12, 17 and 26 seater Tempo Travellers, and a Force Urbania, ready at Kochi airport. Pickup is available 24 hours, including late-night flights. We are a direct provider with no middleman, so you talk to us and get one clear quote.
+
+Sizes and details: https://tourwithanand.com/tempo-traveller-kochi-airport/
+
+Send your group size and flight time on WhatsApp: +91 94006 20615
