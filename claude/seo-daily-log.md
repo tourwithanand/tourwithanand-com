@@ -524,3 +524,5 @@ Update 15 Dec (live chat): Anand confirmed "indexed" - indexing requested for /b
 Open SEO PRs at start: 0.
 Done: PR #122 https://github.com/tourwithanand/tourwithanand-com/pull/122 - /blog/how-to-book-sabarimala-direct/ title+description now lead with "Sabarimala spot booking time (Erumeli, Nilakkal)" (query 69 impr, pos 8.4, 0 clicks). Waiting for 'merge 122'. Existing page, no indexing request needed.
 Checked: front matter only, 1 file. Opening time still stated as not found.
+
+Update 15 Dec (live chat): Anand said "Merge 122" - merged (squash, 160afce). Existing page, no indexing request needed. Experiment #122 score from 5 Jan 2027. 0 SEO PRs waiting.
