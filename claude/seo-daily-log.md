@@ -493,3 +493,16 @@ Open SEO PRs at start: 0 (#79 ads tag only).
 Checked candidates: Amrita page (pos 9.5, "distance" queries; already has answer box, address, FAQs via route_extras, #48) - nothing weak left; Uber/Ola guide (#110, 11 Dec); Varkala guide (2,200 words, buttons, FAQs, 6 days old); Tempo TVM page (#58, #81, #99 all pending score from 21 Dec). No good fact-based item, so no PR (quality rule).
 Chola guide: tried fetching UNESCO + Wikipedia again via web-fetch; both refused (PROVENANCE_REQUIRED, permission unanswered in unattended run). Do NOT retry in scheduled runs; facts must come from WebSearch snippets or Anand. Outline stays in drafts/chola-temples-guide-outline.md.
 Tomorrow (Tue = NEW CONTENT day): next undone Rollout Tracker row / Part B item that needs no blocked fetch; or Part A "Sabarimala booking guide" (pos 8.7, 204 impr) improve if a fresh angle exists.
+
+## 2026-12-15 (Tue) - MORNING run - Part B indirect (spice/shopping stops, rollout row 6) - new content day
+Data: export of 14 Dec (5-11 Dec vs 28 Nov-4 Dec). Open SEO PRs at start: 0 (#79 ads tag only).
+Impr (this/last): Taxi Kochi 171/140, Tempo Kochi 10/4, Taxi TVM 59/29, Tempo TVM 46/14; clicks 0/0/0/1. Site 8 clicks, 419 impr.
+Organic Search enquiries: 5 vs 9 (WA 3 vs 7, calls 2 vs 2); organic sessions 33. Paid WA 51 (vs 69), calls 14.
+Top pages: uber guide 209 impr (1 click, pos 8.3), sabarimala booking guide 204 (3 clicks, pos 8.7), amrita 101 (0, pos 9.5), /taxi/kochi-airport/ 81 (0, pos 57.5), tempo TVM 79 (2 clicks, pos 14.7).
+8-20: tempo traveller in trivandrum (16.5), erumeli spot booking time (8.4, 69 impr), amrita distance (8.2).
+Part B countries (28d): not re-pulled; see 14 Dec (USA 23, UK 22, UAE 13).
+Done: PR #120 https://github.com/tourwithanand/tourwithanand-com/pull/120 - /blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/ (1,100 words, 8 FAQs, links to Thekkady/Munnar/Fort Kochi/custom tour/private-driver/houseboat), inbound link from car-with-driver guide, llms.txt. Waiting for 'merge 120'; then Request indexing for the new URL.
+Facts source: Kerala Tourism pages (spice-plantations-kumily, faq spice-plantations, faq spice markets, spice-market-mattancherry) fetched via web-fetch agent - this WORKED today for keralatourism.org (links came from search results). No hours/fees/prices stated. Rollout row 6 = In progress (sheet not edited).
+Checked: JSON-LD parsed after Liquid substitution, internal links, post date 05:30 IST (earlier than run). No Jekyll build.
+Open: houseboat booking question; 'yes redirect tours' decision; Ola/Uber wording on /taxi/kochi-airport/ before rewording.
+Next today: midday = Part B (row 7 temple pillar: Madurai/Rameswaram or Thanjavur; try asi.nic.in / keralatourism-style sources via web-fetch); evening = Part A improve (Tempo TVM pos 16-20 or /taxi/kochi-airport/ 81 impr, 0 clicks).

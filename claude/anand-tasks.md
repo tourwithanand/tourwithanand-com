@@ -151,3 +151,9 @@ Question: do you also arrange the houseboat booking, or only the car to the jett
 Questions: houseboat booking (still open); is the 'VIP airport meet & greet' / '24/7 WhatsApp ground support' line on tour pages correct?
 
 14 Dec (Anand, verbatim "Requested done"): DONE - Request indexing for /blog/kochi-airport-to-munnar-taxi-fare-guide/ (#114), /kochi-airport-taxi-routes/ (#117), and read as also /blog/unesco-world-heritage-sites-south-india-by-road/ (#104) and /tempo-traveller-rentals-kochi-kerala/ (#91). Do NOT ask again. Open: 'yes redirect tours' decision, partner message, review requests, houseboat question.
+
+## Given 15 Dec (waiting for confirmation)
+1. Reply 'merge 120', then Request indexing for https://tourwithanand.com/blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/
+2. Decide 'yes redirect tours' or 'keep' for 3-day-kerala-transit, 5-day-coastal-escape, 7-day-nri-group-tour (asked 14 Dec)
+3. Ask 3 recent guests for a Tripadvisor review (draft in report; link in facts.md)
+Question: houseboat booking (do you arrange it or only the car to the jetty?) - still open.
