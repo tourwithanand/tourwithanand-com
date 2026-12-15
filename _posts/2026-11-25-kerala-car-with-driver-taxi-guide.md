@@ -215,7 +215,7 @@ keywords: "car with driver kerala, kerala taxi service, private driver kerala, k
 <li><strong>Day 1 – Arrive at Kochi Airport, transfer to Fort Kochi (about 1.5 hours).</strong> Evening walk along the fishing nets and a Kathakali show.</li>
 <li><strong>Day 2 – Fort Kochi to Munnar (about 4 hours).</strong> Stop at the Cheeyappara and Valara waterfalls on the way up into the hills.</li>
 <li><strong>Day 3 – Munnar.</strong> Tea estates, the tea museum, Mattupetty Dam and Eravikulam National Park (check seasonal closures).</li>
-<li><strong>Day 4 – Munnar to Thekkady (about 3 hours).</strong> Afternoon spice plantation walk.</li>
+<li><strong>Day 4 – Munnar to Thekkady (about 3 hours).</strong> Afternoon spice plantation walk (see our <a href="/blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/">spice plantation and shopping stops guide</a>).</li>
 <li><strong>Day 5 – Thekkady.</strong> Morning boat ride or nature walk in Periyar Tiger Reserve.</li>
 <li><strong>Day 6 – Thekkady to Alleppey (about 4 hours).</strong> Board your houseboat for a night on the backwaters.</li>
 <li><strong>Day 7 – Alleppey to Kochi Airport (about 2.5 hours).</strong> Fly home, or continue south to Varkala for beach days.</li>
