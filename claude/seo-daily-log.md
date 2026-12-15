@@ -508,3 +508,10 @@ Open: houseboat booking question; 'yes redirect tours' decision; Ola/Uber wordin
 Next today: midday = Part B (row 7 temple pillar: Madurai/Rameswaram or Thanjavur; try asi.nic.in / keralatourism-style sources via web-fetch); evening = Part A improve (Tempo TVM pos 16-20 or /taxi/kochi-airport/ 81 impr, 0 clicks).
 
 Update 15 Dec (live chat): Anand said "merge all" - merged #120 (squash, 332eb88). #79 (ads tag, not an SEO PR) left open: not named by him. Next: Request indexing for https://tourwithanand.com/blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/ . Experiment #120 score from 5 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-15 (Tue) - MIDDAY run - Part B indirect (Great Living Chola Temples guide, rollout row 7)
+Open SEO PRs at start: 0 (#79 ads tag merged earlier).
+Done: PR #121 https://github.com/tourwithanand/tourwithanand-com/pull/121 - /blog/great-living-chola-temples-thanjavur-private-car/ (~900 words, 6 FAQs, links from Chennai temple + Chettinad guides, llms.txt). Waiting for 'merge 121'; then Request indexing for the new URL.
+Facts: ASI page (asi.nic.in/pages/WorldHeritageCholaTemples) fetched via web-fetch agent = worked. Builders/centuries/features from ASI; Thanjavur-Darasuram 34 km (Trawell, single source). UNESCO page still blocked (PROVENANCE_REQUIRED); 1987/2004 taken from existing site table. Sources conflict on Kumbakonam-Darasuram (3 vs 8 km) and hours -> omitted, page says ask us. Row 7 stays In progress (Madurai/Rameswaram post still to do).
+Checked: JSON-LD parsed, internal links, post date 12:30 IST. No Jekyll build.
+Next: evening = Part A improve (Tempo TVM or /taxi/kochi-airport/).

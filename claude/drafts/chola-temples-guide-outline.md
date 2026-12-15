@@ -1,5 +1,5 @@
 # Outline: Great Living Chola Temples by private car (rollout row 7 supporting post)
-Status 14 Dec midday: NOT built. WebFetch of whc.unesco.org/en/list/250 and Wikipedia was blocked (permission not answered), WebSearch gave links only. No PR opened (quality rule).
+Status 15 Dec midday: BUILT as PR #121 (ASI facts via web-fetch). Outline kept for reference.
 Slug idea: /blog/great-living-chola-temples-thanjavur-private-car/ (date it EARLIER than current IST time!)
 Target queries: great living chola temples tour, thanjavur brihadisvara temple tour by car, chennai to thanjavur by car, chola temples day trip from trichy.
 

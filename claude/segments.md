@@ -30,3 +30,4 @@
 - 14 Dec morning (Part B): PR #119 tour pages quote-wording fix (compliance). #118 (remove latest/ data from main) still waiting. Midday: Part B or backlog row 7/5 supporting post; evening: Part A improve (Tempo TVM pos 16-20 or /taxi/kochi-airport/ - ask about Ola/Uber claims first).
 - 14 Dec midday (Part B): memory-only, Chola temples guide outline (sources blocked). Evening: Part A improve Tempo TVM.
 - 15 Dec morning (Part B indirect): PR #120 spice/shopping stops guide (row 6 In progress). Midday: Part B row 7 (Madurai/Rameswaram or Thanjavur temple-architecture post); evening: Part A improve (Tempo TVM or /taxi/kochi-airport/). Social idea once live: "Spice shopping in Kerala: whole spices keep their flavour longer".
+- 15 Dec midday (Part B indirect): PR #121 Chola temples guide (row 7 In progress; still to do: Madurai/Rameswaram). Evening: Part A improve. Social idea once live: 'Chola temples: three UNESCO temples, one driver'.
