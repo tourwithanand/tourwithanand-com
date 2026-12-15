@@ -517,3 +517,5 @@ Checked: JSON-LD parsed, internal links, post date 12:30 IST. No Jekyll build.
 Next: evening = Part A improve (Tempo TVM or /taxi/kochi-airport/).
 
 Update 15 Dec (live chat): Anand said "merge 121" - merged (squash, f75642c). Next: Request indexing for https://tourwithanand.com/blog/great-living-chola-temples-thanjavur-private-car/ . Experiment #121 score from 5 Jan 2027. 0 SEO PRs waiting.
+
+Update 15 Dec (live chat): Anand confirmed "indexed" - indexing requested for /blog/great-living-chola-temples-thanjavur-private-car/ . Do not repeat this task.
