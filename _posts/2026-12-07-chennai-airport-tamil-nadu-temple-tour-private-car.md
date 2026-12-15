@@ -165,6 +165,7 @@ chat_card_text: "Landing at Chennai and want Tamil Nadu temples? Send me your da
 <li><strong>Idea 2:</strong> Chennai airport, Mahabalipuram, Thanjavur and the Chola temples, with the driver all the way.</li>
 <li><strong>Idea 3:</strong> Chennai in and Madurai or Trichy out. We do airport pickups at Chennai, Trichy and Madurai, so you do not need to drive back.</li>
 <li><strong>Idea 4:</strong> Add Chettinad, with its merchant mansions and food, between Thanjavur and Madurai. See <a href="/blog/chettinad-mansions-private-car-madurai-trichy/">Chettinad by private car</a>.</li>
+<li><strong>Idea 5:</strong> Spend more time at the Chola temples. See our <a href="/blog/great-living-chola-temples-thanjavur-private-car/">Great Living Chola Temples guide</a> for the three temples, who built them and which airport suits you.</li>
 <li><strong>Idea 5:</strong> Add Hampi or Kerala at the start or end. See our guide on <a href="/blog/bangalore-airport-to-hampi-private-car/">Bangalore airport to Hampi</a>.</li>
 </ul>
 
