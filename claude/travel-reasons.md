@@ -10,3 +10,4 @@ https://master-tourism.digifootprint.gov.in/static/uploads/2026/09/a1ff37713ad39
 - Order after that: houseboat, hill stations, beaches, wildlife, honeymoon, business, medical, Ayurveda, weddings, places of worship, festivals, food, culture shows, cruise stop.
 - "All solutions" is not itemised yet. Do not claim houseboat/hotel/ticket/Ayurveda booking, wheelchair vehicle, company invoicing or port pickup until Anand confirms.
 - 16 Dec: PRs #128 (Munnar-Thekkady), #129 (beaches), #130 (weddings) open, waiting for "merge <n>". Suggest one a day.
+- 16 Dec: Anand wrote "Merge 128 129 130": all merged (munnar-thekkady, beaches, weddings). Ask him to request indexing for the 3 URLs. Open questions: houseboat booking, Ayurveda/tickets, wheelchair vehicle, port pickup.
