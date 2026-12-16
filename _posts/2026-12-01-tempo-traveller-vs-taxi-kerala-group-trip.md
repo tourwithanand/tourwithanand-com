@@ -212,6 +212,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 </div>
 <h3>Choose the Tempo Traveller when</h3>
 <p>Your group lands together, follows one itinerary and wants to talk on the way. This is common for family reunions, wedding guests, office teams, college friends and pilgrim parties. It also avoids the question of who rides in which car every morning.</p>
+<p>Planning for a wedding? See <a href="/blog/kerala-wedding-guest-transport/">wedding guest transport in Kerala</a>.</p>
 <h3>Choose separate cars when</h3>
 <p>Your group is small, arrives at different times, or splits between two hotels. Cars also make sense if grandparents may want to return to the room while others continue sightseeing. For this, see our <a href="/taxi/kochi-airport/">Kochi Airport taxi service</a>.</p>
 
