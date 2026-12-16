@@ -220,6 +220,7 @@ keywords: "car with driver kerala, kerala taxi service, private driver kerala, k
 <li><strong>Day 6 – Thekkady to Alleppey (about 4 hours).</strong> Board your houseboat for a night on the backwaters.</li>
 <li><strong>Day 7 – Alleppey to Kochi Airport (about 2.5 hours).</strong> Fly home, or continue south to Varkala for beach days.</li>
 </ol>
+<p>Spending more time in the hills? Read <a href="/blog/munnar-thekkady-holiday-by-private-car/">planning a Munnar and Thekkady holiday by private car</a>.</p>
 <p>Prefer a ready-made plan? Explore our <a href="/south-india-tours/5-day-kerala-family-package/">5-Day Kerala Family Holiday</a>, <a href="/south-india-tours/7-day-kerala-wildlife/">7-Day Kerala Wildlife Tour</a>, <a href="/south-india-tours/7-day-luxury-kerala-honeymoon/">7-Day Luxury Kerala Honeymoon</a> and <a href="/south-india-tours/7-day-kerala-culture-heritage/">7-Day Kerala Cultural Immersion</a>, or browse all <a href="/south-india-tours/">South India tours</a>. Every itinerary can be changed to fit your dates and hotels.</p>
 
 <h2 id="booking">Booking Checklist: What to Ask Before You Confirm</h2>
