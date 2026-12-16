@@ -163,6 +163,7 @@ chat_card_text: "Going to Varkala from Trivandrum Airport? Send me your flight t
 
 <p class="blog-intro"><strong>Short answer:</strong> The distance from Trivandrum (Thiruvananthapuram) Airport to Varkala is about 45 km, around 1 hour 15 minutes by road. It is about the same from Varkala Beach back to the airport. The easiest way with luggage is to <a href="/trivandrum-airport-taxi/">pre-book a Trivandrum Airport taxi</a> to your hotel. We are direct providers: no middleman, no commission, no hidden charges. We send the fare on WhatsApp before you book.</p>
 <p style="text-align:center;margin:0 0 34px;"><a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20taxi%20from%20Trivandrum%20Airport%20to%20Varkala." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_top">Airport to Varkala: Get the Fare</a> &nbsp; <a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20taxi%20from%20Varkala%20to%20Trivandrum%20Airport.%20My%20flight%20time%20is%3A" class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_top_return">Varkala to Airport: Book Pickup</a></p>
+<p>Still choosing a beach? Compare <a href="/blog/kerala-beaches-by-private-car/">Kerala beaches by private car</a>.</p>
 
 <nav class="blog-toc" aria-label="Contents">
 <p>In this guide</p>
