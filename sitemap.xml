@@ -4,7 +4,7 @@ layout: null
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  {% for page in site.pages %}{% if page.canonical_url %}{% continue %}{% endif %}
+  {% for page in site.pages %}{% if page.canonical_url %}{% continue %}{% endif %}{% if page.sitemap == false %}{% continue %}{% endif %}
     {% if page.url contains '.xml' or page.url contains 'assets' or page.url contains '404' or page.url contains 'css' %}
       {% continue %}
     {% endif %}
@@ -16,7 +16,7 @@ layout: null
     </url>
   {% endfor %}
 
-  {% for post in site.posts %}{% if post.canonical_url %}{% continue %}{% endif %}
+  {% for post in site.posts %}{% if post.canonical_url %}{% continue %}{% endif %}{% if post.sitemap == false %}{% continue %}{% endif %}
     <url>
       <loc>{{ site.url }}{{ post.url }}</loc>
       <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
@@ -25,7 +25,7 @@ layout: null
     </url>
   {% endfor %}
 
-  {% for taxi in site.taxi_routes %}{% if taxi.canonical_url %}{% continue %}{% endif %}
+  {% for taxi in site.taxi_routes %}{% if taxi.canonical_url %}{% continue %}{% endif %}{% if taxi.sitemap == false %}{% continue %}{% endif %}
     <url>
       <loc>{{ site.url }}{{ taxi.url }}</loc>
       <changefreq>monthly</changefreq>
@@ -33,7 +33,7 @@ layout: null
     </url>
   {% endfor %}
 
-  {% for tempo in site.tempo_routes %}{% if tempo.canonical_url %}{% continue %}{% endif %}
+  {% for tempo in site.tempo_routes %}{% if tempo.canonical_url %}{% continue %}{% endif %}{% if tempo.sitemap == false %}{% continue %}{% endif %}
     <url>
       <loc>{{ site.url }}{{ tempo.url }}</loc>
       <changefreq>monthly</changefreq>
@@ -41,7 +41,7 @@ layout: null
     </url>
   {% endfor %}
 
-  {% for tour in site.tour_packages %}{% if tour.canonical_url %}{% continue %}{% endif %}
+  {% for tour in site.tour_packages %}{% if tour.canonical_url %}{% continue %}{% endif %}{% if tour.sitemap == false %}{% continue %}{% endif %}
     <url>
       <loc>{{ site.url }}{{ tour.url }}</loc>
       {% if tour.last_modified_at %}<lastmod>{{ tour.last_modified_at | date: '%Y-%m-%d' }}</lastmod>{% endif %}
