@@ -552,3 +552,11 @@ Update 16 Dec (live chat): Anand said "Merge 126" - merged (squash). 3 tour page
 - PR #131: sitemap honours sitemap:false, 2 broken tempo links, logo URL. Local build possible with apt jekyll (4.3) + crawl of _site.
 - Not reproducible locally: "links to redirect" 52 (ask for Ahrefs export). lp noindex pages are intentional. "Title too long" 115: not an error; shorten only pages with impressions, later.
 - 16 Dec: "Merge 131" -> merged. Waiting for Anand: Ahrefs "links to redirect" list.
+
+## 2026-12-16 (Wed) - MIDDAY run (12:53 IST) - Part B (safety guide, improve)
+Data: export of 15 Dec. Open SEO PRs at start: 0.
+Done: PR #132 https://github.com/tourwithanand/tourwithanand-com/pull/132 - is-kerala-safe guide. Waiting for 'merge 132'. Existing page, no indexing request needed. No new page (4 new travel-reason pages already went live today).
+Facts: emergency numbers from GOV.UK India pages and keralatourism.org things-to-note; women's helpline omitted (1090 vs 1091 conflict).
+Checked: JSON-LD parsed, internal links vs permalinks, PR diff = 1 file. No Jekyll build.
+Note: branch name seo-daily-2026-12-16-midday had been used earlier today (#126); merged its history, no force push. Use a topic suffix next time.
+Next: evening = Part A improve, Tempo Kochi.
