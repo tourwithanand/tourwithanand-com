@@ -535,3 +535,5 @@ Top queries: erumeli spot booking time 69, tempo traveller in trivandrum 38 (28d
 Learn: nothing 21 days old yet (first: 17 Dec, #32/#34).
 Done: PR #123 https://github.com/tourwithanand/tourwithanand-com/pull/123 - Varkala guide for airport distance searches. Waiting for 'merge 123'. Rollout Tracker rows 4, 6, 7 set to In progress.
 Next: midday = Part B (e.g. is-kerala-safe page: pos 15, USA impressions, 0 clicks; or Madurai/Rameswaram post Thu). Evening = Part A improve (Tempo Kochi not touched this week).
+
+Update 16 Dec (live chat): Anand said "Merge 123" - merged (squash, bcc6b88). Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ . Experiment #123 score from 6 Jan 2027. 0 SEO PRs waiting.
