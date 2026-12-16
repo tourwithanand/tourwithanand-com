@@ -544,3 +544,6 @@ PR #124 (vehicles, Mattancherry photo/video; blurred Urbania rear) and PR #125 (
 Update 16 Dec (live chat): Anand said "Merge 124, Merge 125" - both merged (squash). Request indexing not needed for new URLs (existing pages only). 0 SEO PRs waiting.
 
 Update 16 Dec (live chat): Anand said "Merge 126" - merged (squash). 3 tour pages now labelled sample routes. 0 SEO PRs waiting.
+
+## 16 Dec (evening chat)
+- PR #127 merged: /blog/visiting-family-in-kerala-airport-pickup/ (first travel-reason page). Anand: request indexing in Search Console. Next: houseboat page (ask whether he books the houseboat).
