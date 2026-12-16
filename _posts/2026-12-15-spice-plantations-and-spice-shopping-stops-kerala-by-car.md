@@ -2,7 +2,7 @@
 layout: default
 title: "Spice Plantations and Spice Shopping Stops in Kerala by Private Car"
 date: 2026-12-15 05:30:00 +0530
-last_modified_at: 2026-12-15 05:30:00 +0530
+last_modified_at: 2026-12-16 06:30:00 +0530
 description: "Planning a spice plantation visit or spice shopping in Kerala? Which spices grow around Thekkady, where Kerala Tourism says to buy them, Kochi spice market notes, and how to add stops to a private car trip."
 permalink: /blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/
 image: "/images/ertiga-taxi-kerala-tea-plantation.webp"
@@ -217,6 +217,11 @@ chat_card_text: "Want a spice plantation stop on your Kerala trip? Send me your 
 <li>Check your airline's baggage rules for your flight home, and ask your own country's customs rules for food items.</li>
 <li>Decide where you want to stop before the day starts. We do not sell spices and do not push any shop. You choose the stops and pay shops yourself.</li>
 </ul>
+
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:flex-start;margin:22px 0;">
+      <figure style="margin:0;flex:1 1 260px;max-width:340px;"><img src="/images/guests/guests-tasting-banana-chips.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Guests tasting banana chips at a shop counter in Kerala" style="width:100%;height:auto;display:block;border-radius:12px;"><figcaption style="font-size:14px;color:#4a505a;text-align:center;margin-top:8px;">Tasting banana chips before buying</figcaption></figure>
+      <figure style="margin:0;flex:1 1 260px;max-width:560px;"><img src="/images/guests/guests-at-chips-and-spices-shop.webp" width="1200" height="904" loading="lazy" decoding="async" alt="Guests talking with a shop assistant outside a chips and spices shop in Kerala" style="width:100%;height:auto;display:block;border-radius:12px;"><figcaption style="font-size:14px;color:#4a505a;text-align:center;margin-top:8px;">A chips and spices stop with our guests</figcaption></figure>
+    </div>
 
 <h2 id="route">Fitting It Into Your Route</h2>
 <p>Here are two sample ideas, not fixed packages. We plan the real route with you, and the number of days is your choice.</p>
