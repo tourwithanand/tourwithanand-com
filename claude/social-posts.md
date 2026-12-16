@@ -201,7 +201,7 @@ Send your group size and flight time on WhatsApp: +91 94006 20615
 - Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-hill-road.webp (real Ertiga, no people, 600x800, not used before). 4:5 JPEG crop 600x750 at social/2026-12-16-ertiga-hill-road-4x5.jpg on seo-memory. Caption does not claim it was taken at Varkala. Live URL not tested; file is in repo main.
 - Facts used (guide): about 45 km, about 1 hr 15 min, 24 hours with advance booking, car may not reach every cliff door. No fare (no Trivandrum routes in fare files).
 - Search Console 7d (arrived after first commit): many Trivandrum-Varkala distance searches, top two 14 impressions each at position about 11. Instagram + Facebook 14-day posts read: no Varkala-only post.
-- Status: DRAFT sent to Anand, not published.
+- Status: Anand replied "Post" 16 Dec. PUBLISHED both. Instagram media id 18206802871379883 (4:5 JPEG from seo-memory raw URL). Facebook photo post id 1562241970716306_1710288571109620.
 
 Instagram caption:
 Landing at Trivandrum and heading to Varkala? 🌊
