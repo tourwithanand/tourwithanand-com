@@ -1,51 +1,53 @@
 query,clicks,impressions,ctr,position
 erumeli spot booking time,0,69,0,8.4
-cochin airport taxi,0,18,0,75.9
-honeymoon kochi,0,15,0,49.3
-kochi airport to munnar taxi fare,0,10,0,38.9
-kochi airport to munnar taxi,0,9,0,63.8
-cochin airport to amrita hospital distance,0,8,0,8.1
-cochin airport to munnar,0,8,0,46.4
-kochi airport cab,0,8,0,80.1
-amrita hospital to airport distance,0,7,0,6.7
-trivandrum airport cab services,0,7,0,82.9
-trivandrum airport taxi,0,7,0,83.9
-trivandrum airport taxi service,0,7,0,76
-cabs in kochi airport,0,6,0,82
-kochi airport to amrita hospital distance,0,6,0,4.7
+cochin airport taxi,0,16,0,76
+honeymoon kochi,0,15,0,50.2
+kochi airport to munnar taxi,0,10,0,65
+kochi airport to munnar taxi fare,0,10,0,36.8
+kochi airport cab,0,8,0,79.2
+tempo traveller in trivandrum,0,8,0,17.4
+cabs in kochi airport,0,7,0,82.1
+kochi airport taxi,0,7,0,74.1
+kochi airport to amrita hospital distance,0,7,0,5.1
+trivandrum airport cab services,0,7,0,82.6
+trivandrum airport taxi,0,7,0,84.6
+trivandrum airport taxi service,0,7,0,75.4
+amrita hospital to airport distance,0,6,0,6.5
+cochin airport to amrita hospital distance,0,6,0,8.2
+trivandrum tempo traveller,0,6,0,16.8
+cochin airport to munnar,0,5,0,43.4
 is kerala safe,0,5,0,26.4
-kochi airport taxi,0,5,0,76.4
-cochin airport taxi service,0,4,0,87
-is kerala safe for tourists,0,4,0,25.5
-tempo traveller in trivandrum,0,4,0,20.8
-trivandrum tempo traveller,0,4,0,18.5
+is kerala safe for tourists,0,5,0,26.4
+tempo traveller on rent in trivandrum,0,5,0,19.2
+vandiperiyar spot booking time,0,5,0,10.6
+airport taxi trivandrum,0,4,0,66.2
+tempo traveller in kochi,0,4,0,69.8
 airport taxi kochi,0,3,0,74.3
 amrita hospital to kochi airport distance,0,3,0,10.3
+avoki resort to trivandrum airport distance,0,3,0,53
+cochin airport taxi service,0,3,0,87.3
+nilakkal to sathram,0,3,0,10.7
 taxi service from cochin airport to munnar,0,3,0,50.7
-tempo traveller on rent in trivandrum,0,3,0,19.7
-airport taxi trivandrum,0,2,0,53.5
+tour with anand,2,2,1,1
 airport-taxi-ernakulam660813.blog-gold.com,0,2,0,1
 anand cab service,0,2,0,46.5
 how to book that,0,2,0,4.5
 is kerala india safe,0,2,0,29
 is ola available in kochi airport,0,2,0,6.5
-kerala and,0,2,0,69.5
 kerala safety,0,2,0,29.5
-kerala tours,0,2,0,36
 kochi airport taxi services,0,2,0,80.5
-kochi airport to guruvayur temple taxi fare,0,2,0,48
 kochi airport to munnar cab fare,0,2,0,44
 munnar to cochin airport distance,0,2,0,62
 munnar to kochi airport distance,0,2,0,38
-tempo traveller in kochi,0,2,0,64.5
+nearest airport to thekkady kerala,0,2,0,77
 tempo traveller trivandrum,0,2,0,16
+tvm airport to thampanoor bus stand,0,2,0,67.5
 vandiperiyar spot booking,0,2,0,7
 12 seater tempo traveller trivandrum,0,1,0,11
 12 seater traveller in trivandrum,0,1,0,10
 24 7 ride reviews,0,1,0,42
 6 murugan temple tour from bangalore,0,1,0,6
 6 padai veedu trip,0,1,0,72
-abad plaza to kochi airport distance,0,1,0,9
 airport taxi cochin,0,1,0,73
 aluva to cochin airport uber price,0,1,0,9
 anand tours and travels,0,1,0,5
@@ -59,26 +61,34 @@ cok airport taxi,0,1,0,81
 distance from munnar to kochi airport,0,1,0,39
 distance to airport from my location,0,1,0,9
 distance to amrita hospital,0,1,0,10
+does kochi have uber,0,1,0,1
 does ola uber work in kochi,0,1,0,11
-domestic arrival,0,1,0,7
-how safe is kerala,0,1,0,1
+dubai and kerala holiday with a private driver,0,1,0,7
+erumeli spot booking contact number,0,1,0,31
+how about at the airport?,0,1,0,8
 is it safe to travel to kerala now,0,1,0,48
 is ola available in kochi,0,1,0,10
 is ola or uber available in kochi airport,0,1,0,6
+is there uber in kochi,0,1,0,1
 kerala airport taxi,0,1,0,63
 kerala airport to sabarimala distance,0,1,0,10
 kerala honeymoon packages 7 days,0,1,0,74
+kerala is safe or not,0,1,0,9
 kerala tour package,0,1,0,12
-kerala tour package from usa,0,1,0,87
 kerala tour packages from malaysia,0,1,0,32
+kerala tours,0,1,0,45
 kerala trip package,0,1,0,18
 kochi airport to athirapally distance,0,1,0,18
 kochi airport to pamba bus,0,1,0,14
 kochi to pamba,0,1,0,48
+kochi to sabarimala,0,1,0,93
 kochi to thekkady,0,1,0,80
 local transport options,0,1,0,5
 munnar airport,0,1,0,51
+nearest airport to kanyakumari,0,1,0,46
 nearest airport to sabarimala temple,0,1,0,63
+nearest airport to thekkady,0,1,0,71
+nilakkal spot booking time today,0,1,0,20
 singapore to kerala,0,1,0,46
 taxi at cochin airport,0,1,0,83
 taxi cochin airport,0,1,0,77
@@ -86,13 +96,17 @@ taxi kochi airport,0,1,0,70
 tempo traveller for kerala tour,0,1,0,76
 tempo traveller rent in ernakulam,0,1,0,49
 tempo traveller rent in kochi,0,1,0,45
+thampanoor to airport bus timings,0,1,0,66
 thekkady from kochi,0,1,0,82
+thekkady to cochin,0,1,0,65
+thekkady to madurai airport distance,0,1,0,82
 tour and travels kochi,0,1,0,51
 traveller in trivandrum,0,1,0,19
 traveller trivandrum,0,1,0,11
 trivandrum,0,1,0,3
 trivandrum airport prepaid taxi rates,0,1,0,53
 trivandrum airport taxi booking,0,1,0,78
+trivandrum north railway station to airport distance,0,1,0,93
 trivandrum traveller booking,0,1,0,12
 uber taxi cochin airport,0,1,0,1
 usa tour packages from kerala,0,1,0,80
