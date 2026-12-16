@@ -547,3 +547,7 @@ Update 16 Dec (live chat): Anand said "Merge 126" - merged (squash). 3 tour page
 
 ## 16 Dec (evening chat)
 - PR #127 merged: /blog/visiting-family-in-kerala-airport-pickup/ (first travel-reason page). Anand: request indexing in Search Console. Next: houseboat page (ask whether he books the houseboat).
+
+## 16 Dec (Ahrefs email, crawl 15 Dec, health 97)
+- PR #131: sitemap honours sitemap:false, 2 broken tempo links, logo URL. Local build possible with apt jekyll (4.3) + crawl of _site.
+- Not reproducible locally: "links to redirect" 52 (ask for Ahrefs export). lp noindex pages are intentional. "Title too long" 115: not an error; shorten only pages with impressions, later.
