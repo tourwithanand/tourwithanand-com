@@ -551,3 +551,4 @@ Update 16 Dec (live chat): Anand said "Merge 126" - merged (squash). 3 tour page
 ## 16 Dec (Ahrefs email, crawl 15 Dec, health 97)
 - PR #131: sitemap honours sitemap:false, 2 broken tempo links, logo URL. Local build possible with apt jekyll (4.3) + crawl of _site.
 - Not reproducible locally: "links to redirect" 52 (ask for Ahrefs export). lp noindex pages are intentional. "Title too long" 115: not an error; shorten only pages with impressions, later.
+- 16 Dec: "Merge 131" -> merged. Waiting for Anand: Ahrefs "links to redirect" list.
