@@ -19,3 +19,5 @@ Pages with 0 impressions and 0 clicks in every export: 3-day-kerala-transit, 4-d
 Suggestion (needs Anand's yes in chat): top 3 = 3-day-kerala-transit, 5-day-coastal-escape, 7-day-nri-group-tour -> 301 to /south-india-tours/ (or /private-driver-kerala/). Alternative: keep them and relabel as "sample route ideas".
 Status: reported 14 Dec - waiting for Anand.
 Technical audit 14 Dec: 2 pairs of route pages share a meta description (deshadan-backwater-resort / lemon-tree-vembanad; kumily-town / cardamom-county). No broken internal links, no invalid JSON-LD, no multi-H1.
+
+16 Dec (Anand, "Do best way" on redirect vs keep): chose KEEP and label the 3 tour pages as sample routes (PR #126). No redirect. Do not ask about redirecting these 3 again.
