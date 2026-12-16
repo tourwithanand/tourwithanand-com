@@ -157,3 +157,9 @@ Questions: houseboat booking (still open); is the 'VIP airport meet & greet' / '
 2. Decide 'yes redirect tours' or 'keep' for 3-day-kerala-transit, 5-day-coastal-escape, 7-day-nri-group-tour (asked 14 Dec)
 3. Ask 3 recent guests for a Tripadvisor review (draft in report; link in facts.md)
 Question: houseboat booking (do you arrange it or only the car to the jetty?) - still open.
+
+## Given 16 Dec (waiting for confirmation)
+1. Reply 'merge 123'; Request indexing for https://tourwithanand.com/blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/ (from 15 Dec) and https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ after merge
+2. Send one-way fares Trivandrum Airport -> Varkala, Kovalam, Kanyakumari (Sedan, Ertiga, Innova)
+3. Ask 3 recent guests for a Tripadvisor review (draft in report; link in facts.md)
+Questions: 'yes redirect tours' or 'keep'; houseboat booking (do you arrange it or only the car?).

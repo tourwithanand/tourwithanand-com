@@ -526,3 +526,12 @@ Done: PR #122 https://github.com/tourwithanand/tourwithanand-com/pull/122 - /blo
 Checked: front matter only, 1 file. Opening time still stated as not found.
 
 Update 15 Dec (live chat): Anand said "Merge 122" - merged (squash, 160afce). Existing page, no indexing request needed. Experiment #122 score from 5 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-16 (Wed) - MORNING run - Taxi Trivandrum (improve)
+Data: export of 15 Dec (6-12 Dec vs 29 Nov-5 Dec). Open SEO PRs at start: 0.
+Impr this/last (clicks): Taxi Kochi 171/141 (0/0), best kochi airport taxi 60.2; Tempo Kochi 12/5 (0/0); Taxi TVM 73/26 (0/0), best 59.7; Tempo TVM 49/18 (1/0), best 10.2; Part B pages (own page grouping) 191/133 (6/2). Site 8 clicks, 464 impr.
+Organic Search enquiries 4 vs 8 (WA 2 vs 7, calls 2 vs 1); organic sessions 35. Part B pages, target countries 28d impr: UK 22, USA 19, AUS 9.
+Top queries: erumeli spot booking time 69, tempo traveller in trivandrum 38 (28d). Pages with impr, 0 clicks: amrita 102, aravana 97, /taxi/kochi-airport/ 80, TVM arrival guide 68.
+Learn: nothing 21 days old yet (first: 17 Dec, #32/#34).
+Done: PR #123 https://github.com/tourwithanand/tourwithanand-com/pull/123 - Varkala guide for airport distance searches. Waiting for 'merge 123'. Rollout Tracker rows 4, 6, 7 set to In progress.
+Next: midday = Part B (e.g. is-kerala-safe page: pos 15, USA impressions, 0 clicks; or Madurai/Rameswaram post Thu). Evening = Part A improve (Tempo Kochi not touched this week).
