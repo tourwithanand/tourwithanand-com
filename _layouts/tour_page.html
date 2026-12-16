@@ -66,9 +66,10 @@ layout: default
     <div class="kt-hero-inner">
       <div class="kt-hero-text">
         <nav class="kt-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/south-india-tours/">South India Tours</a> › <span>{{ page.package_name }}</span></nav>
-        <span class="kt-eyebrow">Private tour · {{ page.duration }}</span>
+        <span class="kt-eyebrow">{% if page.sample_route %}Sample route idea{% else %}Private tour{% endif %} · {{ page.duration }}</span>
         <h1>{{ h1 }}</h1>
         <p class="kt-lead">{{ d.lead | default: page.meta_desc }}</p>
+        {% if page.sample_route %}<p class="kt-sample"><strong>This is a sample route, not a fixed package.</strong> We plan the real trip with you: your dates, number of days and stops. Price is quoted on WhatsApp. We are direct providers: no middleman, no commission, no hidden charges.</p>{% endif %}
         <div class="kt-ctas">
           <a href="{{ wa_link }}" class="kt-btn" target="_blank" rel="noopener" data-track="whatsapp_click" data-src="package_{{ page.package_slug }}_hero">Get a Quote on WhatsApp</a>
           <a href="tel:+919400620615" class="kt-btn-outline" data-track="call_click" data-src="package_{{ page.package_slug }}_hero">Call +91 94006 20615</a>
@@ -258,6 +259,7 @@ layout: default
 .kt-eyebrow { display: inline-block; color: #7a5800; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase; font-weight: 600; margin-bottom: 12px; }
 .kt-hero h1 { font-family: 'Playfair Display', serif; color: #1b1e24; font-size: clamp(2rem, 3.6vw, 3.1rem); line-height: 1.15; margin: 0 0 16px; }
 .kt-lead { color: #1b1e24; font-size: 1.12rem; line-height: 1.7; margin: 0 0 26px; }
+.kt-sample { background: #fbf9f4; border: 1px solid rgba(255,204,0,.45); border-radius: 10px; padding: 12px 16px; font-size: 14.5px; line-height: 1.6; margin: -10px 0 24px; }
 .kt-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
 .kt-ctas-center { justify-content: center; margin-top: 22px; }
 .kt-btn, .kt-btn-outline { display: inline-block; padding: 15px 26px; border-radius: 6px; font-weight: 700; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; text-align: center; transition: transform .25s, box-shadow .25s, background .25s; }
