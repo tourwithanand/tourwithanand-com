@@ -165,3 +165,5 @@ Question: houseboat booking (do you arrange it or only the car to the jetty?) - 
 Questions: 'yes redirect tours' or 'keep'; houseboat booking (do you arrange it or only the car?).
 
 16 Dec (Anand, verbatim "All pages indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ , /blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/ and /private-driver-kerala/ (read as also the photo pages: /tempo-traveller-rentals-kochi-kerala/, /taxi/kochi-airport/). Do NOT ask again. Still open: Trivandrum one-way fares; review requests; redirect-tours decision; houseboat booking question.
+
+16 Dec (Anand, verbatim "Indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/is-kerala-safe-for-tourists/ (PR #132). Do NOT ask again.
