@@ -9,3 +9,4 @@ https://master-tourism.digifootprint.gov.in/static/uploads/2026/09/a1ff37713ad39
 - Page 1: visiting family in Kerala — PR #127 (merged 16 Dec, "Merge 127"; 54fb418). Publish one new page per day/PR.
 - Order after that: houseboat, hill stations, beaches, wildlife, honeymoon, business, medical, Ayurveda, weddings, places of worship, festivals, food, culture shows, cruise stop.
 - "All solutions" is not itemised yet. Do not claim houseboat/hotel/ticket/Ayurveda booking, wheelchair vehicle, company invoicing or port pickup until Anand confirms.
+- 16 Dec: PRs #128 (Munnar-Thekkady), #129 (beaches), #130 (weddings) open, waiting for "merge <n>". Suggest one a day.
