@@ -540,3 +540,5 @@ Update 16 Dec (live chat): Anand said "Merge 123" - merged (squash, bcc6b88). Ne
 
 ## 2026-12-16 - live chat: Anand's photos and videos
 PR #124 (vehicles, Mattancherry photo/video; blurred Urbania rear) and PR #125 (guest photos and meal videos) open, waiting for 'merge 124' / 'merge 125'. Ask: restaurant/shop staff visible in #125 - OK with them?
+
+Update 16 Dec (live chat): Anand said "Merge 124, Merge 125" - both merged (squash). Request indexing not needed for new URLs (existing pages only). 0 SEO PRs waiting.
