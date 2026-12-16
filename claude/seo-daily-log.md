@@ -567,3 +567,5 @@ Update 16 Dec (live chat): Anand said "Merge 132" - merged (squash, d820d7c). Ex
 Data: export of 15 Dec (7-13 Dec). Open SEO PRs at start: 0.
 Done: PR #133 https://github.com/tourwithanand/tourwithanand-com/pull/133 - /tempo-traveller-ernakulam/ (title "for Rent", USP, quote message, 2 real Traveller photos, links, 2 FAQs, llms.txt). Waiting for 'merge 133'. Existing page, no indexing request needed.
 Checked: JSON-LD parsed, 11 FAQs = schema, internal links vs permalinks, nothing removed. No Jekyll build.
+
+Update 16 Dec (live chat): Anand said "Merge 133" - merged (squash, cfb879d). Existing page, no indexing request needed. Experiment #133 score from 6 Jan 2027. 0 SEO PRs waiting.
