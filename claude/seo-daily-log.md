@@ -537,3 +537,6 @@ Done: PR #123 https://github.com/tourwithanand/tourwithanand-com/pull/123 - Vark
 Next: midday = Part B (e.g. is-kerala-safe page: pos 15, USA impressions, 0 clicks; or Madurai/Rameswaram post Thu). Evening = Part A improve (Tempo Kochi not touched this week).
 
 Update 16 Dec (live chat): Anand said "Merge 123" - merged (squash, bcc6b88). Next: Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ . Experiment #123 score from 6 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-16 - live chat: Anand's photos and videos
+PR #124 (vehicles, Mattancherry photo/video; blurred Urbania rear) and PR #125 (guest photos and meal videos) open, waiting for 'merge 124' / 'merge 125'. Ask: restaurant/shop staff visible in #125 - OK with them?
