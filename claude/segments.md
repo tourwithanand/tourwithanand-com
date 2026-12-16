@@ -33,3 +33,4 @@
 - 15 Dec midday (Part B indirect): PR #121 Chola temples guide (row 7 In progress; still to do: Madurai/Rameswaram). Evening: Part A improve. Social idea once live: 'Chola temples: three UNESCO temples, one driver'.
 - 16 Dec morning (Taxi Trivandrum): PR #123 Varkala guide distance. Midday: Part B (is-kerala-safe). Evening: Tempo Kochi. Thu 17 Dec: score #32/#34; new content Madurai/Rameswaram. Social idea: "Landing at Trivandrum? Varkala is about 45 km".
 - 16 Dec midday (Part B): PR #132 safety guide upgrade (open). Evening: Tempo Kochi improve. Social idea once live: 'Save these numbers before you land in Kerala: 112 and 1800 11 1363'.
+- 16 Dec evening (Tempo Kochi): PR #133 Ernakulam tempo page (open). Next Tempo Kochi: /tempo-traveller-aluva/ (pos 8, 3 impr). Social idea once live: 'Wedding guests landing in Kochi? Send us one list'.
