@@ -194,3 +194,32 @@ We have 12, 17 and 26 seater Tempo Travellers, and a Force Urbania, ready at Koc
 Sizes and details: https://tourwithanand.com/tempo-traveller-kochi-airport/
 
 Send your group size and flight time on WhatsApp: +91 94006 20615
+
+## 2026-12-16 (Wed) - Trivandrum airport to Varkala taxi
+- Topic: promotes the Varkala guide (updated 16 Dec, #123). Practical tip: cliff hotels, send map pin. (9 Dec post covered Kovalam/Varkala/Poovar in general.)
+- Link: https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-hill-road.webp (real Ertiga, no people, 600x800, not used before). 4:5 JPEG crop 600x750 at social/2026-12-16-ertiga-hill-road-4x5.jpg on seo-memory. Caption does not claim it was taken at Varkala. Live URL not tested; file is in repo main.
+- Facts used (guide): about 45 km, about 1 hr 15 min, 24 hours with advance booking, car may not reach every cliff door. No fare (no Trivandrum routes in fare files).
+- Status: DRAFT sent to Anand, not published.
+
+Instagram caption:
+Landing at Trivandrum and heading to Varkala? 🌊
+
+It is about 45 km from the airport, around 1 hour 15 minutes by road. Our taxi runs 24 hours with advance booking.
+
+Staying on the cliff? A car may not reach every door. Ask your hotel where the car can stop and send us the map pin.
+
+Varkala guide: link in bio.
+
+#Varkala #TrivandrumAirport #VarkalaBeach #KeralaTravel #KeralaTaxi
+
+Facebook post:
+Flying into Trivandrum for a beach break in Varkala? Here is a simple plan.
+
+Varkala is about 45 km from the airport, around 1 hour 15 minutes in normal traffic. Our Trivandrum airport taxi runs 24 hours with advance booking.
+
+Staying on the cliff? A car may not reach every door. Ask your hotel where the car can stop, then send us that map pin with your flight time, number of people and bags.
+
+Varkala guide: https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/
+
+Ask for your fare on WhatsApp: +91 94006 20615
