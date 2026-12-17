@@ -172,3 +172,5 @@ Questions: 'yes redirect tours' or 'keep'; houseboat booking (do you arrange it 
 1. Reply 'merge 134', then Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/
 2. Answer: (a) houseboat - do you book it, or only the car? (b) Periyar - do you book park tickets/boat rides, or only the car?
 3. Send the Tripadvisor review request to 3 recent guests (link in facts.md)
+
+17 Dec (Anand, verbatim "Given url indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/ (PR #134). Do NOT ask again. Still open: houseboat booking question, Periyar tickets/boat question, 3 review requests.

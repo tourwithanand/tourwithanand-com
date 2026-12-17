@@ -581,3 +581,5 @@ Facts: Tripunder, Trawell, TN Tourism, DT Next (14 Oct 2026 temple phone rule: p
 Questions: houseboat booking? Periyar tickets/boat rides?
 
 Update 17 Dec (live chat): Anand said "Merge 134" - merged (squash, 564a4b5), Pages deploy succeeded. Next: Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/ . Experiment #134 score from 7 Jan 2027. 0 SEO PRs waiting. Rollout row 7 (temple pillar) complete.
+
+Update 17 Dec (live chat): Anand confirmed indexing requested for the Madurai-Rameswaram guide (#134).
