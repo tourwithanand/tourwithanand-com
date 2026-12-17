@@ -592,3 +592,9 @@ Checked: JSON-LD parsed, 8 FAQs = schema. No Jekyll build.
 Next: evening = Part A improve (Tempo Kochi: /tempo-traveller-aluva/).
 
 Update 17 Dec (live chat): Anand said "Merge 135" - merged (squash, de3557a). Existing page, no indexing request needed. Experiment #135 score from 7 Jan 2027.
+
+## 2026-12-17 (Thu) - EVENING run (17:53 IST) - Tempo Kochi (Aluva page, improve)
+Data: export of 17 Dec. Open SEO PRs at start: 0.
+Done: PR #136 https://github.com/tourwithanand/tourwithanand-com/pull/136 - /tempo-traveller-aluva/. Waiting for 'merge 136'. Existing page, no indexing request needed.
+Checked: 12 FAQs = JSON-LD, links, 15/15 WhatsApp+call links have data-loc. No Jekyll build.
+Follow-ups: Ernakulam tempo page still says tolls/parking/allowance "included" (soften per 9 Dec). tempo-traveller-side.webp (Kochi airport tempo page + 3 posts) shows a "Rainbow" sticker - possibly another operator's name; ask Anand whether to blur (not used on Aluva).

@@ -174,3 +174,6 @@ Questions: 'yes redirect tours' or 'keep'; houseboat booking (do you arrange it 
 3. Send the Tripadvisor review request to 3 recent guests (link in facts.md)
 
 17 Dec (Anand, verbatim "Given url indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/ (PR #134). Do NOT ask again. Still open: houseboat booking question, Periyar tickets/boat question, 3 review requests.
+
+## Question for a morning report (added 17 Dec evening)
+- The white Tempo side photo on the Kochi airport tempo page (KL 16 S 4192) has a "Rainbow" sticker. Is that another company's name? If yes, shall we blur it? (same rule as the Urbania, 16 Dec)
