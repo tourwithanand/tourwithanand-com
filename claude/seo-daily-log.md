@@ -579,3 +579,5 @@ Learn: #32/#34 NO CHANGE on clicks (learnings.md). #37/#39 due 18 Dec.
 Done: PR #134 https://github.com/tourwithanand/tourwithanand-com/pull/134 - waiting for 'merge 134'; then Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/
 Facts: Tripunder, Trawell, TN Tourism, DT Next (14 Oct 2026 temple phone rule: phones allowed if switched off, photos banned), Wikipedia, Pleasant Tours. web-fetch agent worked. JSON-LD parsed, links checked, no Jekyll build.
 Questions: houseboat booking? Periyar tickets/boat rides?
+
+Update 17 Dec (live chat): Anand said "Merge 134" - merged (squash, 564a4b5), Pages deploy succeeded. Next: Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/ . Experiment #134 score from 7 Jan 2027. 0 SEO PRs waiting. Rollout row 7 (temple pillar) complete.
