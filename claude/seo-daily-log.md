@@ -583,3 +583,10 @@ Questions: houseboat booking? Periyar tickets/boat rides?
 Update 17 Dec (live chat): Anand said "Merge 134" - merged (squash, 564a4b5), Pages deploy succeeded. Next: Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/ . Experiment #134 score from 7 Jan 2027. 0 SEO PRs waiting. Rollout row 7 (temple pillar) complete.
 
 Update 17 Dec (live chat): Anand confirmed indexing requested for the Madurai-Rameswaram guide (#134).
+
+## 2026-12-17 (Thu) - MIDDAY run (12:53 IST) - Part B Hampi (improve)
+Data: export of 17 Dec (8-14 Dec). Open SEO PRs at start: 0.
+Done: PR #135 https://github.com/tourwithanand/tourwithanand-com/pull/135 - Bangalore airport to Hampi guide (airport distance, car/train/bus/flight table, flight FAQ). Waiting for 'merge 135'. Existing page, no indexing request needed.
+Facts: Evolve Back Hampi (BLR airport 368 km, 5.5 h, to resort), hampi.in (trains, Vittala same-day ticket), Rome2Rio. Ticket prices/hours left out (sources conflict).
+Checked: JSON-LD parsed, 8 FAQs = schema. No Jekyll build.
+Next: evening = Part A improve (Tempo Kochi: /tempo-traveller-aluva/).
