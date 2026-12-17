@@ -590,3 +590,5 @@ Done: PR #135 https://github.com/tourwithanand/tourwithanand-com/pull/135 - Bang
 Facts: Evolve Back Hampi (BLR airport 368 km, 5.5 h, to resort), hampi.in (trains, Vittala same-day ticket), Rome2Rio. Ticket prices/hours left out (sources conflict).
 Checked: JSON-LD parsed, 8 FAQs = schema. No Jekyll build.
 Next: evening = Part A improve (Tempo Kochi: /tempo-traveller-aluva/).
+
+Update 17 Dec (live chat): Anand said "Merge 135" - merged (squash, de3557a). Existing page, no indexing request needed. Experiment #135 score from 7 Jan 2027.
