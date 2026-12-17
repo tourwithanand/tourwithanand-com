@@ -36,4 +36,4 @@
 - 16 Dec evening (Tempo Kochi): PR #133 Ernakulam tempo page (open). Next Tempo Kochi: /tempo-traveller-aluva/ (pos 8, 3 impr). Social idea once live: 'Wedding guests landing in Kochi? Send us one list'.
 
 - 17 Dec morning (Part B indirect): PR #134 Madurai-Rameswaram guide (row 7; mark Done after merge). Midday: Part A improve (not Part B). Evening: Part A or memory-only. Fri 18 improve day; Sat 19 new content: toddy-shop food (row 8) or places of worship (Travel Reasons 11). Social idea once live: "Temple phone rule changed in Tamil Nadu: switch off, no photos".
-- 17 Dec evening (Tempo Kochi): PR #136 Aluva tempo page (open). Both city tempo pages now done; next Tempo Kochi: /tempo-traveller/ route pages or soften Ernakulam tolls wording. Social idea once live: 'Coming by train to Aluva? One Tempo Traveller for the whole group'.
+- 17 Dec evening (Tempo Kochi): PR #136 Aluva tempo page (merged 17 Dec). Both city tempo pages now done; next Tempo Kochi: /tempo-traveller/ route pages or soften Ernakulam tolls wording. Social idea once live: 'Coming by train to Aluva? One Tempo Traveller for the whole group'.
