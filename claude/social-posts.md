@@ -230,6 +230,7 @@ Ask for your fare on WhatsApp: +91 94006 20615
 - Link: https://tourwithanand.com/blog/trivandrum-airport-to-kanyakumari-tempo-traveller/
 - Photo: https://tourwithanand.com/images/fleet/force-traveller-caribbean-front.webp (real Traveller, no guests, 900x1195, not used in posts before). 4:5 JPEG crop 900x1125 at social/2026-12-17-traveller-front-4x5.jpg on seo-memory. Caption does not claim where it was taken; seat count of this vehicle not stated. Live URL not tested; file is in repo main.
 - Facts used (guide): about 95 km, 2.5 to 3 hours each way, Vivekananda Rock Memorial 8 am to 4 pm, reached by boat; 12/17/26 seater + Force Urbania; 24 hours with advance booking. No fares (no Trivandrum routes in fare files).
+- Search Console last 7 days: "tempo traveller in trivandrum" 19 impressions (pos ~11), "closest airport to kanyakumari" 3 (pos 9).
 - Status: DRAFT sent to Anand, not published.
 
 Instagram caption:
