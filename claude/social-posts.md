@@ -224,3 +224,32 @@ Staying on the cliff? A car may not reach every door. Ask your hotel where the c
 Varkala guide: https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/
 
 Ask for your fare on WhatsApp: +91 94006 20615
+
+## 2026-12-17 (Thu) - Trivandrum airport to Kanyakumari day trip by Tempo Traveller
+- Topic: group day trip (guide of 5 Dec). Last Thursday was Kovalam/Poovar.
+- Link: https://tourwithanand.com/blog/trivandrum-airport-to-kanyakumari-tempo-traveller/
+- Photo: https://tourwithanand.com/images/fleet/force-traveller-caribbean-front.webp (real Traveller, no guests, 900x1195, not used in posts before). 4:5 JPEG crop 900x1125 at social/2026-12-17-traveller-front-4x5.jpg on seo-memory. Caption does not claim where it was taken; seat count of this vehicle not stated. Live URL not tested; file is in repo main.
+- Facts used (guide): about 95 km, 2.5 to 3 hours each way, Vivekananda Rock Memorial 8 am to 4 pm, reached by boat; 12/17/26 seater + Force Urbania; 24 hours with advance booking. No fares (no Trivandrum routes in fare files).
+- Status: DRAFT sent to Anand, not published.
+
+Instagram caption:
+Landing at Trivandrum with a group? Kanyakumari can be a day trip. 🌅
+
+It is about 95 km from the airport, around 2.5 to 3 hours each way, so start early. Ride together in a Tempo Traveller (12, 17 or 26 seats) or a Force Urbania. Our service runs 24 hours with advance booking.
+
+Want the sunset and sunrise too? Stay one night.
+
+Kanyakumari guide: link in bio.
+
+#Kanyakumari #TrivandrumAirport #TempoTraveller #SouthIndia #GroupTravel
+
+Facebook post:
+Planning Kanyakumari with a group from Trivandrum airport? It works as a long day trip.
+
+Kanyakumari is about 95 km away, around 2.5 to 3 hours each way. Start early: the Vivekananda Rock Memorial is open from 8 am to 4 pm, and you reach it by boat. Want both sunset and sunrise? Stay one night.
+
+One Tempo Traveller keeps everyone and the bags together. We have 12, 17 and 26 seaters, plus Force Urbania. Our Trivandrum service runs 24 hours with advance booking.
+
+Guide: https://tourwithanand.com/blog/trivandrum-airport-to-kanyakumari-tempo-traveller/
+
+Send your group size, bags and date on WhatsApp: +91 94006 20615
