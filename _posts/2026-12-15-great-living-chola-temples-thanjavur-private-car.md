@@ -169,7 +169,7 @@ chat_card_text: "Want the Chola temples on your Tamil Nadu trip? Send me your da
 <h2 id="routes">Route Ideas</h2>
 <p>These are sample ideas only, not packages. Each one is changed to fit you, and we quote on WhatsApp.</p>
 <ul>
-<li><strong>Idea 1:</strong> Land at Trichy, visit Thanjavur and Darasuram, then continue to Madurai.</li>
+<li><strong>Idea 1:</strong> Land at Trichy, visit Thanjavur and Darasuram, then continue to Madurai, and on to <a href="/blog/madurai-rameswaram-temple-tour-private-car/">Rameswaram</a>.</li>
 <li><strong>Idea 2:</strong> Land at Chennai, Mahabalipuram, Gangaikondacholapuram, Darasuram and Thanjavur, then fly out from Trichy.</li>
 <li><strong>Idea 3:</strong> Thanjavur and the Chola temples, <a href="/blog/chettinad-mansions-private-car-madurai-trichy/">Chettinad mansions</a>, then Madurai.</li>
 </ul>
