@@ -3,8 +3,8 @@
 
 | Date | PR | Change | Target query / page | Before | Score from | Result |
 |---|---|---|---|---|---|---|
-| 26 Nov | #32 | Price in title, PAA answers, internal links | /taxi/kochi-airport/ ("kochi airport taxi": no impressions) | 16.5 / 19 / 2 / 10.5% | 17 Dec | - |
-| 26 Nov | #34 | Terminal arrivals guide on page | /taxi/kochi-airport/ | same as #32 (cannot separate) | 17 Dec | - |
+| 26 Nov | #32 | Price in title, PAA answers, internal links | /taxi/kochi-airport/ ("kochi airport taxi": no impressions) | 16.5 / 19 / 2 / 10.5% | 17 Dec  | NO CHANGE on clicks (scored 17 Dec: page 54.6 / 83 impr / 0 clicks, 7-13 Dec; new head terms now show) |
+| 26 Nov | #34 | Terminal arrivals guide on page | /taxi/kochi-airport/ | same as #32 (cannot separate) | 17 Dec  | NO CHANGE on clicks (scored 17 Dec: page 54.6 / 83 impr / 0 clicks, 7-13 Dec; new head terms now show) |
 | 27 Nov | #37 | 6 blog links to airport page | /taxi/kochi-airport/ | same as #32 (cannot separate) | 18 Dec | - |
 | 27 Nov | #39 | 37 redirects for 404s | Search Console 404 count | 51 | 18 Dec | - |
 | 28 Nov | #41 | New guide /blog/trivandrum-airport-arrival-guide/ + 3 internal links | "trivandrum airport taxi" -> /trivandrum-airport-taxi/ | page 74.8 / 32 / 0 / 0%; query 88 / 7 / 0 (28d: 82.2 / 16) | 19 Dec | - |
@@ -69,3 +69,4 @@
 - 2026-12-16 PR #123: /blog/trivandrum-airport-to-varkala-taxi/ title/description, both-direction answer + return WhatsApp button, distance table, 1 FAQ. Target: "varkala to trivandrum airport distance", "trivandrum airport to varkala distance". Before (28d export of 15 Dec): 'varkala to trivandrum airport distance' 7 impr pos 10.4; 'trivandrum airport to varkala distance' 5 / 9.8; 'beach distance' 3 / 8; page 7d 37 impr / pos 12.9 / 0 clicks; no organic enquiries listed. Score 21 days after merge (overlaps #87 scoring 29 Dec).
 - 2026-12-16 (midday) PR #132: /blog/is-kerala-safe-for-tourists/ short answer + WhatsApp, emergency numbers, monsoon, government advice, 3 FAQs, description. Target: "is kerala safe", "is kerala safe for tourists", "kerala safety". Before (28d export of 15 Dec): 9 impr pos 25.3, 9 impr pos 26, 5 impr pos 25; 0 clicks; page 7d 38 impr / pos 15.4. Score 21 days after merge.
 - 2026-12-16 (evening) PR #133: /tempo-traveller-ernakulam/ title/description, USP, hero quote message, real photos, 2 FAQs, links. Target: "tempo traveller rent in ernakulam" and enquiries. Before (28d export of 15 Dec): query 2 impr pos 49.5, 0 clicks; page not in 7d page list; enquiries 12 WhatsApp + 3 calls (28d, all channels - likely mostly paid). Score 21 days after merge.
+- 2026-12-17 PR #134: new guide /blog/madurai-rameswaram-temple-tour-private-car/ + links from Chennai temple and Chola guides + llms.txt. Target: "madurai rameswaram tour", "madurai to rameswaram by car". Before: page new (0 impr, 0 enquiries). Score from 7 Jan 2027.

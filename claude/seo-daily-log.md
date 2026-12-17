@@ -569,3 +569,13 @@ Done: PR #133 https://github.com/tourwithanand/tourwithanand-com/pull/133 - /tem
 Checked: JSON-LD parsed, 11 FAQs = schema, internal links vs permalinks, nothing removed. No Jekyll build.
 
 Update 16 Dec (live chat): Anand said "Merge 133" - merged (squash, cfb879d). Existing page, no indexing request needed. Experiment #133 score from 6 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-17 (Thu) - MORNING run - Part B indirect (Madurai-Rameswaram guide, rollout row 7) - new content day
+Data: export of 16 Dec (7-13 Dec vs 30 Nov-6 Dec). Open SEO PRs at start: 0.
+Impr this/last (clicks), best pos: Taxi Kochi 184/139 (0/0) 58.6; Tempo Kochi 12/7 (0/0) 62.5; Taxi TVM 74/34 (0/0) 57.8; Tempo TVM 52/26 (1/0) 10.7; Part B pages 99/78 (2/2). Site 6 clicks, 482 impr.
+Organic Search enquiries 3 vs 6 (WA 2 vs 5, calls 1 vs 1); organic sessions 37. AI Assistant: WA 7 vs 1, calls 2 vs 0. Paid WA 37 vs 66.
+Target countries (28d impr, all queries): USA 39, UK 25, UAE 16, AUS 10.
+Learn: #32/#34 NO CHANGE on clicks (learnings.md). #37/#39 due 18 Dec.
+Done: PR #134 https://github.com/tourwithanand/tourwithanand-com/pull/134 - waiting for 'merge 134'; then Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/
+Facts: Tripunder, Trawell, TN Tourism, DT Next (14 Oct 2026 temple phone rule: phones allowed if switched off, photos banned), Wikipedia, Pleasant Tours. web-fetch agent worked. JSON-LD parsed, links checked, no Jekyll build.
+Questions: houseboat booking? Periyar tickets/boat rides?

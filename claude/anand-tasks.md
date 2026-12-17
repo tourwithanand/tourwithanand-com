@@ -167,3 +167,8 @@ Questions: 'yes redirect tours' or 'keep'; houseboat booking (do you arrange it 
 16 Dec (Anand, verbatim "All pages indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/trivandrum-airport-to-varkala-taxi/ , /blog/spice-plantations-and-spice-shopping-stops-kerala-by-car/ and /private-driver-kerala/ (read as also the photo pages: /tempo-traveller-rentals-kochi-kerala/, /taxi/kochi-airport/). Do NOT ask again. Still open: Trivandrum one-way fares; review requests; redirect-tours decision; houseboat booking question.
 
 16 Dec (Anand, verbatim "Indexed done"): DONE - Request indexing for https://tourwithanand.com/blog/is-kerala-safe-for-tourists/ (PR #132). Do NOT ask again.
+
+## Given 17 Dec (waiting for confirmation)
+1. Reply 'merge 134', then Request indexing for https://tourwithanand.com/blog/madurai-rameswaram-temple-tour-private-car/
+2. Answer: (a) houseboat - do you book it, or only the car? (b) Periyar - do you book park tickets/boat rides, or only the car?
+3. Send the Tripadvisor review request to 3 recent guests (link in facts.md)

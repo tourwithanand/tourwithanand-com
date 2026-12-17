@@ -45,3 +45,4 @@
 - 8 Dec 2026: PR #90 merged ("Merge 90" from Anand) - Sabarimala airport guide upgrade.
 - 16 Dec 2026: PR #132 opened - Is Kerala safe guide upgrade.
 - 16 Dec 2026: PR #132 merged ("Merge 132" from Anand) - Is Kerala safe guide.
+- 17 Dec 2026: PR #134 opened - Madurai to Rameswaram temple trip guide.
