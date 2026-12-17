@@ -254,3 +254,4 @@ One Tempo Traveller keeps everyone and the bags together. We have 12, 17 and 26 
 Guide: https://tourwithanand.com/blog/trivandrum-airport-to-kanyakumari-tempo-traveller/
 
 Send your group size, bags and date on WhatsApp: +91 94006 20615
+- Replaced 17 Dec (Anand "Ok"): reposted with brand-free side photo and "Urbania". New Instagram media id 18395636563233719, Facebook post id 1562241970716306_1711494190989058. Old Facebook post deleted; old Instagram post deletion: see next note.
