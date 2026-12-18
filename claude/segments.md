@@ -37,3 +37,4 @@
 
 - 17 Dec morning (Part B indirect): PR #134 Madurai-Rameswaram guide (row 7; mark Done after merge). Midday: Part A improve (not Part B). Evening: Part A or memory-only. Fri 18 improve day; Sat 19 new content: toddy-shop food (row 8) or places of worship (Travel Reasons 11). Social idea once live: "Temple phone rule changed in Tamil Nadu: switch off, no photos".
 - 17 Dec evening (Tempo Kochi): PR #136 Aluva tempo page (merged 17 Dec). Both city tempo pages now done; next Tempo Kochi: /tempo-traveller/ route pages or soften Ernakulam tolls wording. Social idea once live: 'Coming by train to Aluva? One Tempo Traveller for the whole group'.
+- 18 Dec morning (Tempo Trivandrum): PR #137 page title/FAQ/links. Midday: Part B or Tempo Kochi; evening: Part A improve (Taxi TVM /trivandrum-airport-taxi/ links). Sat 19 Dec new content: toddy-shop food (row 8) or places of worship. Social idea once live: 'Group landing in Trivandrum? One Tempo Traveller, one quote'.

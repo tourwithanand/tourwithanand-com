@@ -600,3 +600,12 @@ Checked: 12 FAQs = JSON-LD, links, 15/15 WhatsApp+call links have data-loc. No J
 Follow-ups: Ernakulam tempo page still says tolls/parking/allowance "included" (soften per 9 Dec). tempo-traveller-side.webp (Kochi airport tempo page + 3 posts) shows a "Rainbow" sticker - possibly another operator's name; ask Anand whether to blur (not used on Aluva).
 
 Update 17 Dec (live chat): Anand said "Merge 136" - merged (squash, fa48324). Existing page, no indexing request needed. Experiment #136 score from 7 Jan 2027. 0 SEO PRs waiting.
+
+## 2026-12-18 (Fri) - MORNING run - Tempo Trivandrum (improve)
+Data: export of 17 Dec (8-14 Dec; no newer export). Open SEO PRs at start: 0.
+Impr this/last (clicks): Taxi Kochi 174/149 (0/0); Tempo Kochi 12/8 (0/0); Taxi TVM 96/34 (0/0); Tempo TVM 56/31 (1/0). Site 6 clicks, 516 impr.
+Organic Search enquiries 3 vs 4 (WA 2 vs 3, call 1 vs 1); organic sessions 36. AI Assistant WA 7 vs 1. Paid WA 25 vs 70.
+Learn: #37 = #32 NO CHANGE; #39 NO DATA (404 count not exported).
+Done: PR #137 https://github.com/tourwithanand/tourwithanand-com/pull/137 - Tempo TVM page. Waiting for 'merge 137'. Existing page, no indexing request.
+Checked: JSON-LD parsed, 15 FAQs = schema, links. No Jekyll build.
+Open questions: houseboat booking; Periyar tickets; Rainbow sticker on tempo side photo; redirect-tours decision.
