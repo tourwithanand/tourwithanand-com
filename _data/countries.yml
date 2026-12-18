@@ -42,6 +42,8 @@ uk:
       a: "We quote in Indian rupees and agree the payment method with you on WhatsApp when you book. The quote is fixed and all-inclusive, so the amount does not change during your trip."
     - q: "Will someone meet me at Kochi Airport after an overnight flight?"
       a: "Yes. We track your flight and your driver waits at arrivals with a name board, even if you land early in the morning or your flight is delayed. Anand personally welcomes our guests at Kochi Airport."
+    - q: "Is this an escorted group tour, and can I have a guide?"
+      a: "No. Our tours are private: the trip is planned around your own group, with your own car and driver, and not as a fixed-date group departure. A guide can be added on request as a separate extra charge, mostly English-speaking. Tell Anand on WhatsApp where you would like one and it will be included in your quote."
 
 usa:
   slug: usa
@@ -124,6 +126,8 @@ australia:
       a: "Yes. Australian passport holders can usually apply online for India's e-Tourist Visa, and Cochin International Airport accepts e-Visa arrivals. Check the latest rules on indianvisaonline.gov.in before you book."
     - q: "Can you arrange a car for a family with children?"
       a: "Yes. We choose the vehicle by group size and luggage, from an Ertiga or Innova Crysta for families to a Tempo Traveller for larger groups."
+    - q: "Can I have a private tour guide as well as a driver?"
+      a: "Yes. A guide can be added on request as a separate extra charge, and guides are mostly English-speaking. Your driver looks after the driving and your comfort. Tell Anand on WhatsApp where you would like a guide and it will be included in your quote."
 
 canada:
   slug: canada
