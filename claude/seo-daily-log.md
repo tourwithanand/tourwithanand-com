@@ -609,3 +609,5 @@ Learn: #37 = #32 NO CHANGE; #39 NO DATA (404 count not exported).
 Done: PR #137 https://github.com/tourwithanand/tourwithanand-com/pull/137 - Tempo TVM page. Waiting for 'merge 137'. Existing page, no indexing request.
 Checked: JSON-LD parsed, 15 FAQs = schema, links. No Jekyll build.
 Open questions: houseboat booking; Periyar tickets; Rainbow sticker on tempo side photo; redirect-tours decision.
+
+Update 18 Dec (live chat): Anand said "Merge 137" - merged (squash, c5c73da). Existing page, no indexing request needed. Experiment #137 score from 8 Jan 2027. 0 SEO PRs waiting.
