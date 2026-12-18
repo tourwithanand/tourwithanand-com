@@ -1,103 +1,105 @@
 query,clicks,impressions,ctr,position
-nilakkal to pamba,0,28,0,10.3
-tempo traveller in trivandrum,0,26,0,12.2
-trivandrum airport to varkala distance,0,14,0,10.7
-varkala to trivandrum airport distance,0,14,0,10.6
-honeymoon kochi,0,12,0,49.1
-cochin airport taxi,0,11,0,79.3
-kochi airport cab,0,10,0,66.3
+nilakkal to pamba,0,29,0,10.3
+varkala to trivandrum airport distance,0,23,0,10.1
+tempo traveller in trivandrum,0,20,0,11.9
+trivandrum airport to varkala distance,0,20,0,9.9
+honeymoon kochi,0,13,0,46.9
+thiruvananthapuram airport to varkala distance,0,11,0,9.4
 tempo traveller trivandrum,1,9,0.1111,10.4
-trivandrum airport taxi service,0,9,0,57.8
+kochi airport cab,0,9,0,65.1
 aravana counter pamba,0,8,0,10
-kochi airport to amrita hospital distance,0,8,0,6.4
+kochi airport to amrita hospital distance,0,8,0,6.2
 tour with anand,5,7,0.7143,1.4
-is ola uber available in kochi,0,7,0,6.9
-trivandrum airport cab services,0,7,0,73.4
-trivandrum tempo traveller,0,7,0,17
+trivandrum airport taxi service,0,7,0,51.6
+trivandrum tempo traveller,0,7,0,13.9
+amrita hospital to kochi airport distance,0,6,0,6.8
+cochin to alleppey distance by taxi,0,6,0,46.2
+distance from cochin airport to athirapally waterfalls,0,6,0,34.8
+does ola uber work in kochi,0,6,0,8.7
 is kerala safe for tourists,0,6,0,23.2
-kochi airport taxi,0,6,0,50.7
-kochi airport to munnar taxi fare,0,6,0,35.7
-thiruvananthapuram airport to varkala distance,0,6,0,10.2
-trivandrum airport taxi,0,6,0,68.5
-amrita hospital to kochi airport distance,0,5,0,6.8
-cochin to alleppey distance by taxi,0,5,0,46.2
-distance from cochin airport to athirapally waterfalls,0,5,0,30.6
-is ola available in kochi,0,5,0,9.2
-kochi airport to munnar taxi,0,5,0,62.2
+is ola uber available in kochi,0,6,0,6.5
+trivandrum airport cab services,0,6,0,72.7
+trivandrum airport taxi,0,6,0,75.7
+amrita hospital to airport distance,0,5,0,7.4
+is uber available 24 hours in kochi,0,5,0,10
+kochi airport to munnar taxi fare,0,5,0,34.6
+kochi airport to pamba distance,0,5,0,34.6
+nilakkal to pamba vehicle pass,0,5,0,6
 trivandrum airport to varkala beach distance,0,5,0,8.6
-amrita hospital to airport distance,0,4,0,7.8
-cabs in kochi airport,0,4,0,79.5
 closest airport to kanyakumari,0,4,0,7.8
-does ola uber work in kochi,0,4,0,9.2
-is ola or uber available in kochi airport,0,4,0,6.5
-is uber available 24 hours in kochi,0,4,0,10
-kochi airport to pamba distance,0,4,0,37.2
-munnar to kochi airport distance,0,4,0,33.5
-nilakkal to pamba vehicle pass,0,4,0,5
+cochin airport taxi,0,4,0,81.8
+is kerala safe,0,4,0,16.5
+is ola available in kochi,0,4,0,9.2
+is ola available in kochi airport,0,4,0,5.8
+is ola or uber available in kochi airport,0,4,0,6.8
+kochi airport taxi,0,4,0,47.5
+kochi airport to guruvayur temple distance,0,4,0,34.2
+kochi airport to munnar taxi,0,4,0,60
+nilakkal to kochi airport distance,0,4,0,5.8
+thiruvananthapuram international airport trv to varkala buy,0,4,0,10.2
+varkala to thiruvananthapuram airport distance,0,4,0,9.8
+thiruvananthapuram international airport trv to varkala,1,3,0.3333,9.7
 bengaluru airport to hampi,0,3,0,11.7
+cabs in kochi airport,0,3,0,79
 cochin airport cabs,0,3,0,60.3
-cochin airport to amrita hospital distance,0,3,0,6
-is kerala safe,0,3,0,21.7
-is ola available in kochi airport,0,3,0,5.3
+cochin airport taxi service,0,3,0,72.3
+distance from trivandrum airport to varkala,0,3,0,6.7
 kerala safety,0,3,0,14
-kerala tour packages,0,3,0,17.7
 kochi airport taxi charges,0,3,0,60
 nilakkal aravana counter,0,3,0,10.7
 nilakkal parking to pamba,0,3,0,6.3
-nilakkal to kochi airport distance,0,3,0,7.3
 tempo traveller on rent in kochi,0,3,0,73.3
 trivandrum airport to railway station distance,0,3,0,9
-airport taxi trivandrum,0,2,0,73
+trivandrum airport to varkala,0,3,0,18.7
+usa tour packages from kerala,0,3,0,61.3
+varkala beach to trivandrum airport distance,0,3,0,8.7
 alleppey to kochi airport distance by road,0,2,0,9.5
+aluva to pamba,0,2,0,9.5
 anand day trips,0,2,0,16.5
+anand tempo,0,2,0,29.5
 aravana counter,0,2,0,9
 bangalore airport to hampi,0,2,0,11.5
-cochin airport taxi service,0,2,0,70.5
-cochin to sabarimala,0,2,0,39.5
+cochin airport to amrita hospital distance,0,2,0,5
 cok airport taxi,0,2,0,63.5
-distance from trivandrum airport to varkala,0,2,0,7
 ernakulam,0,2,0,9
 is uber available in kochi airport,0,2,0,10.5
+kerala airport to sabarimala distance,0,2,0,32.5
+kerala tour packages,0,2,0,22
 kochi airport pickup taxi,0,2,0,70
 kochi tempo traveller,0,2,0,62.5
-kottayam to pamba taxi fare,0,2,0,69
+kovalam airport,0,2,0,29.5
+munnar to kochi airport distance,0,2,0,12.5
 nearest airport to pamba,0,2,0,6.5
 nilakkal spot booking contact number,0,2,0,30.5
-taxi service from cochin airport to munnar,0,2,0,70
-tempo traveller for rent in trivandrum,0,2,0,17
+price,0,2,0,4.5
+sabarimala aravana counter,0,2,0,11
 tempo traveller on rent in trivandrum,0,2,0,24.5
 tempo traveller rent in trivandrum,0,2,0,17.5
-tempo traveller rental trivandrum,0,2,0,18.5
 thiruvalla to believers hospital distance,0,2,0,11
 thiruvananthapuram airport to bus stand distance,0,2,0,6
 travancore devaswom board sabarimala prasadam booking,0,2,0,13.5
-trivandrum airport to varkala,0,2,0,21.5
+trivandrum airport to thampanoor bus stand distance,0,2,0,11
+trivandrum central to airport distance,0,2,0,10
 trivandrum traveller booking,0,2,0,10
-uber taxi kochi airport,0,2,0,1
 uber timing in kochi,0,2,0,12.5
-usa tour packages from kerala,0,2,0,61.5
 vandiperiyar,0,2,0,3.5
-varkala beach to trivandrum airport distance,0,2,0,10
-varkala to thiruvananthapuram airport,0,2,0,38.5
-varkala to thiruvananthapuram airport distance,0,2,0,11
+varkala to airport distance,0,2,0,6.5
+1 tin aravana price,0,1,0,10
 12,0,1,0,1
 5 seater car,0,1,0,4
-6 padai murugan temple tour package,0,1,0,79
-6 padai veedu tour,0,1,0,78
+7 seat,0,1,0,8
 7 seater,0,1,0,2
 abad plaza to kochi airport distance,0,1,0,8
-airport near thekkady,0,1,0,55
 airport taxi cochin,0,1,0,67
-airport taxi kerala,0,1,0,92
 airport taxi kochi,0,1,0,74
-airport taxi service trivandrum,0,1,0,74
+airport taxi trivandrum,0,1,0,65
 airport to sabarimala,0,1,0,1
 airport to sabarimala distance,0,1,0,11
 airport transfer,0,1,0,7
+alappuzha to kochi airport,0,1,0,33
+alleppey to kochi airport,0,1,0,32
 aluva,0,1,0,5
-aluva to pamba,0,1,0,9
 anand driver,0,1,0,86
-anand tempo,0,1,0,29
 ananda tour and travel,0,1,0,1
 aravana payasam near me,0,1,0,1
 aravana payasam rate in sabarimala,0,1,0,51
@@ -106,12 +108,10 @@ aravana postal booking,0,1,0,12
 aravana prasadam box price,0,1,0,30
 arupadai veedu tour package from bangalore,0,1,0,34
 athani airport junction to kochi airport distance,0,1,0,49
-bangalore to hampi by car,0,1,0,41
-bangalore to hampi flight,0,1,0,30
+bangalore to hampi flights,0,1,0,18
 best airport,0,1,0,15
 best taxi service in kochi airport,0,1,0,26
-cochin airport to munnar,0,1,0,86
-cochin airport to munnar taxi,0,1,0,64
+cochin airport to alleppey distance,0,1,0,42
 cochin airport to pamba taxi,0,1,0,9
 cochin airport to pamba taxi fare,0,1,0,11
 cochin airport to sabarimala,0,1,0,11
@@ -120,56 +120,56 @@ cochin to sabarimala distance,0,1,0,30
 cp travel and tours anand reviews,0,1,0,11
 departing,0,1,0,9
 depot traveller trivandrum,0,1,0,14
+ernakulam to pamba distance by road,0,1,0,33
+ernakulam to sabarimala,0,1,0,39
 ernakulam to sathram distance,0,1,0,11
-erumeli,0,1,0,11
 evaluate the travel technology company avis on kochi airport: expert advice and recommendations,0,1,0,4
 evaluate the travel technology company enterprise on kochi airport: expert advice and recommendations,0,1,0,10
+famous things to buy in sabarimala,0,1,0,1
 from kochi,0,1,0,22
 hampi airport,0,1,0,22
 how to book darshan tickets in sabarimala,0,1,0,11
-how to book that,0,1,0,5
+how to book sabarimala prasadam online,0,1,0,1
 how to get sabarimala darshan tickets,0,1,0,11
+i will go by train,0,1,0,13
 india post aravana prasadam,0,1,0,25
 india post prasadam service,0,1,0,11
 is kerala dangerous,0,1,0,8
 is kerala india safe,0,1,0,9
-is kerala safe to visit now,0,1,0,10
+is kerala safe?,0,1,0,5
 is uber available in cochin airport,0,1,0,11
-is uber available in kochi,0,1,0,21
-kerala airport taxi,0,1,0,67
-kerala airport to sabarimala distance,0,1,0,56
 kerala airport to varkala distance,0,1,0,6
 kerala economy tour,0,1,0,17
-kerala honeymoon package for 7 days,0,1,0,73
 kerala international,0,1,0,20
 kerala tempo traveller,0,1,0,10
 kerala to germany distance,0,1,0,42
 kerala tour packages from singapore,0,1,0,78
-kerala travel package,0,1,0,65
 kerala travels,0,1,0,58
-kerala trip package,0,1,0,15
 kochi airport prepaid taxi,0,1,0,70
 kochi airport taxi services,0,1,0,66
-kochi airport to guruvayur temple distance,0,1,0,36
 kochi airport to pamba distance by road,0,1,0,11
 kochi airport to sabarimala bus timings,0,1,0,10
 kochi to alleppey distance,0,1,0,10
 kochi to malayattoor distance,0,1,0,66
 kochi to munnar taxi fare,0,1,0,31
 kochi?,0,1,0,5
+kovalam to trivandrum airport,0,1,0,19
 limit,0,1,0,2
+madurai to chettinad distance,0,1,0,20
 nearest airport to kanyakumari,0,1,0,52
 nearest airport to sabarimala temple,0,1,0,19
 nilakal to pampa,0,1,0,10
 nilakkal pamba,0,1,0,14
+nilakkal to pamba bus fare,0,1,0,19
+nilakkal to pamba taxi,0,1,0,9
 nilakkal to pamba walking distance,0,1,0,11
-no uber?,0,1,0,6
 ola in kochi,0,1,0,20
 ola uber in kochi,0,1,0,7
 one person how much,0,1,0,4
 oneway drop,0,1,0,9
 pamba aravana counter,0,1,0,12
 pamba nearest airport,0,1,0,1
+pamba parking online booking price,0,1,0,1
 pamba parking pass,0,1,0,10
 pamba to kochi airport distance,0,1,0,9
 post office sabarimala prasadam,0,1,0,26
@@ -183,19 +183,19 @@ sabarimala spot booking centres,0,1,0,33
 sabarimala to kochi airport distance,0,1,0,11
 sabarimala virtual que booking available date,0,1,0,19
 salem to pamba distance by road,0,1,0,35
-sathram to nilakkal,0,1,0,8
 singapore to kerala,0,1,0,38
-spot booking,0,1,0,8
 taxi at cochin airport,0,1,0,62
+taxi service from cochin airport to munnar,0,1,0,69
 taxi service in trivandrum airport,0,1,0,79
-taxi service trivandrum airport,0,1,0,72
 tempo,0,1,0,3
 tempo traveller 12 seater price in trivandrum,0,1,0,12
+tempo traveller for rent in kochi,0,1,0,75
+tempo traveller for rent in trivandrum,0,1,0,11
 tempo traveller in kochi,0,1,0,92
+tempo traveller rental trivandrum,0,1,0,10
 thampanoor bus stand to airport distance,0,1,0,1
 they said 2,0,1,0,12
 thiruvananthapuram bus stand to airport distance,0,1,0,1
-thiruvananthapuram international airport trv to varkala buy,0,1,0,10
 thiruvananthapuram terminal 1 to terminal 2 distance,0,1,0,34
 tourist van,0,1,0,2
 traveller booking trivandrum,0,1,0,10
@@ -204,17 +204,19 @@ trivandrum airport,0,1,0,5
 trivandrum airport taxi booking,0,1,0,68
 trivandrum airport to erumeli distance,0,1,0,9
 trivandrum airport to kanyakumari distance,0,1,0,14
-trivandrum airport to thampanoor bus stand distance,0,1,0,11
 trivandrum airport to trivandrum north railway station distance,0,1,0,3
+trivandrum airport to vellarada distance,0,1,0,8
+trivandrum city to airport distance,0,1,0,10
 trivandrum to poovar,0,1,0,40
 trv airport to varkala distance,0,1,0,11
 tvm airport to varkala distance,0,1,0,8
 uber cochin airport,0,1,0,16
 uber taxi cochin airport,0,1,0,11
+uber taxi kochi airport,0,1,0,1
 uber taxi kochi rates per km,0,1,0,9
+uk tour packages from kerala,0,1,0,73
 van,0,1,0,3
 vandiperiyar sathram spot booking,0,1,0,10
 varkala airport,0,1,0,43
 varkala to tvm airport distance,0,1,0,11
-what about traveler,0,1,0,2
 அரவணை பிரசாதம்,0,1,0,4
