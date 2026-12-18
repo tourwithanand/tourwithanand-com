@@ -255,3 +255,33 @@ Guide: https://tourwithanand.com/blog/trivandrum-airport-to-kanyakumari-tempo-tr
 
 Send your group size, bags and date on WhatsApp: +91 94006 20615
 - Replaced 17 Dec (Anand "Ok"): reposted with brand-free side photo and "Urbania". New Instagram media id 18395636563233719, Facebook post id 1562241970716306_1711494190989058. Old Facebook post deleted; old Instagram media 17921547390260101: delete call said it does not exist and it was not in the media list (likely already removed; asked Anand to check the profile).
+
+## 2026-12-18 (Fri) - Sabarimala: return pickup, Nilakkal and Pamba
+- Topic: where cars and tempos drop and pick up, 5 hours notice for return. Different angle from 11 Dec (late-night arrival).
+- Link: https://tourwithanand.com/blog/nilakkal-to-pamba-drop-and-pickup-points/
+- Photo: https://tourwithanand.com/images/sabarimala-guests-ertiga-kochi-airport-drop.webp (real, on site, guests visible, Anand OK'd 7 Dec). 4:5 JPEG crop 506x632 at social/2026-12-18-sabarimala-drop-4x5.jpg on seo-memory; car grille badge blurred (no brand rule). Small file, low resolution (source is 506 wide).
+- Facts used (guide + sabarimala_fares.yml): cars and 12 seater drop at Pamba, 17/26 seaters at Nilakkal, KSRTC Pamba-Nilakkal, return pickup 5 hours notice, round trip from Rs 7,500 sedan (FB only).
+- Search Console 7d: pull stayed pending at draft time; not used.
+- Status: draft sent to Anand, waiting for "post".
+
+Instagram caption:
+Going to Sabarimala? Plan your return pickup before you go up. 🙏
+
+Cars drop at Pamba. The 12 seater Tempo Traveller also drops at Pamba, while 17 and 26 seaters drop at Nilakkal. Your driver confirms the exact point on the day.
+
+For the return, tell us at least 5 hours ahead so your vehicle reaches Nilakkal on time. KSRTC buses run between Pamba and Nilakkal.
+
+Drop and pickup guide: link in bio.
+
+#Sabarimala #SwamiyeSaranamAyyappa #KochiAirport #SabarimalaYatra #Nilakkal
+
+Facebook post:
+Flying into Kochi for Sabarimala? Plan the return pickup before you go up.
+
+Cars drop at Pamba. The 12 seater Tempo Traveller also drops at Pamba, and the 17 and 26 seaters drop at Nilakkal. After darshan, KSRTC buses run between Pamba and Nilakkal. Please tell us at least 5 hours before you need the return pickup, so your vehicle reaches Nilakkal on time.
+
+A round trip from Kochi airport to Pamba starts from Rs 7,500 (sedan).
+
+Drop and pickup guide: https://tourwithanand.com/blog/nilakkal-to-pamba-drop-and-pickup-points/
+
+Send your flight number, number of pilgrims and date on WhatsApp: +91 94006 20615
