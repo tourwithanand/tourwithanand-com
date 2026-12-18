@@ -219,7 +219,7 @@ margin-top: 25px;
 <p>Read your government's travel advice for India before you book. It covers the whole country and is more cautious than a local view. For example, GOV.UK warns of a risk of sexual assault, including attacks on foreign women in tourist areas and cities, and advises avoiding isolated areas, including beaches, when alone. It also advises against hailing taxis on the street, especially at night. Plan with that in mind, whichever state you visit.</p>
 
 <h2>What to Send Us Before Your Flight</h2>
-<p>For a quote, send your arrival airport, flight number and date, number of people and bags, and the places you want to visit. For longer trips, see <a href="/private-driver-kerala/">private driver in Kerala</a> or <a href="/blog/visiting-family-in-kerala-airport-pickup/">airport pickup when visiting family</a>. Landing at Trivandrum? See our <a href="/trivandrum-airport-taxi/">Trivandrum Airport taxi</a> page.</p>
+<p>For a quote, send your arrival airport, flight number and date, number of people and bags, and the places you want to visit. For longer trips, see <a href="/private-driver-kerala/">private driver in Kerala</a>, our <a href="/south-india-tours/">South India private tours</a> or <a href="/blog/visiting-family-in-kerala-airport-pickup/">airport pickup when visiting family</a>. Landing at Trivandrum? See our <a href="/trivandrum-airport-taxi/">Trivandrum Airport taxi</a> page.</p>
 
 <h2>Frequently Asked Questions</h2>
 <h3>Is it safe to travel in Kerala as a solo female traveler?</h3>
