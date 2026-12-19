@@ -1,0 +1,181 @@
+---
+layout: default
+---
+{% assign c = site.data.countries[page.country] %}
+{% capture wa_text %}Hello Anand, I am planning a Kerala trip from {{ c.short }}. Travellers: __ , bags: __ , dates: __ , arrival airport and flight: __ , places: __ . Please send me a plan and price.{% endcapture %}
+{% capture direct_q %}Is there a middleman or commission when I book?{% endcapture %}
+{% capture direct_a %}No. We are direct providers: no middleman, no commission and no hidden charges. You plan your trip with Anand on WhatsApp and get the price in writing before you travel. A guide can be arranged on request as a separate extra charge.{% endcapture %}
+{% assign wa_text = wa_text | replace: "&", "and" %}{% assign wa_link = "https://wa.me/919400620615?text=" | append: wa_text | uri_escape %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TouristTrip",
+      "@id": "{{ site.url }}{{ page.url }}#trip",
+      "name": {{ c.h1 | jsonify }},
+      "description": {{ c.description | jsonify }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "touristType": {{ c.people | jsonify }},
+      "image": "{{ site.url }}/images/kochi-airport-taxi-anand-welcome-cat.jpg",
+      "provider": {
+        "@type": "TravelAgency",
+        "name": "Tour With Anand",
+        "url": "{{ site.url }}/",
+        "telephone": "+91-94006-20615",
+        "address": { "@type": "PostalAddress", "addressLocality": "Kochi", "addressRegion": "Kerala", "addressCountry": "IN" }
+      },
+      "itinerary": [
+        {% for p in c.packages %}{ "@type": "TouristTrip", "name": {{ p.name | jsonify }}, "url": "{{ site.url }}{{ p.url }}" }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "South India Tours", "item": "{{ site.url }}/south-india-tours/" },
+        { "@type": "ListItem", "position": 3, "name": {{ c.h1 | jsonify }}, "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {% for f in c.faqs %}{ "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } },
+        {% endfor %}{ "@type": "Question", "name": {{ direct_q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ direct_a | jsonify }} } }
+      ]
+    }
+  ]
+}
+</script>
+
+<section class="ct-hero">
+  <div class="ct-hero-inner">
+    <div class="ct-hero-text">
+      <nav class="ct-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/south-india-tours/">South India Tours</a> › <span>{{ c.short }}</span></nav>
+      <span class="ct-eyebrow">Private Kerala tours for {{ c.people }}</span>
+      <h1>{{ c.h1 }}</h1>
+      <p class="ct-intro">{{ c.intro }} <strong>We are direct providers: no middleman, no commission, no hidden charges.</strong></p>
+      <div class="ct-ctas">
+        <a href="{{ wa_link }}" class="luxury-btn" data-track="whatsapp_click" data-src="country_{{ c.slug }}_hero">Plan My Trip on WhatsApp</a>
+        <a href="tel:+919400620615" class="luxury-btn-outline" data-track="call_click" data-src="country_{{ c.slug }}_hero">Call +91 94006 20615</a>
+      </div>
+      <ul class="ct-ticks">
+        <li>Personal welcome at Kochi Airport</li>
+        <li>Fixed, all-inclusive price</li>
+        <li>English-speaking drivers</li>
+        <li>Video call before you book</li>
+      </ul>
+    </div>
+    <div class="ct-hero-img">
+      <img src="/images/kochi-airport-taxi-anand-welcome-cat-900.webp" srcset="/images/kochi-airport-taxi-anand-welcome-cat-900.webp 900w, /images/kochi-airport-taxi-anand-welcome-cat.webp 1680w" sizes="(max-width: 900px) 100vw, 560px" width="1680" height="936" fetchpriority="high" alt="Anand with the Tour With Anand Innova Crysta at Cochin International Airport, ready to welcome {{ c.people }}">
+    </div>
+  </div>
+</section>
+
+{% capture mv_heading %}Arriving from {{ c.name }}? Maxx Is Waiting at Kochi Airport{% endcapture %}
+{% capture mv_src %}country_{{ page.country }}_video{% endcapture %}
+{% include maxx-video.html src=mv_src cta_href=wa_link cta_text="Plan My Kerala Trip" heading=mv_heading %}
+
+<div class="ct-wrap">
+
+  <section class="ct-section">
+    <h2>Flying to Kerala from {{ c.name }}</h2>
+    <p>{{ c.flights }}</p>
+    <p>Whatever your route, you land at <strong>Cochin International Airport (COK)</strong>. Our <a href="/taxi/kochi-airport/">24/7 Kochi Airport taxi service</a> tracks your flight, and your driver waits at arrivals with a name board, with no extra charge if you are delayed.</p>
+  </section>
+
+  <section class="ct-section">
+    <h2>Seeing Hampi or the Tamil Nadu Temples Too?</h2>
+    <p class="ct-arrive">A Kerala trip usually starts at Kochi. For <strong>Hampi</strong>, most travellers land in Bangalore: see <a href="/blog/bangalore-airport-to-hampi-private-car/">Bangalore Airport to Hampi by private car</a>. For <strong>Tamil Nadu temples</strong>, land in Chennai: see <a href="/blog/chennai-airport-tamil-nadu-temple-tour-private-car/">Chennai Airport to the temple towns</a>. Heritage travellers can start with <a href="/blog/unesco-world-heritage-sites-south-india-by-road/">UNESCO sites in South India by road</a>.</p>
+  </section>
+
+  <section class="ct-section ct-two">
+    <div class="ct-card">
+      <h2>Best Time to Visit Kerala from {{ c.name }}</h2>
+      <p>{{ c.season }}</p>
+    </div>
+    <div class="ct-card">
+      <h2>Time Difference &amp; Planning</h2>
+      <p>{{ c.time }}</p>
+      <p class="ct-small"><strong>Visa:</strong> most visitors to India need a visa, and many nationalities can apply online for India's e-Tourist Visa; Cochin International Airport accepts e-Visa arrivals. Rules change, so always check the official portal, <a href="https://indianvisaonline.gov.in/" rel="nofollow noopener" target="_blank">indianvisaonline.gov.in</a>, before booking flights.</p>
+    </div>
+  </section>
+
+  <section class="ct-section">
+    <h2>How Long to Stay &amp; Suggested Itineraries</h2>
+    <p>{{ c.stay }}</p>
+    <div class="ct-packages">
+      {% for p in c.packages %}
+      <a href="{{ p.url }}" class="ct-pkg">
+        <h3>{{ p.name }}</h3>
+        <span>{{ p.note }}</span>
+        <em>View itinerary &rarr;</em>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="ct-small">Every itinerary can be changed to your dates, hotels and pace. See all <a href="/south-india-tours/">Kerala and South India tours</a>.</p>
+  </section>
+
+  <section class="ct-section">
+    <h2>Why {{ c.people }} Choose Tour With Anand</h2>
+    <ul class="ct-why">
+      <li><strong>Personally welcomed by Anand.</strong> Anand himself receives our guests at Kochi Airport, so your trip starts with a familiar face.</li>
+      <li><strong>Meet your driver before you book.</strong> Video call us on Google Meet or WhatsApp, see the car and talk to the driver.</li>
+      {% for pt in c.points %}<li>{{ pt }}</li>
+      {% endfor %}
+      <li><strong>No blunders, no excuses.</strong> Hygienic, well-maintained cabs and an educated, experienced team supporting every step of your travel.</li>
+    </ul>
+  </section>
+
+  {% capture trust_src %}country_{{ c.slug }}_trust{% endcapture %}
+  {% include tour-trust.html wa=wa_link src=trust_src %}
+
+  <section class="ct-section">
+    <h2>First Stops from Kochi Airport</h2>
+    <div class="ct-table-wrap">
+      <table class="ct-table">
+        <thead><tr><th>Kochi Airport to</th><th>Distance</th><th>Drive time</th></tr></thead>
+        <tbody>
+          <tr><td><a href="/taxi/kochi-airport-to-fort-kochi/">Fort Kochi</a></td><td>45 km</td><td>1.5 hours</td></tr>
+          <tr><td><a href="/taxi/kochi-airport-to-alleppey/">Alleppey (houseboats)</a></td><td>85 km</td><td>2.5 hours</td></tr>
+          <tr><td><a href="/taxi/kochi-airport-to-munnar/">Munnar (tea hills)</a></td><td>110 km</td><td>3.5 hours</td></tr>
+          <tr><td><a href="/taxi/kochi-airport-to-thekkady/">Thekkady (Periyar)</a></td><td>150 km</td><td>4.5 hours</td></tr>
+          <tr><td><a href="/taxi/kochi-airport-to-varkala/">Varkala (beach)</a></td><td>200 km</td><td>5 hours</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="ct-small">Read our guide to <a href="/blog/kerala-car-with-driver-taxi-guide/">hiring a car with driver in Kerala</a>, or see <a href="/kochi-airport-taxi-routes/">all Kochi Airport taxi routes</a>.</p>
+    <p class="ct-small">Coming home rather than sightseeing? Read <a href="/blog/visiting-family-in-kerala-airport-pickup/">airport pickup and family trips when visiting family in Kerala</a>.</p>
+  </section>
+
+  <section class="ct-section">
+    <h2>Questions from {{ c.people }}</h2>
+    <div class="ct-faq">
+      {% for f in c.faqs %}
+      <details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {% endfor %}
+      <details><summary>{{ direct_q }}</summary><p>{{ direct_a }}</p></details>
+    </div>
+  </section>
+
+  <section class="ct-final">
+    <h2>Plan Your Kerala Trip from {{ c.name }}</h2>
+    <p>Tell us your dates, your group and the places you want to see. Anand will reply on WhatsApp with an itinerary and one clear, all-inclusive price.</p>
+    <div class="ct-ctas ct-center">
+      <a href="{{ wa_link }}" class="luxury-btn" data-track="whatsapp_click" data-src="country_{{ c.slug }}_final">Plan My Trip on WhatsApp</a>
+      <a href="tel:+919400620615" class="luxury-btn-outline" data-track="call_click" data-src="country_{{ c.slug }}_final">Call Anand</a>
+    </div>
+  </section>
+
+  <nav class="ct-others" aria-label="Kerala tours from other countries">
+    <span>Kerala tours from:</span>
+    {% for pair in site.data.countries %}{% assign o = pair[1] %}{% if o.slug != c.slug %}<a href="/kerala-tours-from-{{ o.slug }}/">{{ o.short }}</a>{% endif %}{% endfor %}
+  </nav>
+
+</div>
+
+<!-- WhatsApp / call taps are tracked once per button by the global listener in default.html (data-src = button_location). -->
+
+{% include ct-styles.html %}

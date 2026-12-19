@@ -1,0 +1,178 @@
+# Extra, hand-written content for single taxi route pages (used by _layouts/taxi_page.html).
+# The top key is the page's to_slug. Add only checked facts. Never put fares here (fares live in airport_fares.yml).
+# faqs are added to the page's FAQ list AND its FAQPage schema: plain text only.
+
+amrita-hospital:
+  quick_heading: "Kochi Airport to Amrita Hospital: distance and travel time"
+  quick_answer: "Amrita Hospital (AIMS), Edappally, is about 25 km by road from Kochi (Cochin) International Airport. The drive usually takes 35 to 60 minutes depending on traffic; plan on about 45 minutes. The distance from Amrita Hospital back to the airport is about the same."
+  wa_text: "Hi Anand, I need a taxi between Kochi Airport and Amrita Hospital."
+  cta: "Get the Amrita Hospital fare on WhatsApp"
+  sections:
+    - heading: "Ways to get from Cochin Airport to Amrita Hospital"
+      paragraphs:
+        - "With luggage or a patient, a taxi is the simplest choice: it goes door to door, with no changes on the way."
+      points:
+        - "Pre-booked private taxi: send us your flight number and arrival time on WhatsApp, and the fare is confirmed before you book."
+        - "Prepaid taxi or app cab at the airport: arranged after you land."
+        - "Public transport: a bus links the airport with Aluva Metro station, followed by the metro and a short local ride. Check current timings before you travel. It means several changes with bags."
+    - heading: "Amrita Hospital address and phone numbers"
+      paragraphs:
+        - "Amrita Hospital, Ponekkara, AIMS P.O., Edappally, Kochi 682 041, Kerala, India."
+        - "As listed on the hospital's website (checked 29 November 2026): appointments 0484 668 2100 or 0484 285 2100; emergency 0484 668 1234 or 0484 285 1234; international patients (International Healthcare Service, also WhatsApp) +91 79949 99523."
+        - "Coming from abroad? Ask the hospital's international team about appointments, the invitation letter for your visa and interpreters before you travel. Tour With Anand is a taxi service and is not part of the hospital."
+    - heading: "Flying in for treatment: what to send us"
+      paragraphs:
+        - "A short WhatsApp message with these details helps us send the right car:"
+      points:
+        - "Flight number and arrival date (flight-delay waiting is included in our standard airport transfers)."
+        - "Number of people and bags."
+        - "Whether anyone uses a wheelchair or needs help getting in and out of the car."
+        - "Where to stop: hospital entrance or your accommodation nearby."
+      after: "A taxi is not an ambulance. If the patient needs medical care or must lie down during the journey, ask the hospital to arrange an ambulance."
+    - heading: "Going back: Amrita Hospital to Kochi Airport"
+      paragraphs:
+        - "For your flight home, allow up to an hour for the drive, then add the time your airline asks you to be at the airport (often about three hours before an international flight). Book the pickup a day ahead if you can, and tell us if the discharge time changes."
+  links:
+    - text: "All Kochi Airport taxi fares"
+      url: "/taxi/kochi-airport/#fares"
+    - text: "Kochi Airport to Aster Medcity taxi"
+      url: "/taxi/kochi-airport-to-aster-medcity/"
+    - text: "Kochi Airport to Lakeshore Hospital taxi"
+      url: "/taxi/kochi-airport-to-lakeshore-hospital/"
+    - text: "Kochi Airport to Rajagiri Hospital taxi"
+      url: "/taxi/kochi-airport-to-rajagiri-hospital/"
+    - text: "Tempo traveller from Kochi Airport (large families)"
+      url: "/tempo-traveller-kochi-airport/"
+  stay_note: true
+  faqs:
+    - q: "How far is Amrita Hospital from Cochin International Airport?"
+      a: "About 25 km by road. The same distance applies from Amrita Hospital back to Kochi Airport, although the exact figure depends on the route the driver takes."
+    - q: "How long does it take from Kochi Airport to Amrita Hospital?"
+      a: "Usually 35 to 60 minutes by road. Allow the longer time at busy hours or in heavy rain."
+    - q: "How much is a taxi from Kochi Airport to Amrita Hospital?"
+      a: "Send us your arrival time, number of people and bags on WhatsApp (+91 94006 20615). We confirm the exact fare before you book, and you do not need to pay anything to get a quote."
+    - q: "Can I book a taxi for a late night arrival?"
+      a: "Yes, our service is available 24 hours a day. Book ahead and send your flight number so the driver knows when you land."
+
+thekkady:
+  quick_heading: "Kochi Airport to Thekkady: distance and travel time"
+  quick_answer: "Thekkady (Kumily, near Periyar National Park) is about 152 km by road from Kochi (Cochin) International Airport. Plan for 4 to 5 hours in a taxi (up to 5 hours at most), because the last part is a winding hill road with bends, small towns and slow trucks."
+  wa_text: "Hi Anand, I need a taxi from Kochi Airport to Thekkady."
+  cta: "Get the Thekkady fare on WhatsApp"
+  sections:
+    - heading: "Ways to get from Cochin Airport to Thekkady"
+      paragraphs:
+        - "Thekkady has no airport or railway station of its own, so you will finish the journey by road. The choices are:"
+      points:
+        - "Private taxi from the airport: one car from the terminal to your hotel in Kumily or Thekkady, with no changes. This is the easiest option with luggage, children or after a long flight."
+        - "Bus: you first need to reach a bus stand in Ernakulam or Kottayam, then take a long-distance bus to Kumily. It can take much longer and is hard with heavy bags."
+        - "Tour package: if you also want Munnar, Alleppey or other places, ask us for a combined car-with-driver trip so you do not have to book each leg."
+    - heading: "What the drive is like"
+      paragraphs:
+        - "The first half is on main roads out of the airport area. After the plains, the road climbs into the Western Ghats with many bends, tea and cardamom hills and small towns. Our route page lists the misty Kuttikkanam hills and Pine Forest viewpoints as the usual photo stops. Tell your driver if you want a tea or toilet break."
+        - "If you get car sick on bends, sit in front and ask the driver to drive slowly on the hill section. We suggest an Innova Crysta for more legroom on this road; a sedan or Ertiga works for smaller groups."
+    - heading: "Best time to leave the airport"
+      paragraphs:
+        - "Flights that land in the morning can reach Thekkady by afternoon. If you land late at night, you can still be picked up (our airport taxi is available 24 hours), but many guests prefer to rest near the airport and start early the next day, as the hill road is easier in daylight. Our other business Cowboy Dorms is an AC dorm hostel near Cochin Airport if you need a bed before an early start."
+        - "Boat rides on Periyar Lake and park activities run at fixed times of day and the schedule can change. Check the current timings and tickets with the Periyar Tiger Reserve or Kerala Tourism before you plan your first day, and let us know your plan so we can suggest when to leave."
+    - heading: "Planning your Thekkady trip"
+      paragraphs:
+        - "Most visitors stay two nights: one day for the lake and the forest, one for spice plantations and a village or cooking experience. Many travellers combine Thekkady with Munnar (hills and tea) and Alleppey or Kumarakom (backwaters) before flying out of Kochi. The same car and driver can stay with you for the whole trip, and we can also arrange a return drop to the airport."
+  links:
+    - text: "Kochi Airport to Munnar taxi"
+      url: "/taxi/kochi-airport-to-munnar/"
+    - text: "Kochi Airport to Alleppey taxi"
+      url: "/taxi/kochi-airport-to-alleppey/"
+    - text: "Kochi Airport to Vagamon taxi"
+      url: "/taxi/kochi-airport-to-vagamon/"
+    - text: "Kochi Airport taxi fares and booking"
+      url: "/taxi/kochi-airport/#fares"
+    - text: "Private driver in Kerala (multi-day trips)"
+      url: "/private-driver-kerala/"
+    - text: "Tempo traveller from Kochi to Thekkady (groups)"
+      url: "/tempo-traveller/kochi-to-thekkady/"
+  stay_note: true
+  faqs:
+    - q: "How far is Thekkady from Kochi Airport?"
+      a: "About 152 km by road to Thekkady. The exact distance depends on where your hotel is."
+    - q: "How long does it take from Cochin Airport to Thekkady by taxi?"
+      a: "Plan for 4 to 5 hours, and up to 5 hours at most. The hill road, small towns, traffic and any stops decide how long it takes."
+    - q: "How much is a taxi from Kochi Airport to Thekkady?"
+      a: "Send us your arrival time, number of people and bags on WhatsApp (+91 94006 20615). We confirm the fare before you book, and getting a quote is free."
+    - q: "Is there an airport or train station in Thekkady?"
+      a: "No. Most visitors fly into Kochi (Cochin) International Airport and drive to Thekkady, usually by taxi."
+    - q: "Can I combine Thekkady with Munnar or Alleppey in one trip?"
+      a: "Yes. We can plan one car with a driver for the whole route, for example Kochi Airport, Munnar, Thekkady, Alleppey and back to the airport. Message us your dates and we will suggest a plan."
+    - q: "Can I be picked up late at night for Thekkady?"
+      a: "Yes, our airport taxi is available 24 hours. Many guests still choose to sleep near the airport and start early, because the hill road is easier in daylight."
+
+alleppey:
+  quick_heading: "Kochi Airport to Alleppey: distance and travel time"
+  quick_answer: "Alleppey (Alappuzha) is about 85 km by road from Kochi (Cochin) International Airport. A taxi usually takes 2 to 2.5 hours, depending on traffic around Ernakulam and the time of day. We are direct providers: no middleman, no commission and no hidden charges. The fixed fare for your car is in the fare table below, and we confirm it on WhatsApp before you book."
+  wa_text: "Hi Anand, I need a taxi from Kochi Airport to Alleppey. Number of people and bags: ... Flight number and arrival time: ... Drop point (hotel, houseboat jetty): ..."
+  cta: "Get the Alleppey fare on WhatsApp"
+  sections:
+    - heading: "Ways to get from Cochin Airport to Alleppey"
+      paragraphs:
+        - "Alleppey is a short drive from the airport, so most travellers go straight there after landing. The choices are:"
+      points:
+        - "Private taxi from the airport: one car from the terminal to your hotel, homestay or houseboat jetty. No changes with luggage, and the driver can wait if your flight is late."
+        - "Train: Alappuzha has its own railway station, but you first need to reach a station such as Ernakulam Junction. Check current timetables before you travel."
+        - "Bus: long-distance buses run from Ernakulam, but you would first travel from the airport to the city with your bags."
+        - "Tour with a driver: if you also plan Munnar, Thekkady or Fort Kochi, one car and driver can stay with you for the whole trip."
+    - heading: "Planning your arrival: houseboat or hotel"
+      paragraphs:
+        - "If you have booked a houseboat, ask the operator for the exact boarding point and check-in time. Houseboat check-in is often around midday, so a morning or early-afternoon landing fits well. Our route page above suggests a morning or early afternoon start for this reason."
+        - "Land late at night or very early? Our airport taxi is available 24 hours, but houseboats usually do not take guests at night. Most travellers sleep at a hotel or homestay and board the next morning. Tell us your plan and we will suggest the best time to leave."
+        - "Please tell the driver the name of your hotel or houseboat operator and a phone number, because several jetties and boarding points are spread around Alappuzha town."
+    - heading: "What to send us for a quick quote"
+      paragraphs:
+        - "A short WhatsApp message with these details helps us send the right car and confirm the fare:"
+      points:
+        - "Flight number and arrival date and time (flight-delay waiting is included in our standard airport transfers)."
+        - "Number of people and number of bags."
+        - "Drop point: hotel, homestay or houseboat jetty in Alleppey."
+        - "Need a return trip to the airport? Tell us the date and time of your flight."
+    - heading: "Combine Alleppey with other places"
+      paragraphs:
+        - "Many guests join Alleppey with Munnar (tea hills) and Thekkady (Periyar), or with Fort Kochi, Kumarakom or the beaches near Marari. We can plan one car with a driver for the whole route and a drop back at the airport. Message us your dates and we will suggest a plan."
+  links:
+    - text: "Kochi Airport to Munnar taxi"
+      url: "/taxi/kochi-airport-to-munnar/"
+    - text: "Kochi Airport to Thekkady taxi"
+      url: "/taxi/kochi-airport-to-thekkady/"
+    - text: "Kochi Airport to Fort Kochi taxi"
+      url: "/taxi/kochi-airport-to-fort-kochi/"
+    - text: "Kochi Airport to Marari beach taxi"
+      url: "/taxi/kochi-airport-to-marari/"
+    - text: "Kochi Airport taxi fares and booking"
+      url: "/taxi/kochi-airport/#fares"
+    - text: "Private driver in Kerala (multi-day trips)"
+      url: "/private-driver-kerala/"
+    - text: "Tempo traveller from Kochi to Alleppey (groups)"
+      url: "/tempo-traveller/kochi-to-alleppey/"
+  stay_note: true
+  faqs:
+    - q: "How far is Alleppey from Kochi Airport?"
+      a: "About 85 km by road. The exact distance depends on where your hotel or houseboat jetty is."
+    - q: "How long does it take from Cochin Airport to Alleppey by taxi?"
+      a: "Usually 2 to 2.5 hours. Traffic around Ernakulam, rain and any stops can add time."
+    - q: "How much is a taxi from Kochi Airport to Alleppey?"
+      a: "The fixed one-way fares for each car type are in the fare table on this page. Send us your arrival time, number of people and bags on WhatsApp (+91 94006 20615) and we confirm the fare before you book. Getting a quote is free."
+    - q: "Are there any hidden charges?"
+      a: "No. We are direct providers: no middleman, no commission and no hidden charges. Our standard airport fare includes the driver, fuel, tolls and airport parking, as shown in the fare table."
+    - q: "Can I be picked up at night and go straight to a houseboat?"
+      a: "Our airport taxi is available 24 hours, so we can pick you up at any time. Houseboats usually do not take guests at night, so most travellers sleep at a hotel first and board the next morning. Ask your houseboat operator for its check-in time."
+    - q: "Can I combine Alleppey with Munnar or Thekkady?"
+      a: "Yes. One car with a driver can cover Kochi Airport, Alleppey, Munnar, Thekkady and a drop back to the airport. Message us your dates and we will suggest a plan."
+
+ooty:
+  quick_heading: "Kochi Airport to Ooty: can I add the toy train?"
+  quick_answer: "Yes. The Nilgiri toy train runs between Mettupalayam and Ooty, and Mettupalayam is on the road from Kochi. You ride the train while the car takes your luggage up and meets you. The morning train leaves early, so plan a night near Mettupalayam. We are direct providers: no middleman, no commission, no hidden charges."
+  wa_text: "Hi Anand, I need a taxi from Kochi Airport to Ooty. People: __ Bags: __ Date and flight: __ Toy train ride wanted: __"
+  cta: "Ask about Ooty and the toy train on WhatsApp"
+  links:
+    - text: "Ooty toy train by private car: train times and planning"
+      url: "/blog/ooty-toy-train-by-private-car/"
+    - text: "UNESCO sites in South India by road"
+      url: "/blog/unesco-world-heritage-sites-south-india-by-road/"

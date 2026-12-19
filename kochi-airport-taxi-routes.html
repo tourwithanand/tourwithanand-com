@@ -1,0 +1,138 @@
+---
+layout: default
+title: "Kochi Airport Taxi Routes & Fares, from ₹800 | Direct"
+description: "All Kochi Airport (COK) taxi routes with distance and travel time: Munnar, Alleppey, Fort Kochi, hospitals and more. Fares from ₹800. Direct provider, no middleman, no hidden charges."
+permalink: /kochi-airport-taxi-routes/
+last_modified_at: 2026-12-13
+chat_card_text: "Don't see your destination? Tell me where you're going on WhatsApp and I'll send the taxi fare."
+---
+
+<div class="routes-hub">
+  <section class="document-content-section">
+    <div class="section-container">
+
+      <h1 class="seo-page-title">Kochi Airport Taxi Routes &amp; Destinations</h1>
+      <p class="centered-subtext">Fixed-fare, chauffeur-driven taxis from Cochin International Airport (COK) to every corner of Kerala and South India. Pick your destination below, or <a href="https://wa.me/919400620615?text=Hi%2C%20I%20need%20a%20taxi%20from%20Kochi%20Airport.">message us on WhatsApp</a> if you don't see it listed.</p>
+
+      <div class="rh-answer">
+        <p><strong>Quick answer:</strong> A standard one-way taxi from Kochi Airport (COK) starts from <strong>&#8377;800</strong> (Aluva) and <strong>&#8377;3,500</strong> (Munnar or Alleppey), with driver, fuel, tolls and airport parking included. Pick your destination below to see the distance and travel time. We are direct providers: no middleman, no commission, no hidden charges.</p>
+        <p><a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20taxi%20from%20Kochi%20Airport.%20Going%20to%3A%20__%20People%3A%20__%20Bags%3A%20__%20Arrival%20date%2C%20flight%20and%20time%3A%20__" class="luxury-btn" target="_blank" rel="noopener" data-loc="routes_hub_top">Get My Fare on WhatsApp</a></p>
+      </div>
+
+      <h2>Popular routes from Kochi Airport</h2>
+      <ul class="rh-popular">
+        <li><a href="/taxi/kochi-airport-to-munnar/">Munnar</a></li>
+        <li><a href="/taxi/kochi-airport-to-alleppey/">Alleppey</a></li>
+        <li><a href="/taxi/kochi-airport-to-thekkady/">Thekkady</a></li>
+        <li><a href="/taxi/kochi-airport-to-wayanad/">Wayanad</a></li>
+        <li><a href="/taxi/kochi-airport-to-trivandrum/">Trivandrum</a></li>
+        <li><a href="/taxi/kochi-airport-to-guruvayur/">Guruvayur</a></li>
+        <li><a href="/taxi/kochi-airport-to-varkala/">Varkala</a></li>
+        <li><a href="/taxi/kochi-airport-to-kottayam/">Kottayam</a></li>
+        <li><a href="/taxi/kochi-airport-to-thrissur/">Thrissur</a></li>
+        <li><a href="/sabarimala-taxi-kochi-airport/">Sabarimala (Pamba)</a></li>
+        <li><a href="/taxi/kochi-airport-to-ooty/">Ooty</a></li>
+        <li><a href="/taxi/kochi-airport-to-kodaikanal/">Kodaikanal</a></li>
+      </ul>
+
+      <h2 id="fares">Starting fares for the most asked routes</h2>
+      <p class="centered-subtext">These are the standard one-way starting fares. Your exact fare is confirmed on WhatsApp before you book, and it changes only if you add stops or a different drop point.</p>
+      {% include fare-table.html %}
+
+      <h2>What to send us for a quick fare</h2>
+      <p class="centered-subtext">Send your destination, number of people and bags, arrival date, flight number and landing time. We reply with the fare and the right vehicle. No payment is needed to get a quote.</p>
+
+      <h2>All taxi routes, A&ndash;Z</h2>
+      <p class="centered-subtext">Every route page includes the distance, travel time, suggested vehicle and a one-tap WhatsApp quote.</p>
+      <ul class="rh-list">
+        {% assign all_routes = site.taxi_routes | where_exp: "r", "r.redirect_to == nil" | sort: "to_location" %}
+        {% for r in all_routes %}
+        <li><a href="{{ r.url }}">{{ r.from_location }} to {{ r.to_location }}</a><span class="rh-meta">{{ r.distance_km }} km &middot; {{ r.travel_time }}</span></li>
+        {% endfor %}
+      </ul>
+
+      <h2>Tempo Traveller group routes</h2>
+      <p class="centered-subtext">Travelling as a group of 9 to 26? See our <a href="/tempo-traveller-kochi-airport/">Tempo Traveller from Kochi Airport</a>, <a href="/tempo-traveller-ernakulam/">Tempo Traveller in Ernakulam</a> and <a href="/tempo-traveller-aluva/">Tempo Traveller in Aluva</a> pages, or pick a route:</p>
+      <ul class="rh-list rh-tempo">
+        {% assign t_routes = site.tempo_routes | sort: "destination_name" %}
+        {% for r in t_routes %}
+        <li><a href="{{ r.url }}">Kochi to {{ r.destination_name }} Tempo Traveller</a><span class="rh-meta">{{ r.distance_km }} km &middot; {{ r.travel_time }}</span></li>
+        {% endfor %}
+      </ul>
+
+      <h2>Guides to help you choose</h2>
+      <ul class="rh-guides">
+        <li><a href="/taxi/kochi-airport/">Kochi Airport taxi service: main booking page</a></li>
+        <li><a href="/blog/kochi-airport-to-munnar-taxi-fare-guide/">Kochi Airport to Munnar taxi fare guide</a></li>
+        <li><a href="/blog/uber-ola-taxi-kochi-airport/">Is Uber or Ola available at Kochi Airport?</a></li>
+        <li><a href="/sabarimala-taxi-kochi-airport/">Kochi Airport to Sabarimala (Pamba) taxi</a></li>
+        <li><a href="/tempo-traveller-kochi-airport/">Tempo Traveller from Kochi Airport for groups</a></li>
+      </ul>
+
+      <h2>Frequently asked questions</h2>
+      <div class="rh-faq">
+        <h3>How much is a taxi from Kochi Airport?</h3>
+        <p>Standard one-way fares start from &#8377;800 to Aluva, &#8377;1,500 to Ernakulam, &#8377;1,700 to Fort Kochi and &#8377;3,500 to Munnar or Alleppey (sedan). Ertiga and Innova fares are in the table above. Driver, fuel, tolls and airport parking are included.</p>
+        <h3>Is my destination listed?</h3>
+        <p>If you cannot see it, message us on WhatsApp. We cover Kerala and Tamil Nadu and send the fare before you book.</p>
+        <h3>Are there any hidden charges?</h3>
+        <p>No. We are direct providers with no middleman and no commission. The fare changes only if you add extra stops, a different drop point or a bigger vehicle. Flight-delay waiting is free.</p>
+      </div>
+
+      <p class="centered-subtext" style="margin-top:28px;"><a href="https://wa.me/919400620615?text=Hi%20Anand%2C%20I%20need%20a%20taxi%20from%20Kochi%20Airport.%20Going%20to%3A%20__%20People%3A%20__%20Bags%3A%20__%20Arrival%20date%2C%20flight%20and%20time%3A%20__" class="luxury-btn" target="_blank" rel="noopener" data-loc="routes_hub_bottom">Get My Fare on WhatsApp</a></p>
+
+      <p class="centered-subtext" style="margin-top:28px;">Can't find your destination? We cover all of Kerala and Tamil Nadu. <a href="https://wa.me/919400620615?text=Hi%2C%20I%20need%20a%20taxi%20from%20Kochi%20Airport.">WhatsApp us</a> or call <a href="tel:+919400620615">+91 94006 20615</a> for an instant quote.</p>
+
+    </div>
+  </section>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tourwithanand.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Kochi Airport Taxi", "item": "https://tourwithanand.com/taxi/kochi-airport/"},
+    {"@type": "ListItem", "position": 3, "name": "All Taxi Routes", "item": "https://tourwithanand.com/kochi-airport-taxi-routes/"}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How much is a taxi from Kochi Airport?", "acceptedAnswer": {"@type": "Answer", "text": "Standard one-way fares start from Rs 800 to Aluva, Rs 1,500 to Ernakulam, Rs 1,700 to Fort Kochi and Rs 3,500 to Munnar or Alleppey (sedan). Ertiga and Innova fares are higher. Driver, fuel, tolls and airport parking are included."}},
+    {"@type": "Question", "name": "Is my destination listed?", "acceptedAnswer": {"@type": "Answer", "text": "If you cannot see it, message Tour With Anand on WhatsApp. We cover Kerala and Tamil Nadu and send the fare before you book."}},
+    {"@type": "Question", "name": "Are there any hidden charges?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tour With Anand is a direct provider with no middleman and no commission. The fare changes only if you add extra stops, a different drop point or a bigger vehicle. Flight-delay waiting is free."}}
+  ]
+}
+</script>
+
+<style>
+.routes-hub { background: #f7f5f0; color: #1b1e24; }
+.routes-hub .seo-page-title { text-align: center; }
+.routes-hub h2 { margin: 42px 0 10px; font-size: 24px; color: #7a5800; text-align: center; }
+.routes-hub .centered-subtext { text-align: center; max-width: 760px; margin: 0 auto 18px; color: #1b1e24; }
+.routes-hub a { color: #7a5800; text-decoration: none; }
+.routes-hub a:hover { text-decoration: underline; }
+.rh-popular { list-style: none; padding: 0; margin: 18px auto 10px; max-width: 900px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.rh-popular li a { display: inline-block; padding: 9px 16px; border: 1px solid rgba(240,199,94,.45); border-radius: 999px; font-size: 14px; }
+.rh-list { list-style: none; padding: 0; margin: 20px auto 0; max-width: 1050px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 7px 22px; }
+.rh-list li { font-size: 14px; line-height: 1.5; padding: 6px 8px; border-bottom: 1px dashed rgba(0,0,0,0.136); }
+.rh-list li a { color: #1b1e24; }
+.rh-list li a:hover { color: #7a5800; }
+.rh-meta { display: block; font-size: 12px; color: #4a505a; }
+.routes-hub a.luxury-btn { color: #000; text-decoration: none; }
+.rh-answer { max-width: 760px; margin: 0 auto 10px; padding: 16px 18px; background: #fff; border: 1px solid rgba(240,199,94,.55); border-radius: 12px; text-align: center; }
+.rh-answer p { margin: 0 0 12px; }
+.rh-answer p:last-child { margin: 0; }
+.rh-guides { list-style: none; padding: 0; margin: 14px auto 0; max-width: 760px; text-align: center; }
+.rh-guides li { padding: 5px 0; }
+.rh-faq { max-width: 760px; margin: 14px auto 0; }
+.rh-faq h3 { font-size: 17px; margin: 18px 0 6px; }
+.rh-faq p { margin: 0; }
+@media (max-width: 640px) { .rh-list { grid-template-columns: 1fr; } }
+</style>
