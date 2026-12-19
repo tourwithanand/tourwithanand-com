@@ -285,3 +285,35 @@ A round trip from Kochi airport to Pamba starts from Rs 7,500 (sedan).
 Drop and pickup guide: https://tourwithanand.com/blog/nilakkal-to-pamba-drop-and-pickup-points/
 
 Send your flight number, number of pilgrims and date on WhatsApp: +91 94006 20615
+
+## 2026-12-19 (Sat) - Common question: Is Kerala safe for tourists?
+- Topic: Search Console 7d shows "is kerala safe", "is kerala safe for tourists", "kerala safety" (12 impressions, pos 14-23). Not posted before. Advice from the guide (updated 16 Dec): normal care, prearranged pickup for late arrivals, experienced driver for hill roads, emergency number 112.
+- Link: https://tourwithanand.com/blog/is-kerala-safe-for-tourists/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-misty-hills.webp (real, on site, no people, 600x800, not used before). 4:5 JPEG crop 600x750 at social/2026-12-19-misty-hills-4x5.jpg on seo-memory; car grille badge blurred (no brand rule), small grey patch visible. Live URL not tested (shell cannot reach site); file is in repo main. Low resolution.
+- Search Console other leads: Trivandrum-Varkala distance (covered 16 Dec), Nilakkal-Pamba (covered 18 Dec), Uber/Ola (covered 6 Dec).
+- Status: draft sent to Anand, waiting for "post".
+
+Instagram caption:
+Is Kerala safe for tourists? Yes, with normal care. 🌿
+
+A few simple tips:
+- Arriving late at night? That is common. Have a pickup booked before you land, so you do not need to decide at the arrivals hall.
+- Going up to Munnar or Wayanad? Hill roads are best with an experienced local driver.
+- In an emergency, dial 112 anywhere in India.
+
+Full safety guide: link in bio.
+
+#KeralaTravel #KeralaTourism #KochiAirport #MunnarTrip #TravelTips
+
+Facebook post:
+Is Kerala safe for tourists? Yes, with normal care. Here are three simple tips for first-time visitors.
+
+1. Landing late at night is common. Book your pickup before you fly, so a driver is waiting and you do not need to decide at the arrivals hall.
+2. The hill roads to Munnar are best with an experienced local driver, not a self-drive car on your first visit.
+3. In an emergency, dial 112 for police, fire or ambulance anywhere in India.
+
+Our Kochi airport taxi is available 24 hours, and we are a direct provider: no middleman, no commission, no hidden charges.
+
+Read the full guide: https://tourwithanand.com/blog/is-kerala-safe-for-tourists/
+
+Send your flight number and date on WhatsApp: +91 94006 20615
