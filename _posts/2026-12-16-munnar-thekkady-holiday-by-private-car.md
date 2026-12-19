@@ -183,6 +183,8 @@ keywords: "munnar thekkady tour, kerala hill station holiday, kochi to munnar th
 <h2 id="season">When to Go</h2>
 <p>November to March is the most popular season for sightseeing, with dry days and cool mornings in the hills. April and May bring Indian school holidays, when rooms and cars fill early. June to September is the monsoon: very green, waterfalls full, but expect heavy rain, fog and possible road closures. Keep the plan flexible in those months and pack a light warm layer for any season.</p>
 
+<p>Want to combine the hills with backwaters and a beach? See the <a href="/blog/kerala-10-day-itinerary-private-car-driver/">Kerala 10-day itinerary by private car</a>.</p>
+
 <h2 id="car">Which Vehicle for Hill Roads</h2>
 <ul><li><strong>Sedan:</strong> up to 3 passengers with modest luggage.</li><li><strong>Ertiga:</strong> up to 5 passengers.</li><li><strong>Innova Crysta:</strong> up to 6, the comfortable choice for long climbs with suitcases.</li><li><strong>Tempo Traveller or Force Urbania:</strong> for groups. See <a href="/tempo-traveller-rentals-kochi-kerala/">Tempo Traveller rental in Kochi</a>.</li></ul><p>Hill roads have many bends. If anyone gets car sick, tell us, sit them in front, eat lightly and ask the driver to stop. Current one-way airport fares are on the <a href="/taxi/kochi-airport/">Kochi Airport taxi page</a>. For a multi-day trip with the same car, see <a href="/private-driver-kerala/">private driver in Kerala</a>. A guide can be arranged on request at a separate extra charge.</p>
 
