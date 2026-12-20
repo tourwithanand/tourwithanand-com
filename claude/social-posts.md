@@ -317,3 +317,33 @@ Our Kochi airport taxi is available 24 hours, and we are a direct provider: no m
 Read the full guide: https://tourwithanand.com/blog/is-kerala-safe-for-tourists/
 
 Send your flight number and date on WhatsApp: +91 94006 20615
+
+## 2026-12-20 (Sun) - Kerala travel tip: rest the first night, then start the road trip
+- Topic: promotes the newest guide (19 Dec, 10-day Kerala itinerary by private car). Tip: landing late and heading to the hills? Rest near the airport and start in daylight. Gentle Cowboy Dorms mention (Sunday, "our other business").
+- Link: https://tourwithanand.com/blog/kerala-10-day-itinerary-private-car-driver/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-tea-plantation.webp (real, on site, no people, 600x800; used once before on 5 Dec Munnar post). 4:5 JPEG crop 600x750 at social/2026-12-20-tea-plantation-4x5.jpg on seo-memory; car grille badge blurred (no brand rule), small grey patch visible. Live URL not tested (shell cannot reach site). Low resolution. Caption does not claim the place.
+- Facts used (guide + route_extras.yml): 24-hour pickup; many guests rest near the airport and start early as hill road is easier in daylight; sample plan not a fixed package; direct provider; Cowboy Dorms AC dorm hostel near Cochin Airport. No fares used.
+- Search Console 7d: pull still pending at draft time; not used.
+- Status: draft sent to Anand, waiting for "post".
+
+Instagram caption:
+Landing in Kochi late at night? Do not rush to the hills. 🌿
+
+The road to Munnar is easier in daylight, and many guests rest near the airport first, then start fresh in the morning. Your pickup is still available 24 hours, so you can choose what suits you.
+
+Our other business, Cowboy Dorms, is an AC dorm hostel near Cochin Airport if you need a bed before an early start.
+
+Want to see a sample 10-day Kerala route by private car? Link in bio.
+
+#KeralaTravel #KeralaItinerary #KochiAirport #MunnarTrip #TravelTips
+
+Facebook post:
+Landing in Kochi late at night and heading to the hills? Here is a simple tip: rest first, then start in the morning.
+
+The hill roads to Munnar and Thekkady are easier in daylight, so many guests sleep near the airport and set off fresh. Our Kochi airport taxi is available 24 hours, so you can still be picked up at any time if you prefer to go straight away.
+
+Our other business, Cowboy Dorms, is an AC dorm hostel near Cochin Airport if you need a bed before an early start.
+
+Planning more than one night? See our sample 10-day Kerala route by private car and driver, from Kochi to Trivandrum: https://tourwithanand.com/blog/kerala-10-day-itinerary-private-car-driver/
+
+Send your flight details on WhatsApp: +91 94006 20615
