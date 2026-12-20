@@ -323,7 +323,7 @@ Send your flight number and date on WhatsApp: +91 94006 20615
 - Link: https://tourwithanand.com/blog/kerala-10-day-itinerary-private-car-driver/
 - Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-tea-plantation.webp (real, on site, no people, 600x800; used once before on 5 Dec Munnar post). 4:5 JPEG crop 600x750 at social/2026-12-20-tea-plantation-4x5.jpg on seo-memory; car grille badge blurred (no brand rule), small grey patch visible. Live URL not tested (shell cannot reach site). Low resolution. Caption does not claim the place.
 - Facts used (guide + route_extras.yml): 24-hour pickup; many guests rest near the airport and start early as hill road is easier in daylight; sample plan not a fixed package; direct provider; Cowboy Dorms AC dorm hostel near Cochin Airport. No fares used.
-- Search Console 7d: pull still pending at draft time; not used.
+- Search Console 7d (arrived after drafting): no Kerala-tip query stands out; top are Varkala-Trivandrum distance (covered 16 Dec), Nilakkal-Pamba (covered 18 Dec), is Kerala safe (covered 19 Dec). Topic kept.
 - Status: draft sent to Anand, waiting for "post".
 
 Instagram caption:
