@@ -353,7 +353,7 @@ Send your flight details on WhatsApp: +91 94006 20615
 - Link: https://tourwithanand.com/taxi/kochi-airport-to-fort-kochi/
 - Photo: https://tourwithanand.com/images/kerala-heritage-building-pond.webp (real, on site, no people; Mattancherry Palace by a pond, confirmed by Anand 16 Dec; 1200x903, 4:3, WebP). JPEG copy at social/2026-12-21-mattancherry-4x3.jpg on seo-memory (Instagram needs JPEG). Caption does not name the building as Fort Kochi.
 - Facts used (route page + airport_fares.yml): about 45 km, about 1 hr 30 min, 24x7, Swift Dzire suggested for heritage streets; fare "from Rs 1,700" (sedan, Fort Kochi row); direct provider.
-- Status: DRAFT sent to Anand, waiting for "post".
+- Status: PUBLISHED 21 Dec after Anand replied "post". Instagram media id 17924684409545404; Facebook photo post id 1562241970716306_1716106817194462. Image served from raw.githubusercontent.com seo-memory JPEG (site WebP not usable by Instagram).
 
 Instagram caption:
 Starting your Kerala trip in Fort Kochi? 🌴
