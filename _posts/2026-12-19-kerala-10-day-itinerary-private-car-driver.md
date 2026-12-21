@@ -194,7 +194,7 @@ keywords: "kerala 10 day itinerary, kerala itinerary with private driver, kerala
 <p>These are distances from Kochi Airport, not leg by leg. Drive times for each day of your own route are confirmed when we plan it with you, as traffic and hill roads change them.</p>
 
 <h2 id="pace">Pace and Rest Days</h2>
-<p>Ten days works because the route is built around two-night stays. Long days are kept to the hill crossing and the final run to Varkala. If you are travelling with older family members or young children, tell us and we can shorten the drives or add a night.</p>
+<p>Ten days works because the route is built around two-night stays. Long days are kept to the hill crossing and the final run to Varkala. If you are travelling with older family members or young children, tell us and we can shorten the drives or add a night. See our <a href="/blog/kerala-private-car-tour-senior-travellers/">relaxed Kerala itinerary for senior travellers</a>.</p>
 
 <h2 id="variations">Ways to Change It</h2>
 <ul><li><strong>Round trip from Kochi:</strong> if you fly in and out of Kochi, we reverse the last leg. Ask for the route that suits your flights.</li><li><strong>Add Tamil Nadu:</strong> temples and heritage towns can be added. See our <a href="/blog/custom-south-india-tour-private-driver/">custom South India tour guide</a> and <a href="/south-india-tours/">South India tours</a>.</li><li><strong>Shorter or longer:</strong> drop Thekkady for a 7-day plan, or add nights anywhere.</li><li><strong>Larger group:</strong> see <a href="/tempo-traveller-rentals-kochi-kerala/">Tempo Traveller rental in Kochi</a>.</li></ul>
