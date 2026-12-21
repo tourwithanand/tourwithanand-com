@@ -349,7 +349,7 @@ Planning more than one night? See our sample 10-day Kerala route by private car 
 Send your flight details on WhatsApp: +91 94006 20615
 
 ## 2026-12-21 (Mon) - Kochi airport to Fort Kochi taxi
-- Topic: Kochi airport to Fort Kochi (Munnar 5 Dec, Alleppey 7 Dec, Amrita 14 Dec already done). Search Console 7d pull ran in background and had not returned when drafting; topic from weekday plan + memory.
+- Topic: Kochi airport to Fort Kochi (Munnar 5 Dec, Alleppey 7 Dec, Amrita 14 Dec already done). Search Console 7d (arrived after drafting): no Fort Kochi query; top Kochi-airport queries are Ola/Uber at Kochi airport (about 20 impressions, blog/uber-ola-taxi-kochi-airport) and Amrita distance (covered 14 Dec). Topic kept from weekday plan; Ola/Uber is a good later Monday topic.
 - Link: https://tourwithanand.com/taxi/kochi-airport-to-fort-kochi/
 - Photo: https://tourwithanand.com/images/kerala-heritage-building-pond.webp (real, on site, no people; Mattancherry Palace by a pond, confirmed by Anand 16 Dec; 1200x903, 4:3, WebP). JPEG copy at social/2026-12-21-mattancherry-4x3.jpg on seo-memory (Instagram needs JPEG). Caption does not name the building as Fort Kochi.
 - Facts used (route page + airport_fares.yml): about 45 km, about 1 hr 30 min, 24x7, Swift Dzire suggested for heritage streets; fare "from Rs 1,700" (sedan, Fort Kochi row); direct provider.
