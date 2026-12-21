@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Kerala for Senior Travellers: A Relaxed Private Car and Driver Itinerary"
-date: 2026-12-21 09:00:00 +0530
+date: 2026-12-21 06:00:00 +0530
 last_modified_at: 2026-12-21
 description: "A slow-paced Kerala route by private car for older travellers: short drives, two-night stays, rest days, real distances and what to tell us before you book."
 permalink: /blog/kerala-private-car-tour-senior-travellers/
@@ -34,8 +34,8 @@ keywords: "kerala private tours for seniors, kerala tour for senior citizens, re
       "url": "https://tourwithanand.com/images/tour-with-anand-logo.png"
     }
   },
-  "datePublished": "2026-12-21T09:00:00+05:30",
-  "dateModified": "2026-12-21T09:00:00+05:30"
+  "datePublished": "2026-12-21T06:00:00+05:30",
+  "dateModified": "2026-12-21T06:00:00+05:30"
 }
 </script>
 
