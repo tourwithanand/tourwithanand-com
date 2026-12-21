@@ -347,3 +347,32 @@ Our other business, Cowboy Dorms, is an AC dorm hostel near Cochin Airport if yo
 Planning more than one night? See our sample 10-day Kerala route by private car and driver, from Kochi to Trivandrum: https://tourwithanand.com/blog/kerala-10-day-itinerary-private-car-driver/
 
 Send your flight details on WhatsApp: +91 94006 20615
+
+## 2026-12-21 (Mon) - Kochi airport to Fort Kochi taxi
+- Topic: Kochi airport to Fort Kochi (Munnar 5 Dec, Alleppey 7 Dec, Amrita 14 Dec already done). Search Console 7d pull ran in background and had not returned when drafting; topic from weekday plan + memory.
+- Link: https://tourwithanand.com/taxi/kochi-airport-to-fort-kochi/
+- Photo: https://tourwithanand.com/images/kerala-heritage-building-pond.webp (real, on site, no people; Mattancherry Palace by a pond, confirmed by Anand 16 Dec; 1200x903, 4:3, WebP). JPEG copy at social/2026-12-21-mattancherry-4x3.jpg on seo-memory (Instagram needs JPEG). Caption does not name the building as Fort Kochi.
+- Facts used (route page + airport_fares.yml): about 45 km, about 1 hr 30 min, 24x7, Swift Dzire suggested for heritage streets; fare "from Rs 1,700" (sedan, Fort Kochi row); direct provider.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Starting your Kerala trip in Fort Kochi? 🌴
+
+Your taxi can wait for you at Kochi airport, day or night. It is about 45 km, around 1.5 hours by road, and our service runs 24 hours. Fares for this route start from Rs 1,700.
+
+Direct provider. No middleman, no hidden charges.
+
+Route details: link in bio.
+
+#FortKochi #KochiAirportTaxi #KeralaTravel #KochiTaxi #HeritageKerala
+
+Facebook post:
+Heading to Fort Kochi after you land? Your taxi can be ready at Kochi airport, even for a late-night flight.
+
+Fort Kochi is about 45 km from the airport, around 1.5 hours by road. A Swift Dzire is a good choice for the narrow heritage streets. Fares for this route start from Rs 1,700, and your exact fare is confirmed on WhatsApp before you book.
+
+We are a direct provider: no middleman, no commission, no hidden charges.
+
+Route details: https://tourwithanand.com/taxi/kochi-airport-to-fort-kochi/
+
+Send your flight number on WhatsApp: +91 94006 20615
