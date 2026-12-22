@@ -376,3 +376,33 @@ We are a direct provider: no middleman, no commission, no hidden charges.
 Route details: https://tourwithanand.com/taxi/kochi-airport-to-fort-kochi/
 
 Send your flight number on WhatsApp: +91 94006 20615
+
+## 2026-12-22 (Tue) - Tempo Traveller Kochi: wedding guests, one list, one quote
+- Topic: wedding and function groups landing at Kochi (promotes newest group guide of 16 Dec). Different angle from 8 Dec (luggage 12 vs 17) and 15 Dec (late landing, one vehicle).
+- Link: https://tourwithanand.com/blog/kerala-wedding-guest-transport/
+- Photo: https://tourwithanand.com/images/fleet/force-traveller-caribbean-parked.webp (real Traveller, no people, 1200x904, 4:3; hero of the guide). Brand rule: maker name and grille badge blurred, so the post uses the JPEG at social/2026-12-22-traveller-parked-4x3.jpg on seo-memory (Instagram needs JPEG). Small grey patches visible. Caption does not claim where it was taken; seat count not stated.
+- Facts used (guide + facts.md): 12, 17 and 26 seaters plus Urbania; 24-hour Kochi pickup; one list of guests with flights; flight-delay waiting included in standard Kochi airport fare (guide); direct provider. No fare (no tempo fare in airport_fares.yml): quote on WhatsApp.
+- Search Console 7d: "wedding transportation kochi" 9 impressions (pos ~58, lands on this guide). No tempo-Kochi query bigger than 1-4 impressions. Past posts read from memory: tempo Kochi 8 and 15 Dec.
+- Status: draft sent to Anand, waiting for "post".
+
+Instagram caption:
+Guests flying in for a Kerala wedding? Plan the rides first. 💐
+
+Make one list: who lands when, with flight numbers and bags. Group the guests who arrive close together, and put each group in one Tempo Traveller (12, 17 or 26 seats) or an Urbania. Kochi pickups run 24 hours, so late flights are fine.
+
+Direct provider. No middleman, no hidden charges.
+
+Full wedding guest guide: link in bio.
+
+#KeralaWedding #TempoTraveller #KochiAirport #WeddingTravel #KeralaTravel
+
+Facebook post:
+Family and friends flying to Kochi for a wedding? A simple plan saves a lot of stress.
+
+Make one list of every guest with flight number, arrival time and number of bags. Group guests who land within about an hour of each other and put them in one Tempo Traveller (12, 17 or 26 seats) or an Urbania. Our Kochi airport pickup runs 24 hours, so late-night flights are fine. We can quote airport pickups and venue runs together.
+
+We are a direct provider: no middleman, no commission, no hidden charges.
+
+Wedding guest transport guide: https://tourwithanand.com/blog/kerala-wedding-guest-transport/
+
+Send your guest list on WhatsApp: +91 94006 20615
