@@ -198,6 +198,8 @@ keywords: "kerala beaches, marari or varkala, best beach in kerala for foreigner
 <p><a href="https://wa.me/919400620615?text=Hello%20Anand%2C%20I%20want%20to%20plan%20a%20Kerala%20beach%20stay.%20Arrival%20airport%3A%20__%2C%20date%3A%20__%2C%20number%20of%20people%3A%20__%2C%20beach%3A%20__." class="luxury-btn" target="_blank" rel="noopener" data-loc="blog_beach_mid">Plan my beach transfer on WhatsApp</a></p>
 </div>
 
+<p>Travelling as a couple? See our <a href="/blog/kerala-honeymoon-private-car-driver-guide/">Kerala honeymoon route by private car</a>.</p>
+
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="blog-faq">
 <details><summary>Which Kerala beach is closest to Kochi Airport?</summary><p>Of the beaches in this guide, Cherai is the closest, about 25 km or 45 minutes.</p></details>
