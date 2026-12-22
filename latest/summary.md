@@ -1,28 +1,28 @@
 # Search Console summary (https://tourwithanand.com/)
 
-This week: 2026-12-12 to 2026-12-18 · last week: 2026-12-05 to 2026-12-11
+This week: 2026-12-13 to 2026-12-19 · last week: 2026-12-06 to 2026-12-12
 
 ## Segment totals (all queries, this week / last week)
 
 | Segment | Impressions | Clicks |
 |---|---|---|
-| Taxi – Kochi airport | 124 / 171 | 0 / 0 |
-| Tempo traveller – Kochi airport | 12 / 10 | 0 / 0 |
-| Taxi – Trivandrum airport | 204 / 59 | 1 / 0 |
-| Tempo traveller – Trivandrum airport | 30 / 46 | 0 / 1 |
+| Taxi – Kochi airport | 122 / 171 | 0 / 0 |
+| Tempo traveller – Kochi airport | 11 / 12 | 0 / 0 |
+| Taxi – Trivandrum airport | 225 / 73 | 1 / 0 |
+| Tempo traveller – Trivandrum airport | 23 / 49 | 0 / 1 |
 
 ## Taxi – Kochi airport
 
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
-| kochi airport taxi | 67 / 59.6 | 1 / 11 | 0 / 0 |
-| cochin airport taxi | 86 / 75.4 | 1 / 14 | 0 / 0 |
+| kochi airport taxi | - / 60.2 | - / 12 | - / 0 |
+| cochin airport taxi | - / 77.8 | - / 13 | - / 0 |
 | kochi airport taxi service | 83 / - | 1 / - | 0 / - |
 | cochin airport taxi service | 71.5 / 74 | 2 / 1 | 0 / 0 |
 | kochi airport taxi fare | - / - | - / - | - / - |
 | taxi from kochi airport | - / - | - / - | - / - |
-| kochi airport cab | 61 / 70.3 | 2 / 11 | 0 / 0 |
-| kochi airport to munnar taxi | 55.5 / 69 | 2 / 7 | 0 / 0 |
+| kochi airport cab | 60 / 69.2 | 1 / 11 | 0 / 0 |
+| kochi airport to munnar taxi | 51 / 68 | 1 / 6 | 0 / 0 |
 | cochin airport to munnar taxi | - / 63.5 | - / 2 | - / 0 |
 | sabarimala taxi from kochi airport | - / - | - / - | - / - |
 
@@ -43,12 +43,12 @@ This week: 2026-12-12 to 2026-12-18 · last week: 2026-12-05 to 2026-12-11
 
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
-| trivandrum airport taxi | 72.3 / 74.4 | 3 / 7 | 0 / 0 |
-| trivandrum airport taxi service | 65 / 61.6 | 2 / 9 | 0 / 0 |
+| trivandrum airport taxi | 72 / 72.6 | 2 / 7 | 0 / 0 |
+| trivandrum airport taxi service | 65 / 59.7 | 1 / 9 | 0 / 0 |
 | trivandrum airport cab | - / - | - / - | - / - |
-| airport taxi trivandrum | 65 / 79.7 | 1 / 3 | 0 / 0 |
+| airport taxi trivandrum | - / 76 | - / 4 | - / 0 |
 | thiruvananthapuram airport taxi | - / - | - / - | - / - |
-| trivandrum airport cab services | 65 / 78.9 | 2 / 8 | 0 / 0 |
+| trivandrum airport cab services | 64 / 76.6 | 1 / 8 | 0 / 0 |
 | taxi from trivandrum airport | - / - | - / - | - / - |
 | trivandrum airport to kovalam taxi | - / - | - / - | - / - |
 | trivandrum airport to varkala taxi | - / - | - / - | - / - |
@@ -57,50 +57,50 @@ This week: 2026-12-12 to 2026-12-18 · last week: 2026-12-05 to 2026-12-11
 
 | Keyword | Position (this / last) | Impressions (this / last) | Clicks (this / last) |
 |---|---|---|---|
-| tempo traveller trivandrum | 10.5 / 10.3 | 6 / 3 | 0 / 1 |
-| tempo traveller in trivandrum | 10 / 16.5 | 15 / 18 | 0 / 0 |
-| trivandrum tempo traveller | 11 / 20.2 | 5 / 9 | 0 / 0 |
+| tempo traveller trivandrum | 10.8 / 10.2 | 4 / 5 | 0 / 1 |
+| tempo traveller in trivandrum | 9.8 / 15.4 | 11 / 21 | 0 / 0 |
+| trivandrum tempo traveller | 10.2 / 19.1 | 4 / 9 | 0 / 0 |
 | 12 seater traveller in trivandrum | - / 11 | - / 1 | - / 0 |
 | tempo traveller trivandrum airport | - / - | - / - | - / - |
 | traveller trivandrum | - / 11 | - / 1 | - / 0 |
 
 ## Quick wins (position 8–20, last 7 days)
 
-- varkala to trivandrum airport distance: position 9.3, 65 impressions
-- trivandrum airport to varkala distance: position 8.5, 35 impressions
-- thiruvananthapuram airport to varkala distance: position 8.4, 19 impressions
-- nilakkal to pamba: position 10.2, 18 impressions
-- tempo traveller in trivandrum: position 10, 15 impressions
-- nilakkal to pamba vehicle pass: position 8.9, 12 impressions
-- pamba aravana counter: position 11.1, 7 impressions
-- aravana counter pamba: position 11, 6 impressions
+- varkala to trivandrum airport distance: position 9.2, 66 impressions
+- trivandrum airport to varkala distance: position 8.5, 45 impressions
+- nilakkal to pamba: position 10.2, 21 impressions
+- thiruvananthapuram airport to varkala distance: position 8.2, 21 impressions
+- nilakkal to pamba vehicle pass: position 9.7, 11 impressions
+- tempo traveller in trivandrum: position 9.8, 11 impressions
+- pamba aravana counter: position 11.1, 9 impressions
+- varkala to thiruvananthapuram airport distance: position 9.4, 9 impressions
+- kerala safety: position 18.1, 8 impressions
 - does ola uber work in kochi: position 8.7, 6 impressions
-- tempo traveller trivandrum: position 10.5, 6 impressions
-- varkala to thiruvananthapuram airport distance: position 9.5, 6 impressions
+- is kerala safe for tourists: position 18.8, 6 impressions
+- nilakkal aravana counter: position 8.7, 6 impressions
 - thiruvananthapuram international airport trv to varkala: position 9.8, 5 impressions
-- is uber available 24 hours in kochi: position 10, 5 impressions
-- trivandrum tempo traveller: position 11, 5 impressions
-- bengaluru airport to hampi: position 11.8, 4 impressions
+- aravana counter pamba: position 11, 5 impressions
+- is kerala safe: position 17, 5 impressions
 
-Totals last 7 days: 1 clicks, 583 impressions.
+Totals last 7 days: 1 clicks, 612 impressions.
 
 ## Website enquiries (Google Analytics, same weeks)
 
-- whatsapp_click: 18 this week / 67 last week
-- call_click: 4 this week / 20 last week
-- form_start: 0 this week / 10 last week
-- Organic Search enquiries (all lead events): 1 this week / 5 last week
-- Organic Search sessions this week: 47
+- whatsapp_click: 17 this week / 58 last week
+- call_click: 5 this week / 19 last week
+- form_start: 0 this week / 7 last week
+- Organic Search enquiries (all lead events): 4 this week / 4 last week
+- Organic Search sessions this week: 40
 
 Top pages by enquiries (28 days):
 
-- /sabarimala-taxi-kochi-airport/ – whatsapp_click: 79
-- /taxi/kochi-airport/ – whatsapp_click: 79
-- /taxi/kochi-airport/ – form_start: 57
-- /tempo-traveller-kochi-airport/ – whatsapp_click: 35
+- /sabarimala-taxi-kochi-airport/ – whatsapp_click: 76
+- /taxi/kochi-airport/ – whatsapp_click: 75
+- /taxi/kochi-airport/ – form_start: 48
+- /tempo-traveller-kochi-airport/ – whatsapp_click: 30
 - / – whatsapp_click: 23
 - /sabarimala-taxi-kochi-airport/ – call_click: 16
-- /taxi/kochi-airport/ – call_click: 16
+- /taxi/kochi-airport/ – call_click: 15
 - /lp/kochi-airport-taxi/ – whatsapp_click: 9
 - /tempo-traveller-ernakulam/ – whatsapp_click: 7
 - /lp/safe-kochi-airport-taxi/ – whatsapp_click: 6

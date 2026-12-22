@@ -1,68 +1,66 @@
 landing_page,channel,sessions,engaged_sessions
-/,Direct,63,15
-/lp/safe-kochi-airport-taxi,Paid Search,16,12
-/travel-agents,Direct,15,8
-/lp/kochi-taxi-service,Paid Search,14,8
-/,Organic Search,9,5
-/taxi/kochi-airport,Direct,8,0
+/,Direct,60,13
+/lp/safe-kochi-airport-taxi,Paid Search,8,7
+/,Organic Search,7,5
 /blog/nilakkal-to-pamba-drop-and-pickup-points,Organic Search,7,4
 /blog/trivandrum-airport-to-kanyakumari-tempo-traveller,Organic Social,7,1
-/lp/safe-kochi-airport-taxi,Direct,7,0
-/tempo-traveller-kochi-airport,Paid Search,7,4
 /blog/trivandrum-airport-to-varkala-taxi,Organic Social,6,1
-(not set),Organic Search,5,0
 /lp/kochi-airport-taxi,Direct,5,0
-/blog/how-to-book-sabarimala-direct,Direct,4,2
-/lp/kochi-airport-taxi,Paid Search,4,2
-/sabarimala-taxi-kochi-airport,AI Assistant,4,4
+/lp/kochi-taxi-service,Paid Search,5,1
+/sabarimala-taxi-kochi-airport,AI Assistant,5,5
+/taxi/kochi-airport,Direct,5,0
+/tempo-traveller-kochi-airport,Paid Search,5,2
+(not set),Organic Search,4,0
 /tempo-traveller-kochi-airport,Organic Social,4,2
 /tempo-traveller-rentals-kochi-kerala,Direct,4,0
+/blog/how-to-book-sabarimala-direct,Direct,3,2
 /blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom,Organic Social,3,1
 /customer-reviews,Direct,3,0
 /private-driver-kerala,AI Assistant,3,3
 /south-india-tours,Direct,3,1
-/tempo-traveller-trivandrum-airport,Organic Search,3,0
 /,Organic Social,2,1
 /,Referral,2,1
 /blog/kochi-airport-to-munnar-taxi-fare-guide,Organic Search,2,2
 /blog/sabarimala-aravana-prasadam-india-post,Organic Search,2,2
 /blog/trivandrum-airport-to-varkala-taxi,Organic Search,2,2
-/blog/uber-ola-taxi-kochi-airport,Organic Search,2,2
 /customer-reviews,AI Assistant,2,0
 /customer-reviews,Organic Search,2,2
 /pamba-to-kochi-airport-taxi,AI Assistant,2,1
 /sabarimala-taxi-ernakulam-to-pamba,Direct,2,0
 /sabarimala-taxi-kochi-airport,Direct,2,0
-/sabarimala-taxi-kochi-to-nilakkal,Direct,2,0
 /south-india-tours/5-day-kerala-family-package,Direct,2,0
 /south-india-tours/aarupadai-veedu-tour-packages-from-chennai-airport,Direct,2,0
 /taxi/kochi-airport,AI Assistant,2,0
 /tempo-traveller-aluva,Direct,2,1
+/tempo-traveller-trivandrum-airport,Organic Search,2,0
+/travel-agents,Direct,2,1
+(not set),AI Assistant,1,0
 (not set),Direct,1,0
 (not set),Paid Search,1,0
-/,AI Assistant,1,1
 /,Paid Search,1,1
 /about-us,Direct,1,0
 /blog,Direct,1,0
 /blog/chennai-airport-tamil-nadu-temple-tour-private-car,Direct,1,0
 /blog/great-living-chola-temples-thanjavur-private-car,AI Assistant,1,1
 /blog/how-to-book-sabarimala-direct,Organic Search,1,1
+/blog/how-to-book-sabarimala-direct,Organic Social,1,1
 /blog/irumudi-kettu-near-kochi-airport,Direct,1,0
 /blog/is-kerala-safe-for-tourists,Organic Search,1,1
+/blog/kerala-10-day-itinerary-private-car-driver,Direct,1,1
 /blog/kerala-ayurveda-holiday-travel-guide,Organic Search,1,0
 /blog/kerala-travel-tips-international-travelers,Organic Search,1,0
-/blog/kochi-airport-to-houseboat-jetty-alleppey-kumarakom,Organic Search,1,1
 /blog/kochi-airport-to-sabarimala-pilgrimage-taxi,Direct,1,0
 /blog/madurai-rameswaram-temple-tour-private-car,Organic Search,1,1
 /blog/ooty-toy-train-by-private-car,Organic Search,1,1
+/blog/sabarimala-aravana-prasadam-india-post,Direct,1,1
 /blog/spice-plantations-and-spice-shopping-stops-kerala-by-car,AI Assistant,1,1
 /blog/tempo-traveller-vs-taxi-kerala-group-trip,Direct,1,0
-/blog/unesco-world-heritage-sites-south-india-by-road,Direct,1,0
+/blog/uber-ola-taxi-kochi-airport,Organic Search,1,1
 /kerala-tours-from-uk,Organic Search,1,1
 /kochi-airport-taxi-routes,Organic Search,1,1
-/lp/pamba-sabarimala-taxi,Paid Search,1,0
 /lp/safe-kochi-airport-taxi,Cross-network,1,1
 /pamba-to-kochi-airport-taxi,Direct,1,0
+/sabarimala-taxi-kochi-to-nilakkal,Direct,1,0
 /south-india-tours/6-day-ayurveda-wellness,Direct,1,1
 /taxi/kochi-airport,Paid Search,1,1
 /taxi/kochi-airport-to-ambalappuzha-sree-krishna-temple,Direct,1,0
@@ -75,11 +73,10 @@ landing_page,channel,sessions,engaged_sessions
 /taxi/kochi-airport-to-rajagiri-hospital,Direct,1,0
 /taxi/kochi-airport-to-sabarimala-pamba,Direct,1,0
 /taxi/kochi-airport-to-santa-cruz-basilica,Direct,1,0
-/tempo-traveller-aluva,AI Assistant,1,0
 /tempo-traveller-ernakulam,Organic Search,1,1
 /tempo-traveller-kochi-airport,Organic Search,1,0
 /tempo-traveller-rentals-kochi-kerala,Paid Search,1,0
 /tempo-traveller-trivandrum-airport,Direct,1,0
+/tempo-traveller/kochi-to-alleppey,Direct,1,0
 /tempo-traveller/kochi-to-sabarimala-pamba,AI Assistant,1,1
-/travel-agents,Organic Search,1,1
 /trivandrum-airport-taxi,AI Assistant,1,1
