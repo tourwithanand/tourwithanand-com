@@ -1,15 +1,15 @@
 channel,event,this_week,last_week
-AI Assistant,whatsapp_click,8,3
-Paid Search,whatsapp_click,4,42
-Direct,whatsapp_click,3,4
-AI Assistant,call_click,2,1
-Organic Search,call_click,2,2
+AI Assistant,whatsapp_click,4,7
+Direct,whatsapp_click,2,4
+Organic Search,call_click,2,1
 Organic Search,whatsapp_click,2,2
-Paid Search,call_click,1,13
-Paid Search,form_start,0,7
-Referral,whatsapp_click,0,4
-Cross-network,whatsapp_click,0,2
+AI Assistant,call_click,1,2
+Direct,form_start,1,0
+Paid Search,whatsapp_click,0,37
+Paid Search,call_click,0,10
+Paid Search,form_start,0,5
+Referral,whatsapp_click,0,3
+Cross-network,whatsapp_click,0,1
 Direct,call_click,0,1
-Organic Social,call_click,0,1
 Organic Social,whatsapp_click,0,1
 Referral,call_click,0,1
