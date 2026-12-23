@@ -437,3 +437,5 @@ Our Trivandrum airport taxi runs 24 hours with advance booking. We are a direct 
 Arrival guide: https://tourwithanand.com/blog/trivandrum-airport-arrival-guide/
 
 Send your flight time on WhatsApp: +91 94006 20615
+
+Update 23 Dec (live chat): Anand replied "Post". Instagram PUBLISHED (media id 18122101904128892) with the reused 6 Dec Ertiga hotel-pickup photo (the call was interrupted by Anand but had gone through). Anand then sent 17 new real photos (saved at social/photos-2026-12-23/ on seo-memory: white Ertiga side view, tempo/Urbania lot near Mattancherry, Kochi airport arrivals with guests and CIAL signs) and asked to use the better one. Facebook PUBLISHED as photo post 1562241970716306_1718561490282328 with the clean Ertiga side view (social/photos-2026-12-23/1000268238.jpg, no people, no plate). Not used: airport arrival photos (Kochi, CIAL signs, guests' backs/faces), Pavithra Cab Urbania (other operator name), Innova (Toyota logo, CRYSTA).
