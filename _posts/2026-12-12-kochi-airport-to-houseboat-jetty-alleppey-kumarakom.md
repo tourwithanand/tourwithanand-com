@@ -225,6 +225,8 @@ chat_card_text: "Booked a houseboat? Send me the jetty name, your flight and boa
 <details><summary>What should I check before boarding a houseboat?</summary><p>Kerala Tourism runs a classification scheme with Silver, Gold and Diamond Vessel categories. Classified houseboats must display their KIV number, name and classification certificate on board, so ask to see them.</p></details>
 </div>
 
+<p>Planning the houseboat as part of a honeymoon? See our <a href="/blog/kerala-honeymoon-private-car-driver-guide/">Kerala honeymoon by private car and driver guide</a> for a sample route.</p>
+
 </div>
 
 <div class="blog-cta-box">
