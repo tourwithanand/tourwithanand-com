@@ -406,3 +406,34 @@ We are a direct provider: no middleman, no commission, no hidden charges.
 Wedding guest transport guide: https://tourwithanand.com/blog/kerala-wedding-guest-transport/
 
 Send your guest list on WhatsApp: +91 94006 20615
+
+## 2026-12-23 (Wed) - Trivandrum airport arrival: distances to station, Kovalam, Varkala
+- Topic: promotes the Trivandrum airport arrival guide (updated 10 Dec). Varkala-only (16 Dec) and beaches in general (9 Dec) were done, so this one is station/city + terminal tip. Search Console 7d: "trivandrum railway station to airport distance" 3 impr, "distance between trivandrum airport to railway station" 1 (pos 3), "trivandrum airport to ksrtc bus stand distance" 1; Varkala-distance queries 50-80 impr (already covered 16 Dec).
+- Link: https://tourwithanand.com/blog/trivandrum-airport-arrival-guide/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-hotel-pickup.webp (real Ertiga, no people, 600x800). REUSE of the 6 Dec photo (all other unused photos show maker logo or badge, e.g. white Innova shows Toyota logo + CRYSTA, which breaks the 17 Dec no-brand rule). 4:5 JPEG crop: social/2026-12-06-ertiga-pickup-4x5.jpg on seo-memory. Caption does not claim the photo was taken at Trivandrum.
+- Facts used (guide + facts.md): station/Thampanoor about 6 km, 20 min; Kovalam about 15 km, 30 min; Varkala about 45 km, 1 hr 15 min; two terminals; 24 hours with advance booking; direct provider. No fare (no Trivandrum routes in fare files).
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Just landed at Trivandrum? Here is how far things are. ✈️
+
+Railway station and Thampanoor bus stand: about 6 km, around 20 minutes.
+Kovalam: about 15 km, around 30 minutes.
+Varkala: about 45 km, around 1 hour 15 minutes.
+
+The airport has two terminals, so check yours and tell your driver. Our taxi runs 24 hours with advance booking.
+
+Arrival guide: link in bio.
+
+#TrivandrumAirport #Thiruvananthapuram #KeralaTaxi #KovalamBeach #KeralaTravel
+
+Facebook post:
+Landing at Trivandrum Airport and not sure how far your hotel is? Here are the basics.
+
+Trivandrum Central railway station and the Thampanoor bus stand are about 6 km away, around 20 minutes. Kovalam is about 15 km (30 minutes) and Varkala is about 45 km (1 hour 15 minutes). The airport has two terminals, so check yours and tell your driver.
+
+Our Trivandrum airport taxi runs 24 hours with advance booking. We are a direct provider: no middleman, no commission, no hidden charges.
+
+Arrival guide: https://tourwithanand.com/blog/trivandrum-airport-arrival-guide/
+
+Send your flight time on WhatsApp: +91 94006 20615
