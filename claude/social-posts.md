@@ -474,3 +474,5 @@ Our Trivandrum airport service runs 24 hours with advance booking. We are a dire
 Sizes and quote: https://tourwithanand.com/tempo-traveller-trivandrum-airport/
 
 Send your group size, bags and flight time on WhatsApp: +91 94006 20615
+
+Update 24 Dec (live chat): Anand asked to use the tempo traveller outside photo he shared yesterday. Photo changed to the grey Traveller side view (social/photos-2026-12-23/1000268234.jpg, no people, no operator name on this side). Edited copy: social/2026-12-24-traveller-side-4x3.jpg (1600x1205, 4:3 JPEG; small model badge on the front fender and background bystanders blurred, grey patches visible). Raw URL for Instagram/Facebook: https://raw.githubusercontent.com/tourwithanand/tourwithanand-com/seo-memory/social/2026-12-24-traveller-side-4x3.jpg . Plate KL 44 J 1553 visible. Not used: rear view 1000268236 (Pavithra Cab name). Caption/text unchanged. Status: waiting for "post".
