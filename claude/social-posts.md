@@ -441,3 +441,36 @@ Send your flight time on WhatsApp: +91 94006 20615
 Update 23 Dec (live chat): Anand replied "Post". Instagram PUBLISHED (media id 18122101904128892) with the reused 6 Dec Ertiga hotel-pickup photo (the call was interrupted by Anand but had gone through). Anand then sent 17 new real photos (saved at social/photos-2026-12-23/ on seo-memory: white Ertiga side view, tempo/Urbania lot near Mattancherry, Kochi airport arrivals with guests and CIAL signs) and asked to use the better one. Facebook PUBLISHED as photo post 1562241970716306_1718561490282328 with the clean Ertiga side view (social/photos-2026-12-23/1000268238.jpg, no people, no plate). Not used: airport arrival photos (Kochi, CIAL signs, guests' backs/faces), Pavithra Cab Urbania (other operator name), Innova (Toyota logo, CRYSTA).
 
 23 Dec (Anand, live chat): leave the live Instagram and Facebook posts as they are. The 17 photos in social/photos-2026-12-23/ are for FUTURE posts only. Usage notes: 1000268238 = clean Ertiga side view (used on Facebook 23 Dec; Instagram has the 6 Dec Ertiga photo); the tempo/Urbania lot photos (Force Traveller KL 35, grey Urbania with Pavithra Cab name) need maker/operator names blurred before use (17 Dec brand rule); Innova 1000268001-4 shows Toyota logo + CRYSTA; airport arrivals photos are KOCHI airport (CIAL signs, guests' faces: ask Anand before using people photos, use only for Kochi topics).
+
+## 2026-12-24 (Thu) - Tempo Traveller Trivandrum: which size for your group (12, 17 or 26 seats)
+- Topic: size chooser, promotes the Trivandrum tempo page (updated 18 Dec). Past Thursdays: Kovalam/Poovar (10 Dec), Kanyakumari (17 Dec). Search Console 7d: "tempo traveller trivandrum" 4 impr (pos ~18), "trivandrum tempo traveller" 2, "12 seater traveller in trivandrum" 1 (pos 9), "tempo traveller in trivandrum" 1 (pos 10).
+- Link: https://tourwithanand.com/tempo-traveller-trivandrum-airport/
+- Photo: https://tourwithanand.com/images/fleet/tempo-traveller-interior-seats.webp (real interior, no people, no brand, 900x1200). REUSE of the 8 Dec photo (other fleet photos show Rainbow sticker/Force badge/plates or operator names). Instagram needs JPEG: 4:5 crop at social/2026-12-08-tempo-interior-4x5.jpg on seo-memory (raw URL https://raw.githubusercontent.com/tourwithanand/tourwithanand-com/seo-memory/social/2026-12-08-tempo-interior-4x5.jpg). Caption does not claim where it was taken.
+- Facts used (tempo page + facts.md): 12 seater families/small groups, 17 seater tour groups/wedding guests/office teams, 26 seater large groups/pilgrim parties/school trips; Urbania; 24 hours with advance booking, same number; direct provider. No fare (no Trivandrum tempo fare in fare files). Brand-free wording ("Urbania").
+- Windsor: facebook_organic, instagram (tour_with_anand 17841465752251439), searchconsole connected. Did not read past posts via Windsor (used social-posts.md instead). tourwithanand.com not reachable from this sandbox, so live photo URL not tested; file exists in repo main.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Landing at Trivandrum with a group? Pick the right size first. 🚐
+
+12 seats: family or small group with bags.
+17 seats: tour group, wedding guests or office team.
+26 seats: large groups, pilgrim parties, school or college trips.
+Need something more premium? We also have an Urbania.
+
+Our Trivandrum service runs 24 hours with advance booking. Direct provider, no middleman, no hidden charges.
+
+Group sizes and quote: link in bio.
+
+#TempoTraveller #TrivandrumAirport #Thiruvananthapuram #KeralaTravel #GroupTravel
+
+Facebook post:
+Bringing a group to Trivandrum? Choosing the right Tempo Traveller size saves money and stress.
+
+A 12 seater suits a family or small group with luggage. A 17 seater is good for tour groups, wedding guests and office teams. A 26 seater fits large groups, pilgrim parties and school or college trips. For corporate or VIP guests we also have an Urbania.
+
+Our Trivandrum airport service runs 24 hours with advance booking. We are a direct provider: no middleman, no commission, no hidden charges.
+
+Sizes and quote: https://tourwithanand.com/tempo-traveller-trivandrum-airport/
+
+Send your group size, bags and flight time on WhatsApp: +91 94006 20615
