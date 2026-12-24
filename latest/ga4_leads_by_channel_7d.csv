@@ -5,11 +5,8 @@ Organic Search,call_click,2,1
 Organic Search,whatsapp_click,2,2
 AI Assistant,call_click,1,2
 Direct,form_start,1,0
-Paid Search,whatsapp_click,0,37
-Paid Search,call_click,0,10
+Paid Search,whatsapp_click,0,25
+Paid Search,call_click,0,6
 Paid Search,form_start,0,5
-Referral,whatsapp_click,0,3
 Cross-network,whatsapp_click,0,1
 Direct,call_click,0,1
-Organic Social,whatsapp_click,0,1
-Referral,call_click,0,1
