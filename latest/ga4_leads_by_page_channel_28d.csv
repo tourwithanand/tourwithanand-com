@@ -1,12 +1,12 @@
 page,channel,event,count
-/sabarimala-taxi-kochi-airport/,Paid Search,whatsapp_click,61
-/taxi/kochi-airport/,Paid Search,whatsapp_click,51
-/taxi/kochi-airport/,Paid Search,form_start,38
-/tempo-traveller-kochi-airport/,Paid Search,whatsapp_click,26
+/sabarimala-taxi-kochi-airport/,Paid Search,whatsapp_click,58
+/taxi/kochi-airport/,Paid Search,whatsapp_click,46
+/taxi/kochi-airport/,Paid Search,form_start,33
+/tempo-traveller-kochi-airport/,Paid Search,whatsapp_click,25
 /sabarimala-taxi-kochi-airport/,Paid Search,call_click,11
-/taxi/kochi-airport/,Paid Search,call_click,11
-/,Organic Search,whatsapp_click,10
+/,Organic Search,whatsapp_click,9
 /lp/kochi-airport-taxi/,Paid Search,whatsapp_click,8
+/taxi/kochi-airport/,Paid Search,call_click,8
 /taxi/kochi-airport/,Organic Search,whatsapp_click,7
 /lp/safe-kochi-airport-taxi/,Paid Search,whatsapp_click,6
 /tempo-traveller-ernakulam/,Paid Search,whatsapp_click,6
@@ -25,6 +25,7 @@ page,channel,event,count
 /,Referral,whatsapp_click,2
 /blog/how-to-book-sabarimala-direct/,Direct,whatsapp_click,2
 /blog/nilakkal-to-pamba-drop-and-pickup-points/,Organic Search,call_click,2
+/blog/sabarimala-aravana-prasadam-india-post/,Direct,whatsapp_click,2
 /lp/kochi-airport-taxi-women/,Paid Search,call_click,2
 /sabarimala-taxi-kochi-airport/,AI Assistant,call_click,2
 /sabarimala-taxi-kochi-airport/,Paid Search,form_start,2
@@ -36,7 +37,6 @@ page,channel,event,count
 /blog/how-to-book-sabarimala-direct/,Organic Social,whatsapp_click,1
 /blog/kochi-airport-to-sabarimala-pilgrimage-taxi/,Paid Search,call_click,1
 /blog/nilakkal-to-pamba-drop-and-pickup-points/,Organic Search,whatsapp_click,1
-/blog/sabarimala-aravana-prasadam-india-post/,Direct,whatsapp_click,1
 /blog/tempo-traveller-vs-taxi-kerala-group-trip/,Organic Search,whatsapp_click,1
 /customer-reviews/,AI Assistant,whatsapp_click,1
 /customer-reviews/,Organic Search,whatsapp_click,1
@@ -51,8 +51,8 @@ page,channel,event,count
 /sabarimala-taxi-kochi-airport/,Direct,form_start,1
 /sabarimala-taxi-kochi-airport/,Organic Search,form_start,1
 /sabarimala-taxi-kochi-airport/,Unassigned,call_click,1
+/sabarimala-taxi-kochi-to-nilakkal/,Organic Search,whatsapp_click,1
 /south-india-tours/aarupadai-veedu-tour-packages-from-kochi-airport/,Organic Search,call_click,1
-/taxi/kochi-airport-to-taj-malabar/,Direct,whatsapp_click,1
 /taxi/kochi-airport/,AI Assistant,whatsapp_click,1
 /taxi/kochi-airport/,Cross-network,whatsapp_click,1
 /taxi/kochi-airport/,Organic Search,call_click,1
@@ -64,7 +64,6 @@ page,channel,event,count
 /tempo-traveller-ernakulam/,Paid Search,form_start,1
 /tempo-traveller-kochi-airport/,Organic Search,whatsapp_click,1
 /tempo-traveller-rentals-kochi-kerala/,Cross-network,whatsapp_click,1
-/tempo-traveller-rentals-kochi-kerala/,Paid Search,call_click,1
 /tempo-traveller-rentals-kochi-kerala/,Referral,whatsapp_click,1
 /tempo-traveller-trivandrum-airport/,Organic Search,whatsapp_click,1
 /travel-agents/,Direct,whatsapp_click,1
