@@ -24,7 +24,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 {%- assign mun_8 = mun.sedan | plus: mun.ertiga -%}
 {%- assign mun_11 = mun.ertiga | plus: mun.innova -%}
 {%- assign mun_12 = mun.innova | times: 2 -%}
-{%- capture cheaper_answer -%}It depends on the group size. For our Sabarimala round trip, two Sedans for 8 pilgrims cost {% include inr.html n=two_sedan %} and a 12-seater Tempo Traveller costs {% include inr.html n=s_t12.round_trip %}, so the cars cost less. For 12 pilgrims, two Ertigas cost {% include inr.html n=two_ertiga %}, so the 12-seater costs less. For other routes, ask for both quotes.{%- endcapture -%}
+{%- capture cheaper_answer -%}It depends on the group size. For our Sabarimala round trip, two Sedans for 8 pilgrims cost {% include inr.html n=two_sedan %} and a 12-seater Tempo Traveller costs {% include inr.html n=s_t12.round_trip %}, so the Tempo Traveller costs less. For 12 pilgrims, two Ertigas cost {% include inr.html n=two_ertiga %}, so the 12-seater costs less. For other routes, ask for both quotes.{%- endcapture -%}
 
 <script type="application/ld+json">
 {
@@ -81,7 +81,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
     {
       "@type": "Question",
       "name": "Can a Tempo Traveller go all the way to Pamba for Sabarimala?",
-      "acceptedAnswer": { "@type": "Answer", "text": "With our service the 12 seater drops at Pamba and picks up from Nilakkal. The 17 and 26 seaters drop and pick up at Nilakkal, where KSRTC buses run to Pamba. Traffic rules can change on the day." }
+      "acceptedAnswer": { "@type": "Answer", "text": "With our service the 12 seater can drop at Pamba only when police allow, and picks up from Nilakkal. The 17 and 26 seaters drop and pick up at Nilakkal, where KSRTC buses run to Pamba. Traffic rules can change on the day." }
     },
     {
       "@type": "Question",
@@ -238,7 +238,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 </table>
 </div>
 <p>{{ site.data.sabarimala_fares.included }} {{ site.data.sabarimala_fares.advance_note }}</p>
-<p>Price is not the only difference. Cars drop at Pamba. The 12 seater drops at Pamba and picks up from Nilakkal. The 17 and 26 seaters drop and pick up at Nilakkal, and pilgrims take the KSRTC bus to Pamba. Rules can change on the day. See the <a href="/tempo-traveller/kochi-to-sabarimala-pamba/">Sabarimala Tempo Traveller page</a> or the <a href="/sabarimala-taxi-kochi-airport/">Sabarimala taxi page</a> for details.</p>
+<p>Price is not the only difference. Cars and the 12 seater can drop at Pamba only when police allow, and pick up from Nilakkal. The 17 and 26 seaters drop and pick up at Nilakkal, and pilgrims take the KSRTC bus to Pamba. Rules can change on the day. See the <a href="/tempo-traveller/kochi-to-sabarimala-pamba/">Sabarimala Tempo Traveller page</a> or the <a href="/sabarimala-taxi-kochi-airport/">Sabarimala taxi page</a> for details.</p>
 
 <h3>Kochi Airport to Munnar, one way by car</h3>
 <div class="blog-table-wrap">
@@ -283,7 +283,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 <details><summary>How many people fit in a 12 seater Tempo Traveller?</summary><p>A 12 seater is booked for up to 12 passengers. If every seat is taken and your group carries large suitcases, ask for the next size up so the bags fit comfortably.</p></details>
 <details><summary>When are two cars better than one Tempo Traveller?</summary><p>Two cars suit a group that wants to split up, arrives on different flights, is staying in two different places, or has only 7 or 8 people.</p></details>
 <details><summary>Which Tempo Traveller sizes can I book at Kochi Airport?</summary><p>Tour With Anand offers 12, 17 and 26 seater Tempo Travellers, plus a Force Urbania luxury coach, with pickup at Kochi (Cochin) Airport.</p></details>
-<details><summary>Can a Tempo Traveller go all the way to Pamba for Sabarimala?</summary><p>With our service the 12 seater drops at Pamba and picks up from Nilakkal. The 17 and 26 seaters drop and pick up at Nilakkal, where KSRTC buses run to Pamba. Traffic rules can change on the day.</p></details>
+<details><summary>Can a Tempo Traveller go all the way to Pamba for Sabarimala?</summary><p>With our service the 12 seater can drop at Pamba only when police allow, and picks up from Nilakkal. The 17 and 26 seaters drop and pick up at Nilakkal, where KSRTC buses run to Pamba. Traffic rules can change on the day.</p></details>
 <details><summary>What should I send to get a group quote?</summary><p>Send the number of passengers including children, the number and size of bags, travel dates, flight number and arrival time, pickup point, and the places you want to visit.</p></details>
 </div>
 

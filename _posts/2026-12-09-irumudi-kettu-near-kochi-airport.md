@@ -105,7 +105,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <p>Please confirm details and any charges for the stay with us first. This page does not quote a price for the dorm.</p>
 
 <h2 id="travel">Then Travel to Sabarimala</h2>
-<p>From the airport, your driver takes you to Nilakkal or Pamba. The road trip is about 180 km and takes 4 to 5 hours. Cars drop at Pamba; the 17 and 26-seater Tempo Travellers use Nilakkal. See <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">where each vehicle drops and picks up</a>. Round trips start at {% include inr.html n=sbf_sedan_rt %} for a Sedan, with the fare confirmed on WhatsApp before you book.</p>
+<p>From the airport, your driver takes you to Nilakkal or Pamba. The road trip is about 180 km and takes 4 to 5 hours. Cars and the 12-seater can drop at Pamba only when police allow; the 17 and 26-seater Tempo Travellers use Nilakkal. See <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">where each vehicle drops and picks up</a>. Round trips start at {% include inr.html n=sbf_sedan_rt %} for a Sedan, with the fare confirmed on WhatsApp before you book.</p>
 
 <div class="blog-inline-cta">
 <p><strong>Need a taxi or Tempo Traveller for Sabarimala?</strong> Send your date and number of pilgrims. Fares are confirmed on WhatsApp before you book.</p>

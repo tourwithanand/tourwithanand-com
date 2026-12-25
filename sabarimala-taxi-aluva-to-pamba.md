@@ -44,7 +44,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
   "mainEntity": [
     { "@type": "Question", "name": "Do you pick up from Aluva railway station for Sabarimala?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Aluva railway station is one of our regular pickup points, with the same fare as Kochi Airport, Kochi city and the Ernakulam railway stations." } },
     { "@type": "Question", "name": "How much is a taxi from Aluva to Pamba?", "acceptedAnswer": { "@type": "Answer", "text": "The fare is fixed per vehicle and shown in the fare table on this page. We confirm it on WhatsApp before you book." } },
-    { "@type": "Question", "name": "Can I book a Tempo Traveller from Aluva for a group?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. 12, 17 and 26 seaters are available. Tell us your group size and bags. The 12-seater drops at Pamba, and the 17 and 26-seaters use Nilakkal." } },
+    { "@type": "Question", "name": "Can I book a Tempo Traveller from Aluva for a group?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. 12, 17 and 26 seaters are available. Tell us your group size and bags. Cars and the 12-seater can drop at Pamba only when police allow; the 17 and 26-seaters use Nilakkal." } },
     { "@type": "Question", "name": "What happens if my train is late?", "acceptedAnswer": { "@type": "Answer", "text": "Message us or your driver with the new arrival time and the driver will adjust the pickup." } }
   ]
 }
@@ -92,6 +92,8 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 </tbody>
 </table>
 </div>
+<p><strong>{{ sbf.vq_note }}</strong> One-way fares are pickup to drop, up to {{ sbf.one_way_hours }} hours. Extra hours after a 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% include inr.html n=sbf.vehicles[5].extra_hour %} per hour.</p>
+<p>{{ sbf.enroute_note }}</p>
 <p>{{ sbf.included }} {{ sbf.advance_note }} Payment: {{ sbf.payment }}</p>
 
 <h2 id="how">Plan Your Trip</h2>
@@ -121,7 +123,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 <div class="blog-faq">
 <details><summary>Do you pick up from Aluva railway station for Sabarimala?</summary><p>Yes. Aluva railway station is one of our regular pickup points, with the same fare as Kochi Airport, Kochi city and the Ernakulam railway stations.</p></details>
 <details><summary>How much is a taxi from Aluva to Pamba?</summary><p>The fare is fixed per vehicle and shown in the fare table on this page. We confirm it on WhatsApp before you book.</p></details>
-<details><summary>Can I book a Tempo Traveller from Aluva for a group?</summary><p>Yes. 12, 17 and 26 seaters are available. Tell us your group size and bags. The 12-seater drops at Pamba, and the 17 and 26-seaters use Nilakkal.</p></details>
+<details><summary>Can I book a Tempo Traveller from Aluva for a group?</summary><p>Yes. 12, 17 and 26 seaters are available. Tell us your group size and bags. Cars and the 12-seater can drop at Pamba only when police allow; the 17 and 26-seaters use Nilakkal.</p></details>
 <details><summary>What happens if my train is late?</summary><p>Message us or your driver with the new arrival time and the driver will adjust the pickup.</p></details>
 </div>
 
