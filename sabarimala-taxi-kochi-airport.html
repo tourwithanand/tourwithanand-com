@@ -245,7 +245,7 @@ picture + .section-container { margin-top: 36px; }
       </div>
 
       <p class="sb-fineprint">Round trip: completed within 24 hours of pickup, driver waits during darshan, drop at the same pickup point. One way: pickup to drop only, up to {{ sbf.one_way_hours }} hours. Drop at Nilakkal, or Pamba only when police allow (see below).</p>
-      <p class="sb-fineprint">Extra hours after the 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% include inr.html n=sbf.vehicles[5].extra_hour %} per hour.</p>
+      <p class="sb-fineprint">Extra hours after the 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% assign sbf_x5 = sbf.vehicles[5].extra_hour %}{% include inr.html n=sbf_x5 %} per hour.</p>
       <p class="sb-fineprint">{{ sbf.enroute_note }}</p>
       <p class="sb-included">{{ sbf.included }}</p>
       <p class="sb-advance">{{ sbf.advance_note }} Coming back only? <a href="/pamba-to-kochi-airport-taxi/">{% assign sb_ow_from = sbf.vehicles[0].one_way %}Nilakkal to Kochi from {% include inr.html n=sb_ow_from %} one way &rarr;</a></p>
@@ -439,7 +439,7 @@ picture + .section-container { margin-top: 36px; }
         </div>
         <div class="faq-item">
           <h3>What if we need more than 24 hours?</h3>
-          <p>Tell us before you travel if you expect a longer stay, for example around Makaravilakku. We will give you the extra charge before you confirm, never after the trip. The extra-hour rate is from {% include inr.html n=sbf.vehicles[0].extra_hour %} (Sedan) to {% include inr.html n=sbf.vehicles[5].extra_hour %} (Tempo Traveller) per hour.</p>
+          <p>Tell us before you travel if you expect a longer stay, for example around Makaravilakku. We will give you the extra charge before you confirm, never after the trip. The extra-hour rate is from {% assign sbf_x0 = sbf.vehicles[0].extra_hour %}{% include inr.html n=sbf_x0 %} (Sedan) to {% assign sbf_x5 = sbf.vehicles[5].extra_hour %}{% include inr.html n=sbf_x5 %} (Tempo Traveller) per hour.</p>
         </div>
         <div class="faq-item twa-m-hide">
           <h3>Is the fare different from Aluva or Ernakulam railway station?</h3>

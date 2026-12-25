@@ -94,7 +94,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 </tbody>
 </table>
 </div>
-<p><strong>{{ sbf.vq_note }}</strong> One-way fares are pickup to drop, up to {{ sbf.one_way_hours }} hours. Extra hours after a 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% include inr.html n=sbf.vehicles[5].extra_hour %} per hour.</p>
+<p><strong>{{ sbf.vq_note }}</strong> One-way fares are pickup to drop, up to {{ sbf.one_way_hours }} hours. Extra hours after a 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% assign sbf_x5 = sbf.vehicles[5].extra_hour %}{% include inr.html n=sbf_x5 %} per hour.</p>
 <p>{{ sbf.enroute_note }}</p>
 <p>{{ sbf.included }} {{ sbf.advance_note }} Payment: {{ sbf.payment }}</p>
 

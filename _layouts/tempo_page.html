@@ -499,7 +499,7 @@ layout: default
         {%- endif %}{% endfor %}
       </div>
       <p class="tt-fare-incl">{{ ttf.included }}</p>
-      <p class="tt-fare-incl">Extra hours after 24 hours: {% include inr.html n=ttf.vehicles[5].extra_hour %} per hour. {{ ttf.vq_note }}</p>
+      <p class="tt-fare-incl">Extra hours after 24 hours: {% assign sbf_x5 = ttf.vehicles[5].extra_hour %}{% include inr.html n=sbf_x5 %} per hour. {{ ttf.vq_note }}</p>
       <p class="tt-fare-incl">{{ ttf.enroute_note }}</p>
       <h3 class="tt-h3">Where each vehicle drops and picks up</h3>
       {% include sabarimala-rules.html %}
