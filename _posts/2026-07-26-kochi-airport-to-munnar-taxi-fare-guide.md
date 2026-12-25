@@ -218,7 +218,7 @@ margin-top: 25px;
 <p>Most transfers run via Aluva and Adimali, climbing through Neriamangalam into the tea-growing hills. Along the way, common stops include Cheeyappara and Valara waterfalls, and the Nyayamakad viewpoint, all worth 10 to 15 minutes if you have flexibility in your schedule and aren't racing to check in before dark.</p>
 
 <h2>What a Fair Fare Actually Includes</h2>
-<p>A transparent quote for this route should be all-inclusive: driver allowance, tolls, and any parking, with no separate charges added on arrival. Pricing typically scales with vehicle size. A sedan or Ertiga suits couples or small families, while an Innova Crysta is the standard choice for the winding hill roads with 3 to 4 passengers and luggage, and a Tempo Traveller or Force Urbania makes sense for groups of 8 or more.</p>
+<p>A transparent quote for this route should be all-inclusive: driver allowance, tolls, and any parking, with no separate charges added on arrival. Pricing typically scales with vehicle size. A sedan or Ertiga suits couples or small families, while an Innova Crysta is the standard choice for the winding hill roads with passengers and luggage, and a Tempo Traveller or Force Urbania makes sense for groups of 8 or more.</p>
 
 <div class="blog-quote">
 "Be cautious of any quote that seems unusually low. It often means tolls, waiting time, or return-fare loading get added afterward."

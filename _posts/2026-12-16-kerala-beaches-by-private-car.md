@@ -184,7 +184,7 @@ keywords: "kerala beaches, marari or varkala, best beach in kerala for foreigner
 <p>November to February is the most comfortable and busiest time at the beach, and Christmas and New Year book early. March to May is hot and humid. During the monsoon, roughly June to September, the sea is rough and swimming can be dangerous.</p><ul><li>Swim only where lifeguards allow it, and obey warning flags.</li><li>Ask your hotel about currents before entering the water.</li><li>Dress modestly away from the beach, especially near temples.</li></ul><p>More general advice is in <a href="/blog/is-kerala-safe-for-tourists/">is Kerala safe for tourists</a>.</p>
 
 <h2 id="car">Car and Luggage</h2>
-<p>A sedan takes up to 3 passengers, an Ertiga up to 5 and an Innova Crysta up to 6. Surfboards, yoga mats and large cases take room, so mention them. Larger groups can take a Tempo Traveller. The same driver can stay with you for a multi-day route: see <a href="/private-driver-kerala/">private driver in Kerala</a>. We quote including what you ask for, such as tolls, parking and driver allowance.</p>
+<p>Choose a Sedan, Ertiga or Innova Crysta. Surfboards, yoga mats and large cases take room, so mention them. Larger groups can take a Tempo Traveller. The same driver can stay with you for a multi-day route: see <a href="/private-driver-kerala/">private driver in Kerala</a>. We quote including what you ask for, such as tolls, parking and driver allowance.</p>
 
 <h2 id="sample">A Sample Coast Route</h2>
 <p>This is an idea only, not a fixed package. Land in Kochi, spend a night in Fort Kochi, take one night on the backwaters, two nights in Marari, then drive south for Varkala and fly home from Trivandrum. Tell us your dates and we will shape it with you.</p>

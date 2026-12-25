@@ -158,9 +158,9 @@ keywords: "car with driver kerala, kerala taxi service, private driver kerala, k
 <table class="blog-table">
 <thead><tr><th>Vehicle</th><th>Best for</th><th>Notes</th></tr></thead>
 <tbody>
-<tr><td>Sedan (e.g. Swift Dzire)</td><td>1–2 travellers</td><td>Economical for city and airport transfers; limited boot space.</td></tr>
+<tr><td>Sedan (e.g. Swift Dzire)</td><td>City and airport trips</td><td>Economical for city and airport transfers; limited boot space.</td></tr>
 <tr><td>Maruti Ertiga</td><td>Small families</td><td>Compact SUV, good value with standard luggage.</td></tr>
-<tr><td>Toyota Innova Crysta</td><td>3–5 travellers</td><td>The most popular choice for Kerala tours: smooth ride, captain seats, plenty of luggage space for Munnar and Thekkady.</td></tr>
+<tr><td>Toyota Innova Crysta</td><td>Kerala tours</td><td>The most popular choice for Kerala tours: smooth ride, captain seats, plenty of luggage space for Munnar and Thekkady.</td></tr>
 <tr><td>Tempo Traveller / Force Urbania</td><td>Groups of 8–17</td><td>Wide aisles, push-back seats; ideal for families travelling together and pilgrim groups. See our <a href="/tempo-traveller-rentals-kochi-kerala/">Tempo Traveller rentals</a> and compare <a href="/blog/tempo-traveller-vs-taxi-kerala-group-trip/">Tempo Traveller vs taxi</a>.</td></tr>
 </tbody>
 </table>

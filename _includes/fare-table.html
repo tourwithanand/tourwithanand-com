@@ -10,7 +10,7 @@ Params:
     <h3 class="ft-h">Standard transfer: starting fares</h3>
     <div class="ft-scroll">
       <table class="ft-table">
-        <thead><tr><th scope="col">Kochi Airport to</th>{% for car in ft.cars %}<th scope="col">{{ car.name }}<small>{{ car.seats }}</small></th>{% endfor %}</tr></thead>
+        <thead><tr><th scope="col">Kochi Airport to</th>{% for car in ft.cars %}<th scope="col">{{ car.name }}</th>{% endfor %}</tr></thead>
         <tbody>
           {%- for r in ft_routes %}
           <tr>

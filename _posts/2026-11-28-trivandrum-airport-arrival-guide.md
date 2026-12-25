@@ -88,7 +88,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
       "name": "Which vehicle should a group book at Trivandrum Airport?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A sedan suits up to 3 passengers, a Maruti Ertiga up to 5 and a Toyota Innova Crysta up to 6, depending on luggage. Larger groups can book a 12, 17 or 26 seater Tempo Traveller."
+        "text": "Tell us how many people and bags you have, and we suggest the car (Sedan, Ertiga or Innova Crysta). Larger groups can book a 12, 17 or 26 seater Tempo Traveller."
       }
     },
     {
@@ -276,7 +276,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 <p>During the Mandala and Makaravilakku season, allow extra time for crowds and traffic controls. Where a vehicle may drop and pick up depends on its size: cars and a 12 seater Tempo Traveller are sometimes allowed to drop at Pamba, as the police decide, and pick up at Nilakkal, while 17 and 26 seaters stop at Nilakkal, where KSRTC buses run to Pamba. Rules can change on the day.</p>
 
 <h2 id="groups">Families and Groups</h2>
-<p>Choose the vehicle by passengers <em>and</em> luggage. As a guide, a sedan takes up to 3 passengers, a Maruti Ertiga up to 5 and a Toyota Innova Crysta up to 6. Large suitcases reduce comfortable capacity, so mention them when you book.</p>
+<p>Choose the vehicle by passengers <em>and</em> luggage. Tell us how many people and bags you have, and we suggest the car (Sedan, Ertiga or Innova Crysta). Large suitcases take space, so mention them when you book.</p>
 <p>For bigger parties, one <a href="/tempo-traveller-trivandrum-airport/">Tempo Traveller from Trivandrum Airport</a> keeps everyone together. We offer 12, 17 and 26 seater vehicles. If your group fills every seat and carries heavy bags, ask for the next size up.</p>
 
 <div class="blog-inline-cta">
@@ -293,7 +293,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 <details><summary>Is there a prepaid taxi counter at Trivandrum Airport?</summary><p>Yes. The airport operator lists prepaid taxi booking in the arrivals area of Terminal 1 and Terminal 2, with pick-up at the kerbside. Ask for the current rate at the counter.</p></details>
 <details><summary>How far is Kovalam from Trivandrum Airport?</summary><p>Kovalam is about 15 km from Trivandrum Airport. The drive takes around 30 minutes in normal traffic.</p></details>
 <details><summary>How far is Varkala from Trivandrum Airport?</summary><p>Varkala is about 45 km from Trivandrum Airport and the drive takes about 1 hour 15 minutes in normal traffic.</p></details>
-<details><summary>Which vehicle should a group book at Trivandrum Airport?</summary><p>A sedan suits up to 3 passengers, a Maruti Ertiga up to 5 and a Toyota Innova Crysta up to 6, depending on luggage. Larger groups can book a 12, 17 or 26 seater Tempo Traveller.</p></details>
+<details><summary>Which vehicle should a group book at Trivandrum Airport?</summary><p>Tell us how many people and bags you have, and we suggest the car (Sedan, Ertiga or Innova Crysta). Larger groups can book a 12, 17 or 26 seater Tempo Traveller.</p></details>
 <details><summary>How far is Trivandrum Central railway station from the airport?</summary><p>Trivandrum Central railway station at Thampanoor is about 6 km from Trivandrum Airport by road, around 20 minutes in normal traffic. The KSRTC Central Bus Station is opposite the railway station.</p></details>
 <details><summary>Can I book a taxi to Trivandrum Airport for my departure?</summary><p>Yes. Tour With Anand does airport pickup and drop 24 hours a day with advance booking. You book direct with us, with no middleman, no commission and no hidden charges. Send your pickup place, flight time, number of people and bags on WhatsApp.</p></details>
 </div>

@@ -84,10 +84,10 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 <h2 id="fares">Fares From Aluva to Pamba and Nilakkal</h2>
 <div class="blog-table-wrap">
 <table class="blog-table">
-<thead><tr><th scope="col">Vehicle</th><th scope="col">Seats</th><th scope="col">One-way drop</th><th scope="col">24-hour round trip</th></tr></thead>
+<thead><tr><th scope="col">Vehicle</th><th scope="col">One-way drop</th><th scope="col">24-hour round trip</th></tr></thead>
 <tbody>
 {%- for v in sbf.vehicles %}
-<tr><td>{{ v.name }}</td><td>{{ v.seats }}</td><td>{% if v.one_way != "" and v.one_way %}{% include inr.html n=v.one_way %}{% else %}&ndash;{% endif %}</td><td>{% include inr.html n=v.round_trip %}</td></tr>
+<tr><td>{{ v.name }}</td><td>{% if v.one_way != "" and v.one_way %}{% include inr.html n=v.one_way %}{% else %}&ndash;{% endif %}</td><td>{% include inr.html n=v.round_trip %}</td></tr>
 {%- endfor %}
 </tbody>
 </table>

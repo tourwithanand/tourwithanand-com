@@ -65,7 +65,7 @@ keywords: "nri airport pickup kerala, visiting family in kerala, kochi airport t
       "name": "Which vehicle should I book if we have a lot of luggage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A sedan takes up to 3 passengers, an Ertiga up to 5 and an Innova Crysta up to 6. Heavy suitcases reduce the comfortable number, so tell us how many people and bags you have. Larger families can book a Tempo Traveller."
+        "text": "Tell us how many people and bags you have, and we suggest the car. Larger families can book a Tempo Traveller."
       }
     },
     {
@@ -212,9 +212,9 @@ keywords: "nri airport pickup kerala, visiting family in kerala, kochi airport t
 <h2 id="vehicle">Which Vehicle for People and Luggage</h2>
 <p>Seat numbers are the maximum passengers. With heavy international luggage, book one size up.</p>
 <ul>
-<li><strong>Sedan (Swift Dzire or Toyota Etios):</strong> up to 3 passengers. Good for one or two people with suitcases.</li>
-<li><strong>Maruti Ertiga:</strong> up to 5 passengers. Good for a small family with moderate luggage.</li>
-<li><strong>Toyota Innova Crysta:</strong> up to 6 passengers. The comfortable choice for a family with several suitcases.</li>
+<li><strong>Sedan (Swift Dzire or Toyota Etios):</strong> good for one or two people with suitcases.</li>
+<li><strong>Maruti Ertiga:</strong> good for a small family with moderate luggage.</li>
+<li><strong>Toyota Innova Crysta:</strong> the comfortable choice for a family with several suitcases.</li>
 <li><strong>Tempo Traveller or Force Urbania:</strong> for larger families or two households arriving together. See <a href="/tempo-traveller-kochi-airport/">Tempo Traveller from Kochi Airport</a>.</li>
 </ul>
 <img src="/images/fleet/innova-crysta-taxi-white.webp" width="900" height="1200" loading="lazy" decoding="async" alt="White Toyota Innova Crysta taxi used for family airport pickups" style="max-width:420px;width:100%;height:auto;display:block;margin:0 auto 28px;border-radius:12px;">
@@ -244,7 +244,7 @@ keywords: "nri airport pickup kerala, visiting family in kerala, kochi airport t
 <div class="blog-faq">
 <details><summary>Can I get a pickup from Kochi Airport late at night?</summary><p>Yes. Kochi Airport pickups are available 24 hours a day, including late night and early morning arrivals. Send your flight number and arrival time on WhatsApp.</p></details>
 <details><summary>What happens if my flight is delayed?</summary><p>Flight-delay waiting is included in the standard Kochi Airport transfer fare. Share your flight number when you book so the pickup can follow the new arrival time.</p></details>
-<details><summary>Which vehicle should I book if we have a lot of luggage?</summary><p>A sedan takes up to 3 passengers, an Ertiga up to 5 and an Innova Crysta up to 6. Heavy suitcases reduce the comfortable number, so tell us how many people and bags you have. Larger families can book a Tempo Traveller.</p></details>
+<details><summary>Which vehicle should I book if we have a lot of luggage?</summary><p>Tell us how many people and bags you have, and we suggest the car. Larger families can book a Tempo Traveller.</p></details>
 <details><summary>Can you take us beyond the airport drop, to visit relatives or temples?</summary><p>Yes. You can book a car with a driver for one day or for several days and plan your own stops: relatives' homes, temples, churches, shopping or a short holiday. We quote on WhatsApp, including what you ask for.</p></details>
 <details><summary>Can someone in Kerala or abroad book the pickup for our parents?</summary><p>Yes. Send us the traveller's name, flight number, arrival time, drop address and a phone number to reach them, and tell us who will confirm the fare.</p></details>
 <details><summary>Is there a middleman or commission?</summary><p>No. We are direct providers: no middleman, no commission, no hidden charges.</p></details>

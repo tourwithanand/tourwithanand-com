@@ -258,7 +258,7 @@ description: "24/7 Kochi (Cochin) Airport taxi and private Kerala & South India 
       <div class="fleet-card">
         <div class="img-box"><img src="/images/vehicles-kochi-airport-ertiga-taxi.webp" alt="Maruti Ertiga taxi for families from Kochi Airport" width="633" height="394" loading="lazy"></div>
         <h3>Maruti Ertiga</h3>
-        <span>Spacious and affordable for up to 5 passengers.</span>
+        <span>Spacious and affordable.</span>
                 <p class="price-tag">Fare on request · <a href="https://wa.me/919400620615?text=Hello%20Anand,%20I%20would%20like%20a%20quote%20for%20a%20Maruti%20Ertiga." class="price-link">Get a quote on WhatsApp</a></p>
       </div>
       <div class="fleet-card">

@@ -14,7 +14,7 @@ Params:
     {%- assign fs_price = fs_r[car.key] -%}
     {%- capture fs_msg %}Hi Anand, I need a taxi from Kochi Airport to {{ fs_r.name }} ({{ car.name }}).{% endcapture -%}
     <li class="fs-row">
-      <span class="fs-route">{{ car.name }} <small>{{ car.seats }}</small></span>
+      <span class="fs-route">{{ car.name }}</span>
       <span class="fs-price">from <strong>{% include inr.html n=fs_price %}</strong></span>
       <a class="fs-wa" href="https://wa.me/919400620615?text={{ fs_msg | uri_escape }}" target="_blank" rel="noopener" data-loc="fare_strip" data-route="{{ fs_r.name }}" data-car="{{ car.name }}" aria-label="WhatsApp this fare: {{ fs_r.name }}, {{ car.name }}">WhatsApp this fare</a>
     </li>
