@@ -10,15 +10,12 @@ cars:
   - key: sedan
     name: Sedan
     model: "Swift Dzire / Toyota Etios"
-    seats: "up to 3 passengers"
   - key: ertiga
     name: Ertiga
     model: "Maruti Ertiga"
-    seats: "up to 5 passengers"
   - key: innova
     name: Innova
     model: "Toyota Innova Crysta"
-    seats: "up to 6 passengers"
 
 routes:
   - key: aluva

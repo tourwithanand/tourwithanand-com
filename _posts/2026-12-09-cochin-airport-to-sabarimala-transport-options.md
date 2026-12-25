@@ -122,7 +122,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <ol>
 <li>Book your darshan slot on the official portal, sabarimalaonline.org.</li>
 <li>Send us your date, number of pilgrims, flight number and arrival time on WhatsApp.</li>
-<li>We confirm the fare. You pay by UPI or GPay, or in cash to the driver.</li>
+<li>We confirm the fare. You pay 50% in advance to book and 50% on arrival, by UPI or GPay; the balance can also be paid in cash to the driver.</li>
 <li>Your driver meets you at arrivals. Send us your return date for the pickup at Nilakkal.</li>
 </ol>
 

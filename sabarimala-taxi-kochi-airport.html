@@ -25,7 +25,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
   "areaServed": [ { "@type": "Airport", "name": "Cochin International Airport", "iataCode": "COK" }, { "@type": "Place", "name": "Pamba, Sabarimala" } ],
   "offers": [
     {%- for v in sbf.vehicles %}
-    { "@type": "Offer", "name": "Sabarimala round trip – {{ v.name }}", "description": "24-hour round trip from Kochi Airport, Kochi city, Aluva or Ernakulam to Pamba/Nilakkal and back. {{ v.seats }}.", "price": {{ v.round_trip }}, "priceCurrency": "{{ sbf.currency }}", "url": "https://tourwithanand.com/sabarimala-taxi-kochi-airport/#rates" }{% if v.one_way != "" and v.one_way %},
+    { "@type": "Offer", "name": "Sabarimala round trip – {{ v.name }}", "description": "24-hour round trip from Kochi Airport, Kochi city, Aluva or Ernakulam to Pamba/Nilakkal and back.", "price": {{ v.round_trip }}, "priceCurrency": "{{ sbf.currency }}", "url": "https://tourwithanand.com/sabarimala-taxi-kochi-airport/#rates" }{% if v.one_way != "" and v.one_way %},
     { "@type": "Offer", "name": "Sabarimala one-way drop – {{ v.name }}", "price": {{ v.one_way }}, "priceCurrency": "{{ sbf.currency }}", "url": "https://tourwithanand.com/sabarimala-taxi-kochi-airport/#rates" }{% endif %}{% unless forloop.last %},{% endunless %}
     {%- endfor %}
   ]
@@ -236,7 +236,7 @@ picture + .section-container { margin-top: 36px; }
         {%- capture sb_price %}{% include inr.html n=v.round_trip %}{% endcapture %}
         {%- capture sb_msg %}Hi Anand, I need a Sabarimala {% if v.tempo %}tempo traveller ({{ v.short }}){% else %}taxi ({{ v.name }}){% endif %}.{% endcapture %}
         <div class="sb-rate">
-          <div class="sb-name"><h3>{{ v.name }}</h3><span class="sb-seats">{{ v.seats }}</span></div>
+          <div class="sb-name"><h3>{{ v.name }}</h3>{% if v.seats %}<span class="sb-seats">{{ v.seats }}</span>{% endif %}</div>
           <div class="sb-route">{{ v.route_note }}</div>
           <div class="sb-price">{% if v.one_way != "" and v.one_way %}<span class="sb-pline"><span class="sb-plabel">One way</span> {% include inr.html n=v.one_way %}</span>{% endif %}<span class="sb-pline"><span class="sb-plabel">Round trip</span> {{ sb_price }}</span></div>
           <a class="sb-book" href="https://wa.me/919400620615?text={{ sb_msg | uri_escape }}" target="_blank" rel="noopener" data-loc="fare_table" data-route="{{ sb_route }}" data-car="{{ v.name }}">Book</a>
@@ -281,7 +281,7 @@ picture + .section-container { margin-top: 36px; }
           <label for="sb-vehicle">Vehicle</label>
           <select id="sb-vehicle" required onchange="sbCapHint()">
             {%- for v in sbf.vehicles %}
-            <option value="{{ v.name }}" data-capacity="{{ v.capacity }}" data-tempo="{% if v.tempo %}1{% endif %}">{{ v.name }} - {% include inr.html n=v.round_trip %} round trip</option>
+            <option value="{{ v.name }}"{% if v.tempo %} data-capacity="{{ v.capacity }}"{% endif %} data-tempo="{% if v.tempo %}1{% endif %}">{{ v.name }} - {% include inr.html n=v.round_trip %} round trip</option>
             {%- endfor %}
           </select>
           <p class="sb-hint" id="sb-cap-hint" aria-live="polite" hidden></p>

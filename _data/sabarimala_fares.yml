@@ -17,40 +17,30 @@ vehicles:
   - key: sedan
     route_note: "Round trip to Pamba"
     name: Sedan
-    seats: "Up to 4 pilgrims"
-    capacity: 4
     round_trip: 10000
     extra_hour: 250
     one_way: 7500
   - key: ertiga
     route_note: "Round trip to Pamba"
     name: Ertiga
-    seats: "Up to 6 pilgrims"
-    capacity: 6
     round_trip: 12000
     extra_hour: 300
     one_way: 9000
   - key: innova
     route_note: "Round trip to Pamba"
     name: Innova
-    seats: "Up to 7 pilgrims"
-    capacity: 7
     round_trip: 14000
     extra_hour: 350
     one_way: 10000
   - key: crysta
     route_note: "Round trip to Pamba"
     name: Innova Crysta
-    seats: "Up to 7 pilgrims"
-    capacity: 7
     round_trip: 15000
     extra_hour: 400
     one_way: ""
   - key: hycross
     route_note: "Round trip to Pamba"
     name: Innova Hycross
-    seats: "Up to 7 pilgrims"
-    capacity: 7
     round_trip: 16000
     extra_hour: 450
     one_way: ""
@@ -109,7 +99,7 @@ enroute_note: "Erumeli can be covered on the way from Kochi Airport or Aluva. Fr
 
 # TODO (owner): cancellation / refund terms. Empty = line hidden.
 cancellation: ""
-payment: "Pay by UPI / GPay, or in cash to your driver."
+payment: "50% advance to book and 50% on arrival. Pay by UPI / GPay; the balance can also be paid in cash to your driver."
 operator: "Operated by Tour With Anand (Stark Holidays)"
 
 # Areas we treat as "Kochi city" pickup (same fare).

@@ -24,7 +24,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 {%- assign mun_8 = mun.sedan | plus: mun.ertiga -%}
 {%- assign mun_11 = mun.ertiga | plus: mun.innova -%}
 {%- assign mun_12 = mun.innova | times: 2 -%}
-{%- capture cheaper_answer -%}It depends on the group size. For our Sabarimala round trip, two Sedans for 8 pilgrims cost {% include inr.html n=two_sedan %} and a 12-seater Tempo Traveller costs {% include inr.html n=s_t12.round_trip %}, so the Tempo Traveller costs less. For 12 pilgrims, two Ertigas cost {% include inr.html n=two_ertiga %}, so the 12-seater costs less. For other routes, ask for both quotes.{%- endcapture -%}
+{%- capture cheaper_answer -%}It depends on the group size. For our Sabarimala round trip, two Sedans cost {% include inr.html n=two_sedan %}, two Ertigas cost {% include inr.html n=two_ertiga %} and one 12-seater Tempo Traveller costs {% include inr.html n=s_t12.round_trip %}. For other routes, ask for both quotes.{%- endcapture -%}
 
 <script type="application/ld+json">
 {
@@ -71,7 +71,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
     {
       "@type": "Question",
       "name": "When are two cars better than one Tempo Traveller?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Two cars suit a group that wants to split up, arrives on different flights, is staying in two different places, or has only 7 or 8 people." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Two cars suit a group that wants to split up, arrives on different flights or is staying in two different places." }
     },
     {
       "@type": "Question",
@@ -151,7 +151,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 <h1 class="blog-title">Tempo Traveller or Taxi for a Group Trip in Kerala?</h1>
 </header>
 
-<p class="blog-intro"><strong>Short answer:</strong> for 1 to 6 people, one car is usually enough. For 7 or 8, compare two cars with one Tempo Traveller. For about 9 or more, or whenever the group wants to stay together with its bags, one <a href="/tempo-traveller-kochi-airport/" style="color:#7a5800;">Tempo Traveller from Kochi Airport</a> is usually the simpler choice. We offer 12, 17 and 26 seaters and a Force Urbania.</p>
+<p class="blog-intro"><strong>Short answer:</strong> for a small family, one car is usually enough. For a bigger party, compare cars with one Tempo Traveller. Whenever the group wants to stay together with its bags, one <a href="/tempo-traveller-kochi-airport/" style="color:#7a5800;">Tempo Traveller from Kochi Airport</a> is usually the simpler choice. We offer 12, 17 and 26 seaters and a Force Urbania.</p>
 
 <img src="/images/fleet/tempo-traveller-side.webp" width="1200" height="546" alt="Tour With Anand's white Force Tempo Traveller parked in Kochi" class="blog-hero-image" fetchpriority="high">
 
@@ -172,15 +172,11 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 <div class="blog-content">
 
 <h2 id="size">Which Vehicle Suits Your Group Size?</h2>
-<p>Use this as a starting point. The car numbers are for airport transfers with normal luggage.</p>
+<p>For small groups, tell us how many people and bags you have and we suggest the car. For Tempo Travellers, use this as a starting point.</p>
 <div class="blog-table-wrap">
 <table class="blog-table">
 <thead><tr><th scope="col">People</th><th scope="col">Usual choice</th><th scope="col">Also consider</th></tr></thead>
 <tbody>
-<tr><td>1 to 3</td><td>Sedan</td><td>Ertiga or Innova if you have many bags</td></tr>
-<tr><td>4 to 5</td><td>Maruti Ertiga</td><td>Toyota Innova Crysta for more room</td></tr>
-<tr><td>6</td><td>Toyota Innova Crysta</td><td>Two cars if the bags are large</td></tr>
-<tr><td>7 to 8</td><td>Two cars</td><td>12 seater Tempo Traveller</td></tr>
 <tr><td>9 to 12</td><td>12 seater Tempo Traveller</td><td>17 seater if all seats are full and luggage is heavy</td></tr>
 <tr><td>13 to 17</td><td>17 seater Tempo Traveller</td><td>26 seater for extra space</td></tr>
 <tr><td>18 to 26</td><td>26 seater Tempo Traveller</td><td>Two smaller vehicles for two different plans</td></tr>
@@ -225,15 +221,14 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 <p>A Tempo Traveller is not always cheaper than cars. The group size decides it. These are our own fares.</p>
 
 <h3>Sabarimala round trip from Kochi, within 24 hours</h3>
-<p>For pilgrim trips we seat up to {{ s_sedan.capacity }} in a Sedan, {{ s_ertiga.capacity }} in an Ertiga and {{ s_innova.capacity }} in an Innova. These limits are higher than our airport transfer limits, so tell us if you have large bags.</p>
 <div class="blog-table-wrap">
 <table class="blog-table">
-<thead><tr><th scope="col">Group</th><th scope="col">By car</th><th scope="col">By Tempo Traveller</th></tr></thead>
+<thead><tr><th scope="col">Option</th><th scope="col">By car</th><th scope="col">By Tempo Traveller</th></tr></thead>
 <tbody>
-<tr><td>8 pilgrims</td><td>2 Sedans: {% include inr.html n=two_sedan %}</td><td>12 seater: {% include inr.html n=s_t12.round_trip %}</td></tr>
-<tr><td>12 pilgrims</td><td>2 Ertigas: {% include inr.html n=two_ertiga %}</td><td>12 seater: {% include inr.html n=s_t12.round_trip %}</td></tr>
-<tr><td>14 pilgrims</td><td>2 Innovas: {% include inr.html n=two_innova %}</td><td>17 seater: {% include inr.html n=s_t17.round_trip %}</td></tr>
-<tr><td>18 to 26 pilgrims</td><td>Three or more cars: ask for a quote</td><td>26 seater: {% include inr.html n=s_t26.round_trip %}</td></tr>
+<tr><td>Option A</td><td>2 Sedans: {% include inr.html n=two_sedan %}</td><td>12 seater: {% include inr.html n=s_t12.round_trip %}</td></tr>
+<tr><td>Option B</td><td>2 Ertigas: {% include inr.html n=two_ertiga %}</td><td>12 seater: {% include inr.html n=s_t12.round_trip %}</td></tr>
+<tr><td>Option C</td><td>2 Innovas: {% include inr.html n=two_innova %}</td><td>17 seater: {% include inr.html n=s_t17.round_trip %}</td></tr>
+<tr><td>Large group</td><td>Three or more cars: ask for a quote</td><td>26 seater: {% include inr.html n=s_t26.round_trip %}</td></tr>
 </tbody>
 </table>
 </div>
@@ -243,11 +238,11 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 <h3>Kochi Airport to Munnar, one way by car</h3>
 <div class="blog-table-wrap">
 <table class="blog-table">
-<thead><tr><th scope="col">Group with luggage</th><th scope="col">Cars</th><th scope="col">Standard fares from</th></tr></thead>
+<thead><tr><th scope="col">Option</th><th scope="col">Cars</th><th scope="col">Standard fares from</th></tr></thead>
 <tbody>
-<tr><td>Up to 8</td><td>Sedan + Ertiga</td><td>{% include inr.html n=mun_8 %}</td></tr>
-<tr><td>Up to 11</td><td>Ertiga + Innova</td><td>{% include inr.html n=mun_11 %}</td></tr>
-<tr><td>Up to 12</td><td>2 Innovas</td><td>{% include inr.html n=mun_12 %}</td></tr>
+<tr><td>Option A</td><td>Sedan + Ertiga</td><td>{% include inr.html n=mun_8 %}</td></tr>
+<tr><td>Option B</td><td>Ertiga + Innova</td><td>{% include inr.html n=mun_11 %}</td></tr>
+<tr><td>Option C</td><td>2 Innovas</td><td>{% include inr.html n=mun_12 %}</td></tr>
 </tbody>
 </table>
 </div>
@@ -281,7 +276,7 @@ chat_card_text: "Not sure if your group needs one Tempo Traveller or two cars? S
 <div class="blog-faq">
 <details><summary>Is a Tempo Traveller cheaper than two taxis in Kerala?</summary><p>{{ cheaper_answer | strip }}</p></details>
 <details><summary>How many people fit in a 12 seater Tempo Traveller?</summary><p>A 12 seater is booked for up to 12 passengers. If every seat is taken and your group carries large suitcases, ask for the next size up so the bags fit comfortably.</p></details>
-<details><summary>When are two cars better than one Tempo Traveller?</summary><p>Two cars suit a group that wants to split up, arrives on different flights, is staying in two different places, or has only 7 or 8 people.</p></details>
+<details><summary>When are two cars better than one Tempo Traveller?</summary><p>Two cars suit a group that wants to split up, arrives on different flights or is staying in two different places.</p></details>
 <details><summary>Which Tempo Traveller sizes can I book at Kochi Airport?</summary><p>Tour With Anand offers 12, 17 and 26 seater Tempo Travellers, plus a Force Urbania luxury coach, with pickup at Kochi (Cochin) Airport.</p></details>
 <details><summary>Can a Tempo Traveller go all the way to Pamba for Sabarimala?</summary><p>With our service the 12 seater can drop at Pamba only when police allow, and picks up from Nilakkal. The 17 and 26 seaters drop and pick up at Nilakkal, where KSRTC buses run to Pamba. Traffic rules can change on the day.</p></details>
 <details><summary>What should I send to get a group quote?</summary><p>Send the number of passengers including children, the number and size of bags, travel dates, flight number and arrival time, pickup point, and the places you want to visit.</p></details>

@@ -218,17 +218,7 @@ chat_card_text: "Going to Varkala from Trivandrum Airport? Send me your flight t
 </ul>
 
 <h2 id="vehicle">Which Vehicle Should You Book?</h2>
-<div class="blog-table-wrap">
-<table class="blog-table">
-<thead><tr><th scope="col">Vehicle</th><th scope="col">Passengers (as a guide)</th></tr></thead>
-<tbody>
-<tr><td>Sedan</td><td>Up to 3</td></tr>
-<tr><td>Maruti Ertiga</td><td>Up to 5</td></tr>
-<tr><td>Toyota Innova Crysta</td><td>Up to 6</td></tr>
-<tr><td>12, 17 or 26 seater Tempo Traveller</td><td>Larger groups</td></tr>
-</tbody>
-</table>
-</div>
+<p>Tell us how many people and bags you have, and we suggest the car (Sedan, Ertiga or Innova Crysta). Larger groups can book a 12, 17 or 26 seater Tempo Traveller.</p>
 <p>Large suitcases and surfboards take space, so mention them when you book. Groups can see our <a href="/tempo-traveller-trivandrum-airport/">Tempo Traveller from Trivandrum Airport</a>.</p>
 
 <figure style="margin:0 auto 30px;max-width:420px;">
