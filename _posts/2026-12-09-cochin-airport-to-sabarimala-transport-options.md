@@ -99,7 +99,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <thead><tr><th scope="col">Option</th><th scope="col">Good for</th><th scope="col">Things to check</th></tr></thead>
 <tbody>
 <tr><td>Pre-booked private taxi (Sedan, Ertiga, Innova)</td><td>Families, couples, elders; door to door; driver waits during darshan on a round trip</td><td>Fare is confirmed on WhatsApp before you book. Book the return pickup at least 5 hours ahead.</td></tr>
-<tr><td>Tempo Traveller (12, 17 or 26 seats)</td><td>Groups, Guruswamis with a team, pilgrims with many irumudi bags</td><td>The 12-seater drops at Pamba; the 17 and 26-seaters use Nilakkal.</td></tr>
+<tr><td>Tempo Traveller (12, 17 or 26 seats)</td><td>Groups, Guruswamis with a team, pilgrims with many irumudi bags</td><td>The 12-seater can drop at Pamba only when police allow; the 17 and 26-seaters use Nilakkal.</td></tr>
 <tr><td>Prepaid taxi counter at the airport</td><td>Pilgrims who decide after landing</td><td>Arranged after you land. Ask what is included before you pay.</td></tr>
 <tr><td>KSRTC bus</td><td>Single pilgrims, low cost</td><td>In 2024 a bus left the airport at 8 pm and reached Pamba at about 2:30 am. Confirm this season's timing and booking with KSRTC.</td></tr>
 </tbody>
@@ -123,7 +123,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <li>Book your darshan slot on the official portal, sabarimalaonline.org.</li>
 <li>Send us your date, number of pilgrims, flight number and arrival time on WhatsApp.</li>
 <li>We confirm the fare. You pay by UPI or GPay, or in cash to the driver.</li>
-<li>Your driver meets you at arrivals. Send us your return date for the pickup at Nilakkal or Pamba.</li>
+<li>Your driver meets you at arrivals. Send us your return date for the pickup at Nilakkal.</li>
 </ol>
 
 <div class="blog-inline-cta">

@@ -106,7 +106,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <ol>
 <li><strong>Book your darshan slot first.</strong> The free Virtual Queue is on the official portal, sabarimalaonline.org. Spot booking exists at Nilakkal, Erumeli and Vandiperiyar Sathram. See our <a href="/blog/how-to-book-sabarimala-direct/">step-by-step booking guide</a>.</li>
 <li><strong>Choose how you travel from the airport:</strong> a pre-booked taxi or Tempo Traveller, a prepaid taxi counter, or the KSRTC bus. Compare them in our <a href="/blog/cochin-airport-to-sabarimala-transport-options/">transport options guide</a>.</li>
-<li><strong>Know where your vehicle can drop and pick up.</strong> Cars drop at Pamba; larger tempo travellers use Nilakkal. See <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">Nilakkal to Pamba drop and pickup points</a>.</li>
+<li><strong>Know where your vehicle can drop and pick up.</strong> Parking is at Nilakkal. Cars can drop at Pamba only when police allow; larger tempo travellers use Nilakkal. See <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">Nilakkal to Pamba drop and pickup points</a>.</li>
 <li><strong>Plan your return pickup before you leave.</strong> Return trips are booked at least 5 hours ahead. See <a href="/pamba-to-kochi-airport-taxi/">Pamba to Kochi Airport taxi</a>.</li>
 </ol>
 <p>Season dates (checked {{ sbf.season_checked | date: "%-d %B %Y" }}): {{ sbf.season_dates }}. Dates and rules can change, so confirm on the official portal.</p>

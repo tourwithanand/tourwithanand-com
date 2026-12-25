@@ -273,7 +273,7 @@ chat_card_text: "Landing at Trivandrum Airport? Send me your flight time and dro
 <h3>Heading further: Kanyakumari, Alleppey, Kochi or Munnar</h3>
 <p>These are long drives. After an overnight flight, many travellers prefer to rest one night near the coast and start in the morning. If you are planning several days on the road, read our guide to <a href="/blog/kerala-car-with-driver-taxi-guide/">hiring a car with driver in Kerala</a>.</p>
 <h3>Sabarimala pilgrims</h3>
-<p>During the Mandala and Makaravilakku season, allow extra time for crowds and traffic controls. Where a vehicle may drop and pick up depends on its size: cars drop at Pamba and normally pick up at Nilakkal parking, a 12 seater Tempo Traveller drops at Pamba and picks up at Nilakkal, while 17 and 26 seaters stop at Nilakkal, where KSRTC buses run to Pamba. Rules can change on the day.</p>
+<p>During the Mandala and Makaravilakku season, allow extra time for crowds and traffic controls. Where a vehicle may drop and pick up depends on its size: cars and a 12 seater Tempo Traveller are sometimes allowed to drop at Pamba, as the police decide, and pick up at Nilakkal, while 17 and 26 seaters stop at Nilakkal, where KSRTC buses run to Pamba. Rules can change on the day.</p>
 
 <h2 id="groups">Families and Groups</h2>
 <p>Choose the vehicle by passengers <em>and</em> luggage. As a guide, a sedan takes up to 3 passengers, a Maruti Ertiga up to 5 and a Toyota Innova Crysta up to 6. Large suitcases reduce comfortable capacity, so mention them when you book.</p>

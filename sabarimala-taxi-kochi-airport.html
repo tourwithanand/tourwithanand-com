@@ -1,9 +1,9 @@
 ---
 layout: default
 title: Sabarimala Taxi from Kochi Airport, Aluva & Ernakulam
-description: Sabarimala taxi from Kochi Airport, Kochi city, Aluva and Ernakulam railway stations. One-way drop to Pamba from ₹5,500, 24-hour round trip from ₹7,500. Sedan, Ertiga, Innova, Crysta, Hycross and Tempo Traveller. No hidden charges.
+description: Sabarimala taxi from Kochi Airport, Kochi city, Aluva and Ernakulam railway stations. One-way drop to Pamba from ₹7,500, 24-hour round trip from ₹10,000. Sedan, Ertiga, Innova, Crysta, Hycross and Tempo Traveller. No hidden charges.
 permalink: /sabarimala-taxi-kochi-airport/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-25
 wa_text: "Hi Anand, I need a Sabarimala taxi."
 sticky_wa_label: "WhatsApp fare"
 chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims on WhatsApp and I'll reply with the fare."
@@ -186,6 +186,7 @@ picture + .section-container { margin-top: 36px; }
       <p class="sb-sub">One-way drop from {% include inr.html n=sbf_ow_from %} &middot; Round trip from {% include inr.html n=sbf_from %} &middot; Pickup at Kochi Airport, Aluva or Ernakulam</p>
       <p class="sb-intro twa-m-hide">Sabarimala taxi from Kochi Airport, Aluva and Ernakulam</p>
       <p class="sb-lead twa-m-hide">Fixed fares, no hidden charges. Choose a one-way drop to Pamba/Nilakkal, or a round trip where the driver waits during darshan and brings you back within 24 hours.</p>
+      <p class="sb-intro"><strong>{{ sbf.vq_note }}</strong></p>
 
       <div class="sb-farebox twa-m-hide" aria-label="Sedan fares">
         <a class="sb-fare" href="#rates" data-loc="hero_fare" data-route="sabarimala_oneway">
@@ -243,12 +244,11 @@ picture + .section-container { margin-top: 36px; }
         {%- endfor %}
       </div>
 
-      <p class="sb-fineprint">Round trip: completed within 24 hours of pickup, driver waits during darshan, drop at the same pickup point. One way: drop at Pamba or Nilakkal (by vehicle, see below).</p>
+      <p class="sb-fineprint">Round trip: completed within 24 hours of pickup, driver waits during darshan, drop at the same pickup point. One way: pickup to drop only, up to {{ sbf.one_way_hours }} hours. Drop at Nilakkal, or Pamba only when police allow (see below).</p>
+      <p class="sb-fineprint">Extra hours after the 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% include inr.html n=sbf.vehicles[5].extra_hour %} per hour.</p>
+      <p class="sb-fineprint">{{ sbf.enroute_note }}</p>
       <p class="sb-included">{{ sbf.included }}</p>
       <p class="sb-advance">{{ sbf.advance_note }} Coming back only? <a href="/pamba-to-kochi-airport-taxi/">{% assign sb_ow_from = sbf.vehicles[0].one_way %}Nilakkal to Kochi from {% include inr.html n=sb_ow_from %} one way &rarr;</a></p>
-      {%- if sbf.extra_hour_car != "" and sbf.extra_hour_car %}
-      <p class="sb-fineprint">After 24 hours: {% include inr.html n=sbf.extra_hour_car %}/hour (car){% if sbf.extra_hour_tempo != "" and sbf.extra_hour_tempo %}, {% include inr.html n=sbf.extra_hour_tempo %}/hour (tempo){% endif %}.</p>
-      {%- endif %}
       <p class="sb-fineprint"><a href="#tempo-rules">Where each vehicle drops and picks up &darr;</a> &middot; <a href="/tempo-traveller/kochi-to-sabarimala-pamba/">Tempo traveller for groups &rarr;</a></p>
     </div>
   </section>
@@ -345,7 +345,7 @@ picture + .section-container { margin-top: 36px; }
         </li>
         <li>
           <h3>Travel for darshan</h3>
-          <p>Cars and the 12-seater drop you at Pamba. 17 and 26-seaters stop at Nilakkal, where KSRTC buses run to Pamba.</p>
+          <p>Vehicles stop at Nilakkal. Cars and the 12-seater can go to Pamba only when police allow. KSRTC buses run between Nilakkal and Pamba.</p>
         </li>
         <li>
           <h3>Return to your pickup point</h3>
@@ -393,8 +393,8 @@ picture + .section-container { margin-top: 36px; }
           <p>The fare covers pickup, the drive, waiting during your darshan and the return drop, all within 24 hours of pickup.</p>
         </div>
         <div class="sb-note">
-          <h3>Parking at Pamba</h3>
-          <p>A vehicle can stay parked at Pamba only if you hold a privilege parking pass. The pass must be arranged by you. We are not permitted to get one on your behalf.</p>
+          <h3>Parking and Pamba drop</h3>
+          <p>Police decide parking and drop points on the day. Parking is at Nilakkal only. Cars and the 12-seater are sometimes allowed to drop at Pamba, but the return pickup is at Nilakkal.</p>
         </div>
         <div class="sb-note">
           <h3>Same fare from every pickup point</h3>
@@ -439,7 +439,7 @@ picture + .section-container { margin-top: 36px; }
         </div>
         <div class="faq-item">
           <h3>What if we need more than 24 hours?</h3>
-          <p>Tell us before you travel if you expect a longer stay, for example around Makaravilakku. We will give you the extra charge before you confirm, never after the trip.{% if sbf.extra_hour_car != "" and sbf.extra_hour_car %} After 24 hours it is {% include inr.html n=sbf.extra_hour_car %} per hour for a car{% if sbf.extra_hour_tempo != "" and sbf.extra_hour_tempo %} and {% include inr.html n=sbf.extra_hour_tempo %} per hour for a tempo traveller{% endif %}.{% endif %}</p>
+          <p>Tell us before you travel if you expect a longer stay, for example around Makaravilakku. We will give you the extra charge before you confirm, never after the trip. The extra-hour rate is from {% include inr.html n=sbf.vehicles[0].extra_hour %} (Sedan) to {% include inr.html n=sbf.vehicles[5].extra_hour %} (Tempo Traveller) per hour.</p>
         </div>
         <div class="faq-item twa-m-hide">
           <h3>Is the fare different from Aluva or Ernakulam railway station?</h3>
@@ -447,7 +447,7 @@ picture + .section-container { margin-top: 36px; }
         </div>
         <div class="faq-item">
           <h3>Can the vehicle wait for us at Pamba?</h3>
-          <p>Only if you have your own privilege parking pass for Pamba. Otherwise the vehicle waits at the permitted parking area at Nilakkal and your driver will tell you the pickup point, which depends on the traffic rules that day. The 17 and 26-seat tempo travellers drop and pick up at Nilakkal (see <a href="#tempo-rules">where each vehicle drops and picks up</a>).</p>
+          <p>No. Parking is at Nilakkal only. A drop at Pamba is sometimes allowed for cars and the 12-seater, as the police decide, but you come to Nilakkal for the return journey. The 17 and 26-seat tempo travellers drop and pick up at Nilakkal (see <a href="#tempo-rules">where each vehicle drops and picks up</a>).</p>
         </div>
         <div class="faq-item twa-m-hide">
           <h3>Which areas count as "Kochi city" pickup?</h3>
@@ -459,7 +459,7 @@ picture + .section-container { margin-top: 36px; }
         </div>
         <div class="faq-item">
           <h3>Do you book the darshan slot for us?</h3>
-          <p>No. Please book your virtual queue slot yourself at <a href="{{ sbf.virtual_queue_url }}" target="_blank" rel="noopener">sabarimalaonline.org</a> and send us the slot time, so we can plan your pickup.</p>
+          <p>No. Please book your virtual queue slot yourself at <a href="{{ sbf.virtual_queue_url }}" target="_blank" rel="noopener">sabarimalaonline.org</a> and send us the slot time, so we can plan your pickup. {{ sbf.vq_note }}</p>
         </div>
       </div>
     </div>

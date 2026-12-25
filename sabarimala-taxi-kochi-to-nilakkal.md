@@ -42,7 +42,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Can I go from Kochi directly to Nilakkal by taxi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Cars can take you towards Pamba, and the 17 and 26-seater Tempo Travellers drop and pick up at Nilakkal. Your driver confirms the exact point on the day." } },
+    { "@type": "Question", "name": "Can I go from Kochi directly to Nilakkal by taxi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Cars and the 12-seater can go to Pamba only when police allow, and the 17 and 26-seater Tempo Travellers drop and pick up at Nilakkal. Your driver confirms the exact point on the day." } },
     { "@type": "Question", "name": "How do I go from Nilakkal to Pamba?", "acceptedAnswer": { "@type": "Answer", "text": "KSRTC buses run between Nilakkal and Pamba. After darshan take the bus back to Nilakkal if your vehicle is parked there." } },
     { "@type": "Question", "name": "How much is a Tempo Traveller from Kochi to Nilakkal?", "acceptedAnswer": { "@type": "Answer", "text": "Fares are fixed per vehicle size and shown in the fare table on this page. Send us your group size and pickup place and we confirm on WhatsApp." } },
     { "@type": "Question", "name": "Is spot booking available at Nilakkal?", "acceptedAnswer": { "@type": "Answer", "text": "For 2026-27 the daily spot booking quota is reported as 10,000 at Nilakkal. Passes are given while the quota lasts, so go early and confirm on sabarimalaonline.org." } }
@@ -80,8 +80,8 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 
 <h2 id="why">Why Nilakkal Matters</h2>
 <ul class="blog-checklist">
-<li><strong>Large vehicles stop here.</strong> The 17 and 26-seater Tempo Travellers drop and pick up at Nilakkal, and the 12-seater is picked up here after darshan.</li>
-<li><strong>Parking:</strong> cars wait at the permitted parking area, usually Nilakkal, unless you hold your own privilege parking pass for Pamba.</li>
+<li><strong>Large vehicles stop here.</strong> The 17 and 26-seater Tempo Travellers drop and pick up at Nilakkal, and cars and the 12-seater are picked up here after darshan.</li>
+<li><strong>Parking:</strong> Police decide parking and drop points on the day. Parking is at Nilakkal only.</li>
 <li><strong>Spot booking:</strong> for 2026-27 the daily spot booking quota is reported as 10,000 at Nilakkal, 2,000 at Erumeli and 2,000 at Vandiperiyar Sathram. See <a href="/blog/how-to-book-sabarimala-direct/">how to book Sabarimala direct</a>.</li>
 <li><strong>KSRTC buses:</strong> buses run between Nilakkal and Pamba.</li>
 </ul>
@@ -100,6 +100,8 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 </tbody>
 </table>
 </div>
+<p><strong>{{ sbf.vq_note }}</strong> One-way fares are pickup to drop, up to {{ sbf.one_way_hours }} hours. Extra hours after a 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% include inr.html n=sbf.vehicles[5].extra_hour %} per hour.</p>
+<p>{{ sbf.enroute_note }}</p>
 <p>{{ sbf.included }} {{ sbf.advance_note }} Payment: {{ sbf.payment }}</p>
 
 <h2 id="plan">Group Tips</h2>
@@ -122,7 +124,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="blog-faq">
-<details><summary>Can I go from Kochi directly to Nilakkal by taxi?</summary><p>Yes. Cars can take you towards Pamba, and the 17 and 26-seater Tempo Travellers drop and pick up at Nilakkal. Your driver confirms the exact point on the day.</p></details>
+<details><summary>Can I go from Kochi directly to Nilakkal by taxi?</summary><p>Yes. Cars and the 12-seater can go to Pamba only when police allow, and the 17 and 26-seater Tempo Travellers drop and pick up at Nilakkal. Your driver confirms the exact point on the day.</p></details>
 <details><summary>How do I go from Nilakkal to Pamba?</summary><p>KSRTC buses run between Nilakkal and Pamba. After darshan take the bus back to Nilakkal if your vehicle is parked there.</p></details>
 <details><summary>How much is a Tempo Traveller from Kochi to Nilakkal?</summary><p>Fares are fixed per vehicle size and shown in the fare table on this page. Send us your group size and pickup place and we confirm on WhatsApp.</p></details>
 <details><summary>Is spot booking available at Nilakkal?</summary><p>For 2026-27 the daily spot booking quota is reported as 10,000 at Nilakkal. Passes are given while the quota lasts, so go early and confirm on sabarimalaonline.org.</p></details>

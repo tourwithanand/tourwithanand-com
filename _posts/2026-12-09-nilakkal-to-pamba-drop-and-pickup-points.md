@@ -3,7 +3,7 @@ layout: default
 title: "Nilakkal to Pamba: Where Your Taxi or Tempo Traveller Drops and Picks Up"
 date: 2026-12-09 07:00:00 +0530
 last_modified_at: 2026-12-09 07:00:00 +0530
-description: "Where does a Sabarimala taxi drop and pick up? Cars drop at Pamba, a 12-seater at Pamba, 17 and 26-seaters at Nilakkal. KSRTC buses link Nilakkal and Pamba. Plan your return pickup."
+description: "Where does a Sabarimala taxi drop and pick up? Cars and 12-seaters reach Pamba only when police allow; 17 and 26-seaters stop at Nilakkal. KSRTC buses link Nilakkal and Pamba. Plan your return pickup."
 permalink: /blog/nilakkal-to-pamba-drop-and-pickup-points/
 image: "/images/sabarimala-pilgrims-misty-sunrise-900.webp"
 category: "Pilgrimage Guide"
@@ -49,12 +49,12 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
     {
       "@type": "Question",
       "name": "Where does a taxi drop pilgrims for Sabarimala?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Cars drop at Pamba. The 12-seater Tempo Traveller also drops at Pamba, and the 17 and 26-seaters drop at Nilakkal. Your driver confirms the exact point on the day." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Cars and the 12-seater Tempo Traveller can drop at Pamba only when police allow. The 17 and 26-seaters drop at Nilakkal. Your driver confirms the exact point on the day." }
     },
     {
       "@type": "Question",
       "name": "Where will my driver wait while I am at the temple?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Cars wait at the permitted parking area, usually Nilakkal, or at Pamba if you hold your own privilege parking pass. The driver tells you the exact pickup point." }
+      "acceptedAnswer": { "@type": "Answer", "text": "Police decide parking and drop points on the day. Parking is at Nilakkal only. The driver tells you the exact pickup point." }
     },
     {
       "@type": "Question",
@@ -78,7 +78,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <h1 class="blog-title">Nilakkal to Pamba: Where Your Taxi or Tempo Traveller Drops and Picks Up</h1>
 </header>
 
-<p class="blog-intro"><strong>Short answer:</strong> cars (Sedan, Ertiga, Innova, Crysta, Hycross) drop pilgrims at <strong>Pamba</strong> and wait at the permitted parking area, usually <strong>Nilakkal</strong>. A <strong>12-seater</strong> Tempo Traveller drops at Pamba and picks up from Nilakkal. <strong>17 and 26-seaters</strong> drop and pick up at Nilakkal. KSRTC buses run between Nilakkal and Pamba.</p>
+<p class="blog-intro"><strong>Short answer:</strong> cars (Sedan, Ertiga, Innova, Crysta, Hycross) and the <strong>12-seater</strong> are sometimes allowed to drop pilgrims at <strong>Pamba</strong>, as the police decide. Parking and the return pickup are at <strong>Nilakkal</strong>. <strong>17 and 26-seaters</strong> drop and pick up at Nilakkal. KSRTC buses run between Nilakkal and Pamba.</p>
 
 <nav class="blog-toc" aria-label="Contents">
 <p>In this guide</p>
@@ -100,7 +100,7 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 <ol>
 <li>Your driver picks you up at Kochi Airport, Aluva or Ernakulam and drives you to the drop point for your vehicle.</li>
 <li>You complete your darshan. The driver waits at the permitted parking area.</li>
-<li>When you are coming down, send your driver a message. For a 12-seater or a car that dropped you at Pamba, take the KSRTC bus from Pamba back to Nilakkal if that is where your vehicle waits.</li>
+<li>When you are coming down, send your driver a message. Take the KSRTC bus from Pamba back to Nilakkal, where your vehicle is parked.</li>
 <li>You are driven back to your pickup point within the 24 hours of the round trip.</li>
 </ol>
 <p>{{ sbf.advance_note }}</p>
@@ -134,8 +134,8 @@ chat_card_text: "Planning Sabarimala? Send me your date and number of pilgrims o
 
 <h2 id="faq">Frequently Asked Questions</h2>
 <div class="blog-faq">
-<details><summary>Where does a taxi drop pilgrims for Sabarimala?</summary><p>Cars drop at Pamba. The 12-seater Tempo Traveller also drops at Pamba, and the 17 and 26-seaters drop at Nilakkal. Your driver confirms the exact point on the day.</p></details>
-<details><summary>Where will my driver wait while I am at the temple?</summary><p>Cars wait at the permitted parking area, usually Nilakkal, or at Pamba if you hold your own privilege parking pass. The driver tells you the exact pickup point.</p></details>
+<details><summary>Where does a taxi drop pilgrims for Sabarimala?</summary><p>Cars and the 12-seater Tempo Traveller can drop at Pamba only when police allow. The 17 and 26-seaters drop at Nilakkal. Your driver confirms the exact point on the day.</p></details>
+<details><summary>Where will my driver wait while I am at the temple?</summary><p>Police decide parking and drop points on the day. Parking is at Nilakkal only. The driver tells you the exact pickup point.</p></details>
 <details><summary>How do I go from Pamba to Nilakkal?</summary><p>KSRTC buses run between Nilakkal and Pamba. After darshan take the bus back to Nilakkal where your vehicle is waiting, if your vehicle has parked there.</p></details>
 <details><summary>How early should I book the return pickup?</summary><p>At least 5 hours before you need it, so your car reaches Nilakkal on time.</p></details>
 </div>

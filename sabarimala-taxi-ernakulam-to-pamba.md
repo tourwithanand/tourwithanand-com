@@ -45,7 +45,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
     { "@type": "Question", "name": "How much is a taxi from Ernakulam to Pamba?", "acceptedAnswer": { "@type": "Answer", "text": "The fare is fixed per vehicle and shown in the fare table on this page. It is the same as from Kochi Airport. We confirm it on WhatsApp before you book." } },
     { "@type": "Question", "name": "Is the fare different from Ernakulam than from Kochi Airport?", "acceptedAnswer": { "@type": "Answer", "text": "No. Kochi Airport, Kochi city, Aluva and the Ernakulam railway stations all have the same fare." } },
     { "@type": "Question", "name": "How long does it take from Ernakulam to Pamba?", "acceptedAnswer": { "@type": "Answer", "text": "Plan for about 4 to 5 hours on the road, more in busy-season traffic. Your driver will suggest the leaving time for your darshan slot." } },
-    { "@type": "Question", "name": "Does the driver wait while I am at the temple?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The round trip fare includes waiting during darshan and the return drop within 24 hours. Cars and the 12-seater use Pamba or the permitted parking area. Your driver confirms the exact point." } },
+    { "@type": "Question", "name": "Does the driver wait while I am at the temple?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The round trip fare includes waiting during darshan and the return drop within 24 hours. Cars and the 12-seater can drop at Pamba only when police allow; parking and the return pickup are at Nilakkal. Your driver confirms the exact point." } },
     { "@type": "Question", "name": "Are there hidden charges?", "acceptedAnswer": { "@type": "Answer", "text": "No. We are direct providers: no middleman, no commission and no hidden charges. Fuel, driver allowance, tolls and regular parking are included." } }
   ]
 }
@@ -94,14 +94,16 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 </tbody>
 </table>
 </div>
+<p><strong>{{ sbf.vq_note }}</strong> One-way fares are pickup to drop, up to {{ sbf.one_way_hours }} hours. Extra hours after a 24-hour round trip: {% for v in sbf.vehicles %}{% unless v.tempo %}{{ v.name }} {% include inr.html n=v.extra_hour %}, {% endunless %}{% endfor %}Tempo Traveller {% include inr.html n=sbf.vehicles[5].extra_hour %} per hour.</p>
+<p>{{ sbf.enroute_note }}</p>
 <p>{{ sbf.included }} {{ sbf.advance_note }} Payment: {{ sbf.payment }}</p>
 
 <h2 id="how">How the Trip Works</h2>
 <ol>
-<li>Book your darshan slot yourself on sabarimalaonline.org, or plan to use spot booking at Nilakkal, Erumeli or Vandiperiyar Sathram. See <a href="/blog/how-to-book-sabarimala-direct/">how to book Sabarimala direct</a>.</li>
+<li>Book your Virtual Queue slot yourself on sabarimalaonline.org before you book the cab. We accept cab bookings only from pilgrims who already have a Sabarimala Virtual Queue booking. See <a href="/blog/how-to-book-sabarimala-direct/">how to book Sabarimala direct</a>.</li>
 <li>Send us your pickup place, date, number of pilgrims and bags.</li>
 <li>Your driver meets you and helps with your irumudi and luggage.</li>
-<li>Cars and the 12-seater drop at Pamba; 17 and 26-seaters stop at Nilakkal. See <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">where each vehicle drops and picks up</a>.</li>
+<li>Parking is at Nilakkal. Cars and the 12-seater can drop at Pamba only when police allow; 17 and 26-seaters stop at Nilakkal. See <a href="/blog/nilakkal-to-pamba-drop-and-pickup-points/">where each vehicle drops and picks up</a>.</li>
 <li>The driver waits during your darshan and brings you back within 24 hours.</li>
 </ol>
 
@@ -132,7 +134,7 @@ chat_card_text: "Going to Sabarimala? Send me your date and number of pilgrims o
 <details><summary>How much is a taxi from Ernakulam to Pamba?</summary><p>The fare is fixed per vehicle and shown in the fare table on this page. It is the same as from Kochi Airport. We confirm it on WhatsApp before you book.</p></details>
 <details><summary>Is the fare different from Ernakulam than from Kochi Airport?</summary><p>No. Kochi Airport, Kochi city, Aluva and the Ernakulam railway stations all have the same fare.</p></details>
 <details><summary>How long does it take from Ernakulam to Pamba?</summary><p>Plan for about 4 to 5 hours on the road, more in busy-season traffic. Your driver will suggest the leaving time for your darshan slot.</p></details>
-<details><summary>Does the driver wait while I am at the temple?</summary><p>Yes. The round trip fare includes waiting during darshan and the return drop within 24 hours. Cars and the 12-seater use Pamba or the permitted parking area. Your driver confirms the exact point.</p></details>
+<details><summary>Does the driver wait while I am at the temple?</summary><p>Yes. The round trip fare includes waiting during darshan and the return drop within 24 hours. Cars and the 12-seater can drop at Pamba only when police allow; parking and the return pickup are at Nilakkal. Your driver confirms the exact point.</p></details>
 <details><summary>Are there hidden charges?</summary><p>No. We are direct providers: no middleman, no commission and no hidden charges. Fuel, driver allowance, tolls and regular parking are included.</p></details>
 </div>
 
