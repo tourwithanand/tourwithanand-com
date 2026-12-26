@@ -1,0 +1,233 @@
+---
+layout: default
+title: "Private Kerala Tours, Your Way | Golden Moments"
+description: "Private Kerala and South India tours with car and driver. Choose a custom plan, a ready-made route or decide day by day. Quote on WhatsApp."
+permalink: /golden-moments/
+last_modified_at: 2026-12-25 14:00:00 +0530
+wa_text: "Hello Anand, I am planning a private tour in Kerala / South India. Dates: __ , travellers: __ , arrival airport: __ ."
+chat_card_text: "Planning a private tour of Kerala or South India? Tell me your dates on WhatsApp."
+faqs:
+  - q: "Can I change my plan during the trip?"
+    a: "Yes, tell your driver or message us. If the change affects the price, we tell you first."
+  - q: "Do I need to book a full package?"
+    a: "No. You can hire a private car with driver and arrange your stays yourself."
+  - q: "Can my tour start outside Kerala?"
+    a: "Yes. Many Tamil Nadu temple tours start in Chennai, and Hampi trips usually start in Bangalore."
+  - q: "Is a guide included?"
+    a: "A guide is arranged on request and charged separately."
+  - q: "How do I get a price?"
+    a: "Send your dates, arrival airport, number of travellers and interests with the enquiry form or on WhatsApp +91 94006 20615."
+---
+{% assign wa_link = "https://wa.me/919400620615?text=" | append: page.wa_text | uri_escape %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "{{ site.url }}{{ page.url }}#service",
+      "name": "Private Kerala and South India tours",
+      "serviceType": "Private tour with car and driver",
+      "description": {{ page.description | jsonify }},
+      "url": "{{ site.url }}{{ page.url }}",
+      "areaServed": [ { "@type": "State", "name": "Kerala" }, { "@type": "State", "name": "Tamil Nadu" }, { "@type": "State", "name": "Karnataka" } ],
+      "provider": { "@type": "TravelAgency", "name": "Tour With Anand", "url": "{{ site.url }}/", "telephone": "+91-94006-20615", "address": { "@type": "PostalAddress", "addressLocality": "Kochi", "addressRegion": "Kerala", "addressCountry": "IN" } }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": "Golden Moments", "item": "{{ site.url }}{{ page.url }}" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [{% for f in page.faqs %}
+        { "@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify }} } }{% unless forloop.last %},{% endunless %}{% endfor %}
+      ]
+    }
+  ]
+}
+</script>
+
+<section class="ct-hero">
+  <div class="ct-hero-inner">
+    <div class="ct-hero-text">
+      <nav class="ct-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Golden Moments</span></nav>
+      <span class="ct-eyebrow">For travellers from abroad</span>
+      <h1>Golden Moments of Our Guests: Private Kerala &amp; South India Tours</h1>
+      <p class="ct-intro">The moments you remember are rarely on a schedule: tea hills appearing through the mist, a quiet hour on the backwaters, a temple you stopped at because it looked interesting. We give you a car, a driver and the freedom to travel your way.</p>
+      <div class="ct-ctas">
+        <a href="#plan" class="luxury-btn">Plan My Trip</a>
+        <a href="{{ wa_link }}" class="luxury-btn-outline" data-track="whatsapp_click" data-src="golden_hero">WhatsApp Anand</a>
+      </div>
+      <ul class="ct-ticks">
+        <li>Private car and driver</li>
+        <li>No middleman, no commission</li>
+        <li>No hidden charges</li>
+        <li>Airport pickup</li>
+      </ul>
+    </div>
+    <div class="ct-hero-img">
+      <img src="/images/guests/guests-group-kerala.webp" width="1200" height="904" fetchpriority="high" alt="International guests standing together on a street during their private Kerala tour">
+    </div>
+  </div>
+</section>
+
+<div class="ct-wrap">
+
+  <section class="ct-section">
+    <h2>Three Ways to Travel: You Choose the Freedom</h2>
+    <div class="gm-cards">
+      <article class="gm-card">
+        <img src="/images/guest-tour-with-anand-14.webp" width="560" height="420" loading="lazy" decoding="async" alt="Guests taking a selfie at a hill viewpoint during a customized South India tour">
+        <div><h3>Customized</h3><p>Designed around you. Shape it before you arrive.</p><a href="#custom">See how</a></div>
+      </article>
+      <article class="gm-card">
+        <img src="/images/kerala-heritage-building-pond.webp" width="1200" height="903" loading="lazy" decoding="async" alt="Mattancherry Palace in Kochi reflected in a pond, a stop on Kerala tour routes">
+        <div><h3>Ready-made route</h3><p>Pick a route and adjust it. Easy for a first visit.</p><a href="#routes">See routes</a></div>
+      </article>
+      <article class="gm-card">
+        <img src="/images/guests/guests-at-chips-and-spices-shop.webp" width="1200" height="904" loading="lazy" decoding="async" alt="Guests stopping at a Kerala banana chips and spice shop">
+        <div><h3>Spontaneous</h3><p>No fixed timetable. Decide day by day.</p><a href="#free">See how</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="ct-section" id="custom">
+    <h2>Customized Kerala &amp; South India Tours</h2>
+    <p>Tell us your dates, your interests and your pace. We plan the route with you: backwaters and hill stations, wildlife and spice country, Tamil Nadu temple towns, <a href="/blog/unesco-world-heritage-sites-south-india-by-road/">UNESCO heritage sites</a> or Hampi. Travelling with children, older parents or a group of friends? Say so, and we plan around it.</p>
+    <p>Your quote includes what you ask us to include, such as tolls, parking and driver allowance. A guide is available on request at an extra charge.</p>
+    <div class="ct-ctas"><a href="#plan" class="luxury-btn" data-gm="Customized tour">Design My Tour</a></div>
+  </section>
+
+  <section class="ct-section" id="routes">
+    <h2>Kerala Tour Packages: Ready-Made Routes</h2>
+    <p>Prefer a clear plan? Start with one of our routes, then tell us what to change. Prices are quoted for your dates, group size and vehicle.</p>
+    <div class="ct-table-wrap"><table class="ct-table gm-table">
+      <thead><tr><th>Days</th><th>Route</th></tr></thead>
+      <tbody>
+        <tr><td>3</td><td><a href="/south-india-tours/3-day-kerala-transit/">Kochi and Alleppey houseboat</a></td></tr>
+        <tr><td>4</td><td><a href="/south-india-tours/4-day-kerala-backwaters-tour/">Kerala backwaters and Fort Kochi</a></td></tr>
+        <tr><td>5</td><td><a href="/south-india-tours/5-day-coastal-escape/">Beach and backwaters</a></td></tr>
+        <tr><td>5</td><td><a href="/south-india-tours/5-day-kerala-family-package/">Kerala family tour</a></td></tr>
+        <tr><td>6</td><td><a href="/south-india-tours/6-day-ayurveda-wellness/">Ayurveda and wellness</a></td></tr>
+        <tr><td>7</td><td><a href="/south-india-tours/7-day-kerala-culture-heritage/">Culture and heritage</a></td></tr>
+        <tr><td>7</td><td><a href="/south-india-tours/7-day-kerala-wildlife/">Wildlife and nature</a></td></tr>
+        <tr><td>7</td><td><a href="/south-india-tours/7-day-north-kerala-wayanad/">North Kerala and Wayanad</a></td></tr>
+        <tr><td>7</td><td><a href="/south-india-tours/7-day-luxury-kerala-honeymoon/">Kerala honeymoon</a></td></tr>
+      </tbody>
+    </table></div>
+    <div class="ct-ctas"><a href="#plan" class="luxury-btn" data-gm="Ready-made route">Ask About a Route</a></div>
+  </section>
+
+  <section class="ct-section" id="free">
+    <h2>Spontaneous Travel: Your Holiday, Your Call</h2>
+    <p>This is freedom for guests who do not want a fixed timetable. Arrive, meet your driver and decide as you go. Stay another morning in Munnar. Skip the crowded viewpoint. Turn towards the beach because the weather is good.</p>
+    <ol class="ct-why ct-steps">
+      <li>Tell us your arrival city, number of days and group size.</li>
+      <li>We agree the vehicle and the basis of the price before you start.</li>
+      <li>Each day, you tell your driver where you would like to go, within a comfortable and safe day on the road.</li>
+      <li>If a change affects the price, we tell you before we go.</li>
+    </ol>
+    <p style="margin-top:16px;">In December and January many places are busy, so book your nights early if you have particular hotels in mind.</p>
+    <div class="ct-ctas"><a href="#plan" class="luxury-btn" data-gm="Spontaneous travel">Travel Freely With Us</a></div>
+  </section>
+
+  <section class="ct-section">
+    <h2>Golden Moments From the Road</h2>
+    <div class="gm-gallery">
+      <figure><img src="/images/guests/guests-eating-kerala-meal.webp" width="900" height="1195" loading="lazy" decoding="async" alt="Guests eating a Kerala meal on banana leaves"><figcaption>Lunch on a banana leaf</figcaption></figure>
+      <figure><img src="/images/guests/guests-tasting-banana-chips.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Guests tasting fresh banana chips at a Kerala shop"><figcaption>Tasting banana chips</figcaption></figure>
+      <figure><img src="/images/guest-tour-with-anand-6.webp" width="560" height="747" loading="lazy" decoding="async" alt="Two guests with their Tour With Anand host beside the car"><figcaption>Ready for the road</figcaption></figure>
+      <figure><img src="/images/guest-tour-with-anand-3.webp" width="560" height="373" loading="lazy" decoding="async" alt="Guests with their host in a garden lit with string lights"><figcaption>An evening together</figcaption></figure>
+      <figure><img src="/images/guest-tour-with-anand-9.webp" width="560" height="373" loading="lazy" decoding="async" alt="Guests at a viewpoint over green hills"><figcaption>Up in the hills</figcaption></figure>
+      <figure><img src="/images/ertiga-taxi-kerala-tea-plantation.webp" width="600" height="800" loading="lazy" decoding="async" alt="White Ertiga car beside a tea plantation in the Kerala hills"><figcaption>A stop among the tea</figcaption></figure>
+    </div>
+    <p class="ct-small" style="margin-top:14px;">See more on our <a href="/customer-reviews/">guest reviews and memories</a> page.</p>
+  </section>
+
+  <section class="ct-section" id="plan">
+    <h2>Plan Your Golden Moments</h2>
+    <p>Fill in what you know. It opens WhatsApp with your message ready, and you press send.</p>
+    <form class="gm-form" id="gm-form">
+      <label class="gm-wide">Travel style
+        <select id="gm-style"><option>Customized tour</option><option>Ready-made route</option><option>Spontaneous travel</option><option>Not sure yet</option></select></label>
+      <label>Your name<input id="gm-name" autocomplete="name" required></label>
+      <label>Country you live in<input id="gm-country" autocomplete="country-name" required></label>
+      <label>Arrival date<input id="gm-date" type="date"></label>
+      <label>Number of days<input id="gm-days" type="number" min="1" inputmode="numeric"></label>
+      <label>Travellers<input id="gm-pax" type="number" min="1" inputmode="numeric"></label>
+      <label>Arrival airport
+        <select id="gm-airport"><option>Kochi</option><option>Trivandrum</option><option>Calicut</option><option>Bangalore</option><option>Chennai</option><option>Trichy</option><option>Madurai</option><option>Not booked yet</option></select></label>
+      <label class="gm-wide">What would you love to see or do?<textarea id="gm-msg" rows="4"></textarea></label>
+      <button type="submit" class="luxury-btn gm-wide">Send Enquiry on WhatsApp</button>
+    </form>
+    <p class="ct-small">Prefer to talk? Call <a href="tel:+919400620615" data-track="call_click" data-src="golden_form">+91 94006 20615</a>. We use these details only to reply to you: see our <a href="/privacy-policy/">privacy policy</a>.</p>
+  </section>
+
+  {% include tour-trust.html wa=wa_link src="golden_trust" %}
+
+  <section class="ct-section">
+    <h2>Questions From International Guests</h2>
+    <div class="ct-faq">
+      {% for f in page.faqs %}<details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {% endfor %}
+    </div>
+    <p>Read more: <a href="/private-driver-kerala/">private car with driver in Kerala</a>, <a href="/blog/custom-south-india-tour-private-driver/">how a custom tour works</a> and <a href="/blog/is-kerala-safe-for-tourists/">is Kerala safe for tourists?</a></p>
+    <p>Travelling from the <a href="/kerala-tours-from-uk/">UK</a>, <a href="/kerala-tours-from-usa/">USA</a>, <a href="/kerala-tours-from-australia/">Australia</a>, <a href="/kerala-tours-from-canada/">Canada</a>, <a href="/kerala-tours-from-germany/">Germany</a> or <a href="/kerala-tours-from-france/">France</a>? See the page for your country.</p>
+  </section>
+
+</div>
+
+{% include ct-styles.html %}
+<style>
+.ct-steps { counter-reset: st; }
+.ct-steps li { counter-increment: st; }
+.ct-steps li::before { content: counter(st); }
+.ct-hero h1 { font-size: 40px; }
+.ct-section[id] { scroll-margin-top: 90px; }
+.ct-section a.luxury-btn, .ct-final a.luxury-btn { color: #111; }
+.gm-cards, .gm-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.gm-card { background: #fbf9f4; border: 1px solid rgba(0,0,0,.1); border-radius: 14px; overflow: hidden; }
+.gm-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.gm-card div { padding: 16px 18px 20px; }
+.gm-card h3 { color: #1b1e24; font-size: 19px; margin: 0 0 6px; }
+.gm-card p { font-size: 15px; line-height: 1.6; margin: 0 0 8px; }
+.gm-gallery figure { margin: 0; }
+.gm-gallery img { width: 100%; aspect-ratio: 4/5; height: auto; object-fit: cover; border-radius: 12px; display: block; }
+.gm-gallery figcaption { font-size: 14px; color: #4a505a; text-align: center; margin-top: 6px; }
+.ct-table.gm-table td:nth-child(n+2) { white-space: normal; }
+.gm-table td:first-child, .gm-table th:first-child { width: 80px; }
+.gm-form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; background: #fbf9f4; border: 1px solid rgba(255,204,0,.5); border-radius: 18px; padding: 24px; margin-bottom: 14px; }
+.gm-form label { display: flex; flex-direction: column; gap: 5px; font-size: 14px; font-weight: 600; color: #1b1e24; min-width: 0; }
+.gm-form input, .gm-form select, .gm-form textarea { width: 100%; font: inherit; font-size: 16px; font-weight: 400; padding: 11px 12px; border: 1px solid rgba(0,0,0,.2); border-radius: 10px; background: #fff; color: #1b1e24; }
+.gm-form button { cursor: pointer; border: 0; }
+.gm-wide { grid-column: 1 / -1; }
+@media (max-width: 900px) {
+  .ct-hero h1 { font-size: 29px; }
+  .gm-cards { grid-template-columns: 1fr; }
+  .gm-gallery { grid-template-columns: 1fr 1fr; }
+  .gm-form { grid-template-columns: 1fr; padding: 18px; }
+}
+</style>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  document.querySelectorAll('[data-gm]').forEach(function (a) {
+    a.addEventListener('click', function () { $('gm-style').value = a.getAttribute('data-gm'); });
+  });
+  $('gm-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var lines = ['Hello Anand, I would like to plan a private tour.'];
+    [['Travel style','gm-style'],['Name','gm-name'],['Country','gm-country'],['Arrival date','gm-date'],['Days','gm-days'],['Travellers','gm-pax'],['Arrival airport','gm-airport'],['Wishes','gm-msg']].forEach(function (f) {
+      var v = $(f[1]).value.trim(); if (v) { lines.push(f[0] + ': ' + v); }
+    });
+    if (typeof twaAdTag === 'function' && twaAdTag()) { lines.push('(Ref: ' + twaAdTag() + ')'); }
+    if (typeof twaTrack === 'function') { twaTrack('whatsapp_click', 'enquiry_form', 'Send Enquiry on WhatsApp'); }
+    var url = 'https://wa.me/919400620615?text=' + encodeURIComponent(lines.join('\n'));
+    if (!window.open(url, '_blank')) { location.href = url; }
+  });
+})();
+</script>
