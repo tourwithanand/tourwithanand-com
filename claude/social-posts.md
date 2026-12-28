@@ -478,3 +478,33 @@ Send your group size, bags and flight time on WhatsApp: +91 94006 20615
 Update 24 Dec (live chat): Anand asked to use the tempo traveller outside photo he shared yesterday. Photo changed to the grey Traveller side view (social/photos-2026-12-23/1000268234.jpg, no people, no operator name on this side). Edited copy: social/2026-12-24-traveller-side-4x3.jpg (1600x1205, 4:3 JPEG; small model badge on the front fender and background bystanders blurred, grey patches visible). Raw URL for Instagram/Facebook: https://raw.githubusercontent.com/tourwithanand/tourwithanand-com/seo-memory/social/2026-12-24-traveller-side-4x3.jpg . Plate KL 44 J 1553 visible. Not used: rear view 1000268236 (Pavithra Cab name). Caption/text unchanged. Status: waiting for "post".
 
 Update 24 Dec (live chat): Anand replied "Post". PUBLISHED both with the grey Traveller side photo (social/2026-12-24-traveller-side-4x3.jpg), text as drafted. Instagram media id 18483804265142817. Facebook photo post id 1562241970716306_1719679376837206 (photo id 1719679350170542).
+
+## 2026-12-28 (Mon) - Kochi airport taxi: Uber or Ola at Kochi airport? Book a fixed fare
+- Topic: common question from Search Console 28d (is ola/uber available in kochi airport, cabs in kochi airport, does ola uber work in kochi; pos 6-9 for the Uber questions). Past Mondays: Alleppey (7 Dec), Amrita Hospital (14 Dec), Fort Kochi (21 Dec); Munnar done Sat 5 Dec.
+- Link: https://tourwithanand.com/blog/uber-ola-taxi-kochi-airport/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-interior-three-rows.webp (real Ertiga interior, no people, no brand, 800x600 = 4:3, fits Instagram). REUSE of 7 Dec photo (other unused photos show maker badge, plate or operator logo). JPEG copy already at social/2026-12-07-ertiga-interior-4x3.jpg on seo-memory.
+- Facts used (blog, from Uber/CIAL pages): Uber's airport page says Uber taxis not offered for Cochin Airport rides; Ola airport rules not confirmed (post does not claim either way); CIAL prepaid counters not mentioned in post; fare from Rs 800 = Kochi airport to Aluva, sedan (airport_fares.yml); 24 hours; driver tracks flight (blog FAQ).
+- Windsor: get_data blocked (Free plan, 11 accounts, reads paused), so used seo-data branch Search Console export (week to 25 Dec) and social-posts.md. Past posts not read via Windsor.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Landing at Kochi and thinking of Uber or Ola? 🚕
+
+Uber works in Kochi city, but Uber's own airport page says Uber taxis are not offered for Cochin Airport rides. For Ola, check the app for your flight time.
+
+Safer plan: book a fixed-fare taxi before you fly. Our driver tracks your flight and waits. We run 24 hours. Fares start from Rs 800 (airport to Aluva, sedan).
+
+Full guide: link in bio.
+
+#KochiAirport #CochinAirport #KeralaTaxi #KeralaTravel #AirportTransfer
+
+Facebook post:
+Is Uber or Ola available at Kochi Airport? Many visitors ask this before they land.
+
+Uber works in Kochi city, but Uber's own airport page says Uber taxis are not offered for Cochin Airport rides. We could not confirm Ola's airport rules, so check the app for your flight time.
+
+If you want no surprises, book a fixed-fare taxi in advance. Your driver tracks your flight and waits for you. We run 24 hours, with fares from Rs 800 (airport to Aluva, sedan). We are a direct provider: no middleman, no commission, no hidden charges.
+
+Read the full guide: https://tourwithanand.com/blog/uber-ola-taxi-kochi-airport/
+
+Send your flight number on WhatsApp: +91 94006 20615
