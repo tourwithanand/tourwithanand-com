@@ -508,3 +508,35 @@ If you want no surprises, book a fixed-fare taxi in advance. Your driver tracks 
 Read the full guide: https://tourwithanand.com/blog/uber-ola-taxi-kochi-airport/
 
 Send your flight number on WhatsApp: +91 94006 20615
+
+## 2026-12-29 (Tue) - Tempo Traveller Kochi: one Tempo Traveller or two taxis?
+- Topic: group-size choice, promotes the 1 Dec guide (not yet posted before). Different angle from 8, 15, 22 Dec.
+- Link: https://tourwithanand.com/blog/tempo-traveller-vs-taxi-kerala-group-trip/
+- Photo: https://tourwithanand.com/images/fleet/tempo-traveller-guests-munnar.webp (real group beside own Traveller in Munnar, already published on the site, 1200x675 = 16:9, fits Instagram). Instagram needs JPEG: copy at https://raw.githubusercontent.com/tourwithanand/tourwithanand-com/seo-memory/social/2026-12-29-group-munnar-16x9.jpg . Shows guests (site photo). Rejected tempo-traveller-front.webp (Rainbow operator name on windscreen).
+- Facts used: guide + task facts: 12/17/26 seaters + Urbania at both airports; direct provider. No fares, no seat count of pictured vehicle, no guest count.
+- Windsor get_data blocked (Free plan, reads paused); Search Console from seo-data export 28d (tempo Kochi queries tiny, pos 70+). add_repo tool not available; used the existing clone.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+One Tempo Traveller or two taxis? 🚐
+
+If your group travels together, lands on the same flight and stays in one place, one Tempo Traveller keeps everyone in one vehicle. If you split up, land on different flights or stay in two places, two cars can suit you better.
+
+Pick the size by passengers and bags. For a full vehicle with big suitcases, ask for the next size up. We have 12, 17 and 26 seaters and a Force Urbania, at Kochi and Trivandrum airports.
+
+Direct provider. No middleman, no hidden charges.
+
+Full guide: link in bio.
+
+#TempoTraveller #KeralaTravel #GroupTravel #KochiAirport #KeralaTaxi
+
+Facebook post:
+One Tempo Traveller or two taxis for your group in Kerala?
+
+One Tempo Traveller works well when everyone lands together, stays in one place and wants to travel as one group. Two cars can be better if you split up, arrive on different flights or stay in two places. For a full group with large suitcases, ask for the next size up so the bags fit.
+
+We have 12, 17 and 26 seater Tempo Travellers and a Force Urbania at Kochi and Trivandrum airports. We are a direct provider: no middleman, no commission, no hidden charges.
+
+Read the guide: https://tourwithanand.com/blog/tempo-traveller-vs-taxi-kerala-group-trip/
+
+Send your group size and bags on WhatsApp: +91 94006 20615
