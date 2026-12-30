@@ -540,3 +540,33 @@ We have 12, 17 and 26 seater Tempo Travellers and a Force Urbania at Kochi and T
 Read the guide: https://tourwithanand.com/blog/tempo-traveller-vs-taxi-kerala-group-trip/
 
 Send your group size and bags on WhatsApp: +91 94006 20615
+
+## 2026-12-30 (Wed) - Trivandrum airport: land at Kochi, fly home from Trivandrum
+- Topic: promotes the 29 Dec guide "Which airport to fly into for Kerala" with a Trivandrum angle (open-jaw trip, one-way drive Kochi to Trivandrum, Kovalam/Varkala near TRV). Earlier Wednesdays: 9 Dec beaches, 16 Dec Varkala, 23 Dec arrival distances.
+- Link: https://tourwithanand.com/blog/which-airport-to-fly-into-kerala-kochi-trivandrum-calicut/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-rear-seats.webp (real Ertiga rear seats, no people, no brand, 600x800). REUSE of 13 Dec photo. 4:5 JPEG crop 600x750: social/2026-12-30-ertiga-rear-seats-4x5.jpg on seo-memory. Live URL not tested (cloud shell blocks the site).
+- Facts used (guide, 29 Dec): Kochi to Trivandrum about 220 km, about 5 h 30 min; Kovalam about 15 km, Varkala about 45 km from TRV; Trivandrum 24 hours with advance booking; direct provider. No fares (no Trivandrum routes in fare files).
+- Windsor get_data blocked again (Free plan, reads paused); Search Console and past posts not read via Windsor. Topic from weekday plan + social-posts.md.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Landing in Kochi and flying home from Trivandrum? ✈️
+
+Many travellers do exactly this to avoid driving back. The road between the two is about 220 km, around 5 hours 30 minutes, so you can see Alleppey and Munnar on the way.
+
+At Trivandrum, Kovalam is about 15 km and Varkala about 45 km from the airport. Our Trivandrum taxi runs 24 hours with advance booking.
+
+Which airport to fly into: link in bio.
+
+#TrivandrumAirport #KeralaItinerary #KeralaTravel #KeralaTaxi #KovalamBeach
+
+Facebook post:
+Planning Kerala? You do not have to fly in and out of the same airport.
+
+Many travellers land at Kochi and fly home from Trivandrum, so they never drive back. The road between the two is about 220 km, around 5 hours 30 minutes, with Alleppey and Munnar easy to add on the way. At Trivandrum, Kovalam is about 15 km and Varkala about 45 km from the airport.
+
+Our Trivandrum airport taxi runs 24 hours with advance booking. We are a direct provider: no middleman, no commission, no hidden charges.
+
+Which airport suits your trip? https://tourwithanand.com/blog/which-airport-to-fly-into-kerala-kochi-trivandrum-calicut/
+
+Send your dates on WhatsApp: +91 94006 20615
