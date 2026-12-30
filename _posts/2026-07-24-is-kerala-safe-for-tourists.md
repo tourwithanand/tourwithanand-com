@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Is Kerala Safe for Tourists? A Straight Answer for First-Time Visitors"
+title: "Is Kerala Safe for Tourists? Solo Women, Night Arrivals and Roads"
 date: 2026-07-24 10:00:00 +0530
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-30
 description: "Is Kerala safe for tourists? Yes, with normal care. Solo women, night arrivals, monsoon roads, emergency numbers and booking a driver direct."
 permalink: /blog/is-kerala-safe-for-tourists/
 image: "/images/top-attractions-kerala-map.webp"
