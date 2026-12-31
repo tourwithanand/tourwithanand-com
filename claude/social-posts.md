@@ -570,3 +570,33 @@ Our Trivandrum airport taxi runs 24 hours with advance booking. We are a direct 
 Which airport suits your trip? https://tourwithanand.com/blog/which-airport-to-fly-into-kerala-kochi-trivandrum-calicut/
 
 Send your dates on WhatsApp: +91 94006 20615
+
+## 2026-12-31 (Thu) - Tempo Traveller Trivandrum: group landing late, what to send us
+- Topic: practical arrival help for groups at Trivandrum (24 hours, advance booking). Past Thursdays: 10 Dec Kovalam/Poovar, 17 Dec Kanyakumari, 24 Dec sizes. Links to the Trivandrum tempo page.
+- Link: https://tourwithanand.com/tempo-traveller-trivandrum-airport/
+- Photo: https://tourwithanand.com/images/fleet/tempo-traveller-interior-ambient-light.webp (real interior, no people, no brand, 900x1200 = 3:4, needs 4:5 crop). REUSE of 15 Dec photo. 4:5 JPEG already on seo-memory: https://raw.githubusercontent.com/tourwithanand/tourwithanand-com/seo-memory/social/2026-12-15-tempo-ambient-4x5.jpg
+- Facts used (tempo page + facts.md): 12/17/26 seaters + Urbania; 24 hours with advance booking, same number; one full fare before you confirm; direct provider. No fares, no seat count of pictured vehicle, no meeting point. Brand-free wording.
+- Windsor get_data blocked again (Free plan, reads paused); Search Console and past posts not read. Topic from weekday plan + social-posts.md.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Landing at Trivandrum late with a group? 🌙
+
+Our service runs 24 hours, so a night flight is fine. Just book ahead. Send your group size, bags and flight time, and we plan the right size: 12, 17 or 26 seats, or an Urbania.
+
+You get one full fare before you confirm. Direct provider, no middleman, no hidden charges.
+
+Group sizes and quote: link in bio.
+
+#TrivandrumAirport #TempoTraveller #Thiruvananthapuram #KeralaTravel #GroupTravel
+
+Facebook post:
+Landing at Trivandrum airport late at night with your group?
+
+Our Tempo Traveller service runs 24 hours on the same number, with advance booking. To plan it, send us your group size, number of bags, flight time and where you are going. We pick the right size from 12, 17 and 26 seaters, or an Urbania, and reply with one full fare before you confirm.
+
+We are a direct provider: no middleman, no commission, no hidden charges.
+
+See sizes and routes: https://tourwithanand.com/tempo-traveller-trivandrum-airport/
+
+Send your details on WhatsApp: +91 94006 20615
