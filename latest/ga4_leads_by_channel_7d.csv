@@ -1,7 +1,7 @@
 channel,event,this_week,last_week
 Organic Search,call_click,6,2
 Organic Search,whatsapp_click,5,2
+AI Assistant,whatsapp_click,2,4
 Direct,whatsapp_click,2,2
-AI Assistant,whatsapp_click,1,4
 AI Assistant,call_click,0,1
 Direct,form_start,0,1
