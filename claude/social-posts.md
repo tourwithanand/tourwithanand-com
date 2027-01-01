@@ -600,3 +600,32 @@ We are a direct provider: no middleman, no commission, no hidden charges.
 See sizes and routes: https://tourwithanand.com/tempo-traveller-trivandrum-airport/
 
 Send your details on WhatsApp: +91 94006 20615
+
+## 2027-01-01 (Fri) - Sabarimala: one-way return taxi from Nilakkal to Kochi airport
+- Topic: one-way return drop after darshan (new fares from 25 Dec PR #150/#152). Earlier Fridays: 11 Dec late-night arrival, 18 Dec drop/pickup points.
+- Link: https://tourwithanand.com/pamba-to-kochi-airport-taxi/
+- Photo: https://tourwithanand.com/images/sabarimala-guests-ertiga-kochi-airport-drop.webp (real, on site, Anand OK'd 7 Dec). REUSE of 18 Dec photo. JPEG 4:5 (506x632, grille badge blurred): https://raw.githubusercontent.com/tourwithanand/tourwithanand-com/seo-memory/social/2026-12-18-sabarimala-drop-4x5.jpg . Misty-sunrise image skipped (looks AI-made); fuel-stop photo skipped (brand sign, guest changing).
+- Facts used (sabarimala_fares.yml, page): one-way from Rs 7,500 (sedan), up to 5 hours, book 5 hours ahead, Virtual Queue booking needed, drop Kochi airport / Ernakulam / Aluva station.
+- NOTE: 18 Dec FB post said "round trip from Rs 7,500" - fares changed 25 Dec (round trip sedan now Rs 10,000; Rs 7,500 is one way).
+- Windsor get_data blocked (Free plan, reads paused); Search Console and past posts not read.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Done with darshan? Your ride home is ready. 🙏
+
+After the KSRTC bus back to Nilakkal, your taxi waits for a one-way drop to Kochi airport, Ernakulam or Aluva railway station. One way, up to 5 hours, from Rs 7,500.
+
+Please book at least 5 hours before pickup. We take bookings from pilgrims who already have a Sabarimala Virtual Queue booking.
+
+Return taxi details: link in bio.
+
+#Sabarimala #SwamiyeSaranamAyyappa #KochiAirport #SabarimalaYatra #Nilakkal
+
+Facebook post:
+Coming back from Sabarimala? Your return taxi can be waiting at Nilakkal.
+
+After darshan, take the KSRTC bus from Pamba to Nilakkal. We then drop you at Kochi airport, Ernakulam or Aluva railway station. One way, up to 5 hours, from Rs 7,500. Please book at least 5 hours before your pickup time. We accept bookings from pilgrims who already have a Sabarimala Virtual Queue booking.
+
+Return taxi details: https://tourwithanand.com/pamba-to-kochi-airport-taxi/
+
+Send your pickup time on WhatsApp: +91 94006 20615
