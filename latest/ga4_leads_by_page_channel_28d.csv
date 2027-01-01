@@ -1,9 +1,9 @@
 page,channel,event,count
-/sabarimala-taxi-kochi-airport/,Paid Search,whatsapp_click,32
-/taxi/kochi-airport/,Paid Search,whatsapp_click,26
-/taxi/kochi-airport/,Paid Search,form_start,15
-/tempo-traveller-kochi-airport/,Paid Search,whatsapp_click,10
+/sabarimala-taxi-kochi-airport/,Paid Search,whatsapp_click,26
+/taxi/kochi-airport/,Paid Search,whatsapp_click,21
+/taxi/kochi-airport/,Paid Search,form_start,13
 /sabarimala-taxi-kochi-airport/,Paid Search,call_click,9
+/tempo-traveller-kochi-airport/,Paid Search,whatsapp_click,9
 /lp/kochi-airport-taxi/,Paid Search,whatsapp_click,8
 /lp/safe-kochi-airport-taxi/,Paid Search,whatsapp_click,6
 /private-driver-kerala/,AI Assistant,whatsapp_click,6
@@ -18,9 +18,7 @@ page,channel,event,count
 /sabarimala-taxi-kochi-airport/,Referral,whatsapp_click,3
 /taxi/kochi-airport/,Paid Search,call_click,3
 /tempo-traveller-ernakulam/,Paid Search,whatsapp_click,3
-/,Paid Search,call_click,2
 /,Paid Search,whatsapp_click,2
-/,Referral,whatsapp_click,2
 /blog/how-to-book-sabarimala-direct/,Direct,whatsapp_click,2
 /blog/sabarimala-aravana-prasadam-india-post/,Direct,whatsapp_click,2
 /lp/kochi-airport-taxi-women/,Paid Search,call_click,2
@@ -30,11 +28,12 @@ page,channel,event,count
 /tempo-traveller-rentals-kochi-kerala/,Paid Search,whatsapp_click,2
 /,Direct,call_click,1
 /,Organic Search,call_click,1
+/,Paid Search,call_click,1
+/,Referral,whatsapp_click,1
 /blog/how-to-book-sabarimala-direct/,Organic Social,call_click,1
 /blog/how-to-book-sabarimala-direct/,Organic Social,whatsapp_click,1
 /blog/kerala-car-with-driver-taxi-guide/,Organic Search,call_click,1
 /blog/sabarimala-aravana-prasadam-india-post/,Organic Search,call_click,1
-/blog/tempo-traveller-vs-taxi-kerala-group-trip/,Organic Search,whatsapp_click,1
 /customer-reviews/,AI Assistant,whatsapp_click,1
 /customer-reviews/,Organic Search,whatsapp_click,1
 /lp/kochi-airport-taxi-women/,Paid Search,whatsapp_click,1
@@ -57,7 +56,6 @@ page,channel,event,count
 /taxi/kochi-airport/,Referral,call_click,1
 /tempo-traveller-aluva/,Paid Search,whatsapp_click,1
 /tempo-traveller-ernakulam/,Paid Search,call_click,1
-/tempo-traveller-rentals-kochi-kerala/,Cross-network,whatsapp_click,1
 /tempo-traveller-rentals-kochi-kerala/,Referral,whatsapp_click,1
 /tempo-traveller-trivandrum-airport/,Organic Search,whatsapp_click,1
 /travel-agents/,Direct,whatsapp_click,1
