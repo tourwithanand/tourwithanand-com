@@ -629,3 +629,35 @@ After darshan, take the KSRTC bus from Pamba to Nilakkal. We then drop you at Ko
 Return taxi details: https://tourwithanand.com/pamba-to-kochi-airport-taxi/
 
 Send your pickup time on WhatsApp: +91 94006 20615
+
+## 2027-01-02 (Sat) - Munnar to Thekkady: how far, how many nights
+- Topic: Search Console (seo-data export 24-30 Dec, 28d): "munnar to thekkady", "thekkady to munnar distance", "munnar to thekkady taxi" all land on the guide (pos 36-73, 0 clicks). Not posted before as a topic (5 Dec was Kochi airport to Munnar).
+- Link: https://tourwithanand.com/blog/munnar-thekkady-holiday-by-private-car/
+- Photo: https://tourwithanand.com/images/ertiga-taxi-kerala-tea-plantation.webp (real, on site, no people, 600x800; REUSE, used 5 Dec and 20 Dec, and is the guide's own hero image). 4:5 JPEG already on seo-memory: https://raw.githubusercontent.com/tourwithanand/tourwithanand-com/seo-memory/social/2026-12-20-tea-plantation-4x5.jpg (grille badge blurred). Fresh unused photos on site are scarce.
+- Facts used (guide FAQ): Munnar to Thekkady about 3 hours; Kochi airport to Munnar about 110 km, 3.5 h; to Thekkady 152 km, up to 5 h; 3-4 nights for both; day trip from Kochi not advised; direct provider. No fares, no car model names.
+- Windsor get_data searchconsole was slow (moved to background); used the saved seo-data export instead.
+- Status: DRAFT sent to Anand, waiting for "post".
+
+Instagram caption:
+Munnar to Thekkady: how far is it? 🌿
+
+About 3 hours by road. Many travellers see both in one trip: tea hills in Munnar first, then Periyar and the spice country in Thekkady.
+
+Three to four nights works well for both. A day trip from Kochi is not a good idea, so stay at least one night in the hills.
+
+We plan the route with you. Direct provider, no middleman, no hidden charges.
+
+Route guide: link in bio.
+
+#Munnar #Thekkady #KeralaTravel #KochiAirport #TeaHills
+
+Facebook post:
+Planning Munnar and Thekkady in one trip? The drive between them is about 3 hours.
+
+From Kochi airport, Munnar is about 110 km (around 3.5 hours) and Thekkady is 152 km (up to 5 hours). Three to four nights works well for both: tea hills in Munnar, then Periyar and the spice country in Thekkady. A day trip from Kochi is not a good idea, so stay at least one night in the hills.
+
+We plan the route with you. We are a direct provider: no middleman, no commission, no hidden charges.
+
+Read the route guide: https://tourwithanand.com/blog/munnar-thekkady-holiday-by-private-car/
+
+Send your dates on WhatsApp: +91 94006 20615
