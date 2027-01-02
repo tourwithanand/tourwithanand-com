@@ -1,29 +1,30 @@
 landing_page,channel,sessions,engaged_sessions
-/,Direct,44,3
-/blog/nilakkal-to-pamba-drop-and-pickup-points,Organic Search,7,5
+/,Direct,47,5
 /sabarimala-taxi-kochi-airport,Organic Social,7,0
-/blog/trivandrum-airport-arrival-guide,Organic Social,6,0
+/customer-reviews,Direct,5,2
+/,Organic Search,4,4
 /,Referral,4,1
+/blog/how-to-book-sabarimala-direct,Organic Search,4,3
+/blog/nilakkal-to-pamba-drop-and-pickup-points,Organic Search,4,2
+/private-driver-kerala,AI Assistant,4,4
 /sabarimala-taxi-kochi-airport,AI Assistant,4,4
-/blog/how-to-book-sabarimala-direct,Organic Search,3,2
 /golden-moments,Organic Search,3,1
-/private-driver-kerala,AI Assistant,3,3
 /sabarimala-taxi-kochi-airport,Organic Search,3,2
+/taxi/kochi-airport-to-holiday-inn-kochi,Direct,3,0
 /tempo-traveller-trivandrum-airport,Organic Social,3,3
-/,AI Assistant,2,0
-/,Organic Search,2,2
+(not set),AI Assistant,2,1
 /blog,Direct,2,0
-/blog/avoid-tourist-scams-kerala-tamil-nadu,Organic Search,2,2
 /blog/irumudi-kettu-near-kochi-airport,Organic Search,2,2
 /blog/kerala-10-day-itinerary-private-car-driver,Direct,2,1
 /blog/kerala-in-december-january-private-car-tour-weather,Organic Search,2,2
 /blog/kochi-cruise-port-day-trip-private-car-driver,Organic Search,2,1
+/blog/tempo-traveller-vs-taxi-kerala-group-trip,Direct,2,0
 /blog/uber-ola-taxi-kochi-airport,Organic Search,2,2
-/customer-reviews,Direct,2,0
 /taxi/kochi-airport,Direct,2,1
-(not set),AI Assistant,1,1
+/taxi/kochi-airport-to-ernakulam-junction,Direct,2,0
 (not set),Organic Search,1,1
 (not set),Referral,1,0
+/blog/avoid-tourist-scams-kerala-tamil-nadu,Organic Search,1,1
 /blog/kerala-car-with-driver-taxi-guide,Organic Search,1,1
 /blog/kochi-airport-to-munnar-taxi-fare-guide,Organic Search,1,1
 /blog/sabarimala-aravana-prasadam-india-post,Direct,1,1
@@ -36,19 +37,113 @@ landing_page,channel,sessions,engaged_sessions
 /blog/which-airport-for-tamil-nadu-temple-tour-from-malaysia,Organic Search,1,0
 /golden-moments,Direct,1,1
 /golden-moments,Referral,1,1
+/kerala-tours-from-italy,Organic Search,1,1
 /navagraha-temple-tour-from-chennai-airport,AI Assistant,1,0
 /pamba-to-kochi-airport-taxi,Organic Search,1,1
 /sabarimala-taxi-ernakulam-to-pamba,AI Assistant,1,0
 /sabarimala-taxi-kochi-airport,Direct,1,1
+/south-india-tours,Direct,1,0
 /south-india-tours/5-day-kerala-family-package,Direct,1,0
-/south-india-tours/7-day-luxury-kerala-honeymoon,Organic Search,1,1
 /tamil-nadu-temple-tours-from-malaysia,Direct,1,1
+/taxi/kochi-airport-to-abad-atrium,Direct,1,0
 /taxi/kochi-airport-to-abad-green-forest,Direct,1,0
-/taxi/kochi-airport-to-holiday-inn-kochi,Direct,1,0
+/taxi/kochi-airport-to-abad-plaza,Direct,1,0
+/taxi/kochi-airport-to-aecs-mar-baselios-hospital,Direct,1,0
+/taxi/kochi-airport-to-aluva-railway-station,Direct,1,0
+/taxi/kochi-airport-to-amber-dale-munnar,Direct,1,0
+/taxi/kochi-airport-to-amritara-shalimar-spice-garden,Direct,1,0
+/taxi/kochi-airport-to-aster-medcity,Direct,1,0
+/taxi/kochi-airport-to-aster-ramesh,Direct,1,0
+/taxi/kochi-airport-to-athirappilly,Direct,1,0
+/taxi/kochi-airport-to-avenue-regent,Direct,1,0
+/taxi/kochi-airport-to-bekal,Direct,1,0
+/taxi/kochi-airport-to-believers-church-hospital-thiruvalla,Direct,1,0
+/taxi/kochi-airport-to-bolgatty-palace,Direct,1,0
+/taxi/kochi-airport-to-bpcl-kochi-refinery,Direct,1,0
+/taxi/kochi-airport-to-caritas-hospital-kottayam,Direct,1,0
+/taxi/kochi-airport-to-carnoustie-ayurveda,Direct,1,0
+/taxi/kochi-airport-to-changanassery,Direct,1,0
+/taxi/kochi-airport-to-ciberpark-kakkanad,Direct,1,0
+/taxi/kochi-airport-to-coimbatore,Direct,1,0
+/taxi/kochi-airport-to-crowne-plaza-kochi,Direct,1,0
+/taxi/kochi-airport-to-edakkal-caves-wayanad,Direct,1,0
+/taxi/kochi-airport-to-elixir-hills-munnar,Direct,1,0
+/taxi/kochi-airport-to-ernakulam-medical-centre,Direct,1,0
+/taxi/kochi-airport-to-ettumanoor-mahadeva-temple,Direct,1,0
+/taxi/kochi-airport-to-flora-airport-hotel,Direct,1,0
+/taxi/kochi-airport-to-four-points-by-sheraton-kochi,Direct,1,0
+/taxi/kochi-airport-to-fragrant-nature-munnar,Direct,1,0
+/taxi/kochi-airport-to-gavi-kerala,Direct,1,0
+/taxi/kochi-airport-to-ginger-kochi,Direct,1,0
+/taxi/kochi-airport-to-grand-hyatt-kochi,Direct,1,0
+/taxi/kochi-airport-to-greenwoods-resort,Direct,1,0
+/taxi/kochi-airport-to-hill-palace-museum,Direct,1,0
+/taxi/kochi-airport-to-indira-gandhi-cooperative-hospital,Direct,1,0
+/taxi/kochi-airport-to-jew-town,Direct,1,0
+/taxi/kochi-airport-to-jubilee-mission-thrissur,Direct,1,0
+/taxi/kochi-airport-to-kadampuzha-devi-temple,Direct,1,0
 /taxi/kochi-airport-to-kakkanad-infopark,Direct,1,0
-/taxi/kochi-airport-to-niraamaya-cardamom-club,Direct,1,0
+/taxi/kochi-airport-to-kerala-folklore-museum,Direct,1,0
+/taxi/kochi-airport-to-kims-health-trivandrum,Direct,1,0
+/taxi/kochi-airport-to-kodungallur,Direct,1,0
+/taxi/kochi-airport-to-kothamangalam,Direct,1,0
+/taxi/kochi-airport-to-kottayam,Direct,1,0
+/taxi/kochi-airport-to-kumarakom-lake-resort,Direct,1,0
+/taxi/kochi-airport-to-le-meridien-kochi,Direct,1,0
+/taxi/kochi-airport-to-lisie-hospital,Direct,1,0
+/taxi/kochi-airport-to-madurai,Direct,1,0
+/taxi/kochi-airport-to-marari,Direct,1,0
+/taxi/kochi-airport-to-marari-beach-resort,Direct,1,0
+/taxi/kochi-airport-to-marine-drive-kochi,Direct,1,0
+/taxi/kochi-airport-to-marine-world-aquarium,Direct,1,0
+/taxi/kochi-airport-to-medical-trust-kochi,Direct,1,0
+/taxi/kochi-airport-to-munnar,Direct,1,0
+/taxi/kochi-airport-to-muziris-heritage,Direct,1,0
+/taxi/kochi-airport-to-niraamaya-retreats-kovalam,Direct,1,0
+/taxi/kochi-airport-to-old-harbour-hotel,Direct,1,0
+/taxi/kochi-airport-to-olive-downtown-kochi,Direct,1,0
+/taxi/kochi-airport-to-padmanabhaswamy-temple,Direct,1,0
+/taxi/kochi-airport-to-pala,Direct,1,0
+/taxi/kochi-airport-to-palakkad,Direct,1,0
+/taxi/kochi-airport-to-panoramic-getaway-munnar,Direct,1,0
+/taxi/kochi-airport-to-pathanamthitta,Direct,1,0
+/taxi/kochi-airport-to-poetree-sarovar-portico,Direct,1,0
+/taxi/kochi-airport-to-ponmudi,Direct,1,0
+/taxi/kochi-airport-to-poovar,Direct,1,0
+/taxi/kochi-airport-to-port-muziris-hotel,Direct,1,0
+/taxi/kochi-airport-to-presidential-suite-airport,Direct,1,0
+/taxi/kochi-airport-to-quality-airport-hotel,Direct,1,0
+/taxi/kochi-airport-to-rajagiri-hospital,Direct,1,0
+/taxi/kochi-airport-to-rajagiri-medicity,Direct,1,0
+/taxi/kochi-airport-to-ramada-alleppey,Direct,1,0
+/taxi/kochi-airport-to-renai-medicity,Direct,1,0
 /taxi/kochi-airport-to-renaissance-kochi-hotel,Direct,1,0
+/taxi/kochi-airport-to-sabarimala-pamba,Direct,1,0
+/taxi/kochi-airport-to-saj-earth-resort,Direct,1,0
+/taxi/kochi-airport-to-santa-cruz-basilica,Direct,1,0
+/taxi/kochi-airport-to-silent-valley-national-park,Direct,1,0
+/taxi/kochi-airport-to-specialist-hospital-kochi,Direct,1,0
+/taxi/kochi-airport-to-sterling-lake-palace,Direct,1,0
+/taxi/kochi-airport-to-sunrise-hospital,Direct,1,0
+/taxi/kochi-airport-to-taj-kumarakom,Direct,1,0
+/taxi/kochi-airport-to-tall-trees-munnar,Direct,1,0
+/taxi/kochi-airport-to-tea-valley-resort,Direct,1,0
+/taxi/kochi-airport-to-thattekad-bird-sanctuary,Direct,1,0
+/taxi/kochi-airport-to-the-elephant-court,Direct,1,0
+/taxi/kochi-airport-to-the-fog-munnar,Direct,1,0
+/taxi/kochi-airport-to-thrissur,Direct,1,0
+/taxi/kochi-airport-to-trident-kochi,Direct,1,0
+/taxi/kochi-airport-to-tripunithura-railway-station,Direct,1,0
+/taxi/kochi-airport-to-trivandrum,Direct,1,0
+/taxi/kochi-airport-to-uday-backwater-resort,Direct,1,0
+/taxi/kochi-airport-to-varkala,Direct,1,0
+/taxi/kochi-airport-to-vivanta-kochi,Direct,1,0
+/taxi/kochi-airport-to-wayanad,Direct,1,0
 /taxi/kochi-airport-to-windermere-estate,Direct,1,0
+/taxi/kochi-airport-to-wonderla-kochi,Direct,1,0
+/taxi/kochi-airport-to-xandari-pearl,Direct,1,0
+/taxi/kochi-airport-to-zuri-kumarakom,Direct,1,0
+/tempo-traveller-ernakulam,AI Assistant,1,1
+/tempo-traveller-rentals-kochi-kerala,Direct,1,0
 /tempo-traveller-trivandrum-airport,Organic Search,1,0
 /travel-agents,Direct,1,1
-/trivandrum-airport-taxi,Direct,1,0
