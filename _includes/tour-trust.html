@@ -1,0 +1,24 @@
+{%- comment -%}
+Trust and quote-help block for foreign-tour pages. Uses ct- styles (ct-styles.html).
+Params: wa (WhatsApp link), src (tracking location).
+Review quote is a real Tripadvisor review, approved by the owner on 9 Dec 2026.
+{%- endcomment -%}
+<section class="ct-section">
+  <h2>You Book Direct With Us</h2>
+  <p>We are direct providers: <strong>no middleman, no commission, no hidden charges</strong>. You plan the trip with Anand on WhatsApp and get the price in writing before you travel. A guide can be arranged on request, as a separate extra charge.</p>
+  <h3 class="ct-sub">What to send for a quote</h3>
+  <ul class="ct-why">
+    <li>How many people, and how many bags</li>
+    <li>Your travel dates and number of days</li>
+    <li>Your flight and arrival airport</li>
+    <li>The places you would like to see</li>
+    <li>What you want included in the price (for example tolls, parking, driver allowance or a guide)</li>
+  </ul>
+  <blockquote class="ct-quote">
+    <p>“If you’re planning a trip to South India, I highly recommend reaching out to Anand!”</p>
+    <footer>Akhil Kumar, Mumbai, 5 out of 5 stars, Tripadvisor review, January 2025. <a href="https://www.tripadvisor.in/Attraction_Review-g3581631-d25427755-Reviews-Tour_With_Anand-Nedumbassery_Kochi_Cochin_Ernakulam_District_Kerala.html" target="_blank" rel="noopener">Read our reviews on Tripadvisor</a></footer>
+  </blockquote>
+  <div class="ct-ctas">
+    <a href="{{ include.wa }}" class="luxury-btn" data-track="whatsapp_click" data-src="{{ include.src }}">Send These Details on WhatsApp</a>
+  </div>
+</section>
